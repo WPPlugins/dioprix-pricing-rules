@@ -1,0 +1,78 @@
+.dioprix-promo-badge {
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  box-sizing:border-box;
+  max-width:calc(100% - 16px);
+  padding:6px 12px;
+  background:#62bd5a;
+  color:#fff!important;
+  border:0;
+  font-weight:700;
+  font-size:12px;
+  line-height:1.15;
+  letter-spacing:.01em;
+  text-transform:none;
+  z-index:12;
+  white-space:normal;
+  text-align:center;
+  pointer-events:none;
+  box-shadow:none;
+  border-radius:4px;
+}
+
+.dioprix-promo-badge-host {
+  position:relative!important;
+}
+
+.dioprix-promo-badge {
+  position:absolute;
+  top:8px;
+}
+
+.dioprix-promo-badge[data-style="inside-left"] {
+  left:8px;
+}
+
+.dioprix-promo-badge[data-style="inside-right"] {
+  right:8px;
+}
+
+.dioprix-promo-badge[data-style="edge-left"] {
+  left:0;
+  transform:translateX(-8%);
+}
+
+/* The standard badge keeps the theme image corners. */
+
+/* "At the image edge": attached to the product card, aligned to the photo and sticking out past its left edge. */
+.dioprix-promo-badge[data-style="edge-left"] {
+  top:calc(var(--dioprix-edge-top,0px) + 12px);
+  left:var(--dioprix-edge-left,0px);
+  transform:translateX(-10px);
+  z-index:20;
+}
+
+.dioprix-promo-badge[data-style="edge-left"][data-shape="standard"] {
+  border-radius:4px;
+}
+
+/* Product page: a slightly larger badge on the main photo. */
+.dioprix-promo-badge[data-context="single"] {
+  top:14px;
+  font-size:14px;
+  padding:8px 14px;
+  z-index:30;
+}
+
+.dioprix-promo-badge[data-context="single"][data-style="inside-left"] {
+  left:14px;
+}
+
+.dioprix-promo-badge[data-context="single"][data-style="inside-right"] {
+  right:14px;
+}
+
+.dioprix-promo-badge[data-context="single"][data-style="edge-left"] {
+  top:calc(var(--dioprix-edge-top,0px) + 18px);
+}

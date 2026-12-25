@@ -1,0 +1,2603 @@
+.dioprix-rule-form .form-table {
+	max-width: 1050px;
+}
+
+.dioprix-rule-form .form-table th {
+	width: 210px;
+}
+
+.dioprix-rule-form input[type="number"] {
+	width: 150px;
+}
+
+.dioprix-rule-form tr[hidden] {
+	display: none;
+}
+
+.dioprix-tier-editor { width: min(100%, 520px); }
+.dioprix-tier-editor__head,
+.dioprix-tier-row {
+	display: grid;
+	grid-template-columns: minmax(120px, 1fr) minmax(150px, 1fr) 34px;
+	gap: 8px;
+	align-items: center;
+}
+.dioprix-tier-editor__head {
+	margin-bottom: 6px;
+	color: #667085;
+	font-size: 11px;
+	font-weight: 700;
+	text-transform: uppercase;
+}
+.dioprix-tier-row { margin-bottom: 8px; }
+.dioprix-rule-form .dioprix-tier-row input[type="number"] { width: 100%; }
+.dioprix-tier-remove {
+	display: inline-grid !important;
+	place-items: center;
+	width: 34px;
+	min-height: 34px !important;
+	padding: 0 !important;
+	border: 0 !important;
+	background: transparent !important;
+	box-shadow: none !important;
+	color: #b42318 !important;
+}
+.dioprix-tier-remove .dashicons {
+	display: block;
+	width: 17px;
+	height: 17px;
+	font-size: 17px;
+	line-height: 17px;
+	transform: translateY(-2px);
+}
+.dioprix-tier-add {
+	display: inline-flex !important;
+	align-items: center;
+	gap: 6px;
+	min-height: 34px !important;
+	margin-top: 2px !important;
+	padding: 0 13px !important;
+	border-color: #6d4cff !important;
+	border-radius: var(--dioprix-surface-radius) !important;
+	background: #fff !important;
+	color: #5138cf !important;
+	font-weight: 600;
+}
+.dioprix-tier-add:hover,
+.dioprix-tier-add:focus { border-color: #5138cf !important; background: #f7f5ff !important; color: #4026bb !important; }
+.dioprix-tier-add__icon {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	width: 16px;
+	height: 16px;
+	font-size: 21px;
+	font-weight: 400;
+	line-height: 1;
+	position: relative;
+	top: -2px;
+}
+
+.dioprix-actions {
+	display: flex;
+	gap: 4px;
+	white-space: nowrap;
+}
+
+.dioprix-actions .button {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	width: 30px;
+	min-height: 28px;
+	padding: 0;
+}
+
+.dioprix-actions .dashicons {
+	font-size: 17px;
+	line-height: 1;
+}
+
+.dioprix-actions .dioprix-delete-action {
+	color: #b32d2e;
+}
+
+.dioprix-admin--modern {
+	--dioprix-surface-radius: 4px;
+	--dioprix-panel-radius: 4px;
+	max-width: 1280px;
+	padding-top: 16px;
+	font-size: 14px;
+}
+
+.dioprix-admin--modern .button,
+.dioprix-admin--modern .notice { border-radius: var(--dioprix-surface-radius); }
+
+.dioprix-admin--modern > .notice,
+.dioprix-admin--modern > .updated,
+.dioprix-admin--modern > .error {
+	width: 100%;
+	margin: 0 0 14px !important;
+	box-sizing: border-box;
+}
+
+.dioprix-hero {
+	position: relative;
+	display: flex;
+	align-items: center;
+	gap: 16px;
+	min-height: 180px;
+	margin: 18px 0 22px;
+	padding: 30px 44px;
+	overflow: hidden;
+	border-radius: var(--dioprix-surface-radius);
+	background: linear-gradient(118deg, #9061ae 0%, #ad88c4 60%, #c3a6d8 100%);
+	box-sizing: border-box;
+	box-shadow: 0 10px 26px rgba(118, 73, 146, .14);
+	color: #fff;
+}
+
+.dioprix-hero::after {
+	position: absolute;
+	right: -90px;
+	bottom: -125px;
+	width: 330px;
+	height: 330px;
+	border: 1px solid rgba(255, 255, 255,.15);
+	border-radius: 50%;
+	content: '';
+}
+
+.dioprix-hero > div:first-child {
+	position: relative;
+	z-index: 1;
+	flex: 1 1 520px;
+	max-width: 650px;
+}
+
+.dioprix-eyebrow {
+	display: block;
+	margin-bottom: 8px;
+	color: #7b6886;
+	font-size: 12px;
+	font-weight: 700;
+	letter-spacing: .08em;
+	text-transform: uppercase;
+}
+
+.dioprix-hero .dioprix-eyebrow { color: #e1cdee; font-size: 11px; }
+.dioprix-hero h1 { margin: 0; color: #fff; font-size: 34px; line-height: 1.15; letter-spacing: -.03em; }
+.dioprix-hero p { max-width: 650px; margin: 10px 0 0; color: #f1eaf6; font-size: 15px; line-height: 1.55; }
+
+.dioprix-hero > .button {
+	position: relative;
+	z-index: 1;
+	display: inline-flex;
+	align-items: center;
+	gap: 6px;
+	min-height: 40px;
+	flex: 0 0 auto;
+	margin-left: 0;
+	padding: 0 16px;
+	border-color: #fff;
+	background: #fff;
+	color: #5b3772;
+	font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+	font-size: 13px;
+	font-weight: 600;
+	line-height: 1.2;
+	letter-spacing: 0;
+	white-space: nowrap;
+	text-shadow: none;
+	-webkit-font-smoothing: antialiased;
+}
+
+.dioprix-home > .notice,
+.dioprix-home > .updated,
+.dioprix-home > .error {
+	margin: 10px 0 12px;
+	color: #1d2327;
+}
+
+.dioprix-hero > .button .dashicons { width: 18px; height: 18px; font-size: 18px; line-height: 18px; }
+
+.dioprix-hero__side {
+	position: relative;
+	z-index: 1;
+	display: grid;
+	grid-template-columns: 34px auto;
+	align-items: center;
+	column-gap: 8px;
+	min-width: 120px;
+	margin-left: auto;
+	padding: 14px 18px;
+	border: 1px solid rgba(255, 255, 255,.18);
+	border-radius: var(--dioprix-surface-radius);
+	background: rgba(255, 255, 255,.1);
+}
+
+.dioprix-hero__side .dashicons { grid-row: span 2; width: 32px; height: 32px; font-size: 32px; }
+.dioprix-hero__side strong { font-size: 23px; line-height: 1; }
+.dioprix-hero__side span:last-child { color: #ebdff2; font-size: 11px; }
+.dioprix-hero--editor { min-height: 155px; }
+.dioprix-hero--editor > .dashicons { width: 56px; height: 56px; margin-left: auto; margin-right: 25px; color: #ebdff2; font-size: 56px; }
+
+.dioprix-navigation {
+	display: flex;
+	gap: 6px;
+	margin: 0 0 20px;
+	padding: 6px;
+	overflow-x: auto;
+	border: 1px solid #dfe6f1;
+	border-radius: var(--dioprix-surface-radius);
+	background: #fff;
+	box-shadow: 0 2px 8px rgba(29, 55, 96,.04);
+}
+
+.dioprix-navigation a {
+	padding: 9px 14px;
+	border-radius: var(--dioprix-surface-radius);
+	color: #526173;
+	font-weight: 600;
+	text-decoration: none;
+	white-space: nowrap;
+}
+
+.dioprix-navigation a:hover { background: #f7f3fa; color: #764992; }
+.dioprix-navigation a.is-current { background: #764992; color: #fff; box-shadow: 0 3px 8px rgba(118, 73, 146,.22); }
+
+.dioprix-directory,
+.dioprix-editor-card {
+	margin: 0;
+	padding: 26px;
+	border: 1px solid #e2e8f3;
+	border-radius: var(--dioprix-surface-radius);
+	background: #fff;
+	box-shadow: 0 3px 12px rgba(29, 55, 96,.05);
+}
+
+.dioprix-section-heading { display: flex; align-items: center; justify-content: space-between; margin-bottom: 18px; }
+.dioprix-section-heading h2 { margin: 0; font-size: 22px; }
+.dioprix-table { margin: 0; overflow: hidden; border-collapse: separate; border-spacing: 0; border-color: #e1e7f0; border-radius: var(--dioprix-surface-radius); }
+.dioprix-directory .dioprix-table thead th { padding: 11px 14px; background: #f8faff; color: #536176; font-size: 12px !important; line-height: 1.25; font-weight: 700; text-transform: uppercase; letter-spacing: .025em; }
+.dioprix-table tbody td { padding: 13px 14px; font-size: 13px; line-height: 1.35; vertical-align: middle; }
+.dioprix-table tbody td:nth-child(2) { font-size: 11px; font-weight: 600; }
+.dioprix-table tbody td:nth-child(2) a { font-size: 11px; }
+.dioprix-table tbody tr:hover td { background: #fbfcff; }
+.dioprix-table th:first-child, .dioprix-table td:first-child { width: 34px; padding-right: 4px; padding-left: 8px; text-align: center; }
+.dioprix-table th:nth-child(5), .dioprix-table td:nth-child(5) { width: 100px; }
+.dioprix-table th:last-child, .dioprix-table td:last-child { width: 145px; }
+
+.dioprix-rule-grip {
+	display: inline-grid;
+	place-items: center;
+	width: 26px;
+	height: 30px;
+	margin: 0;
+	padding: 0;
+	border: 0;
+	border-radius: var(--dioprix-surface-radius);
+	background: transparent;
+	color: #8a94a3;
+	cursor: grab;
+}
+
+.dioprix-rule-grip::before {
+	width: 15px;
+	height: 11px;
+	background: linear-gradient(to bottom, currentColor 0 2px, transparent 2px 4px, currentColor 4px 6px, transparent 6px 9px, currentColor 9px 11px);
+	content: '';
+}
+
+.dioprix-rule-grip:hover,
+.dioprix-rule-grip:focus { background: #f4eff7; color: #764992; outline: none; box-shadow: 0 0 0 1px rgba(118, 73, 146,.18); }
+.dioprix-rule-grip:active { cursor: grabbing; }
+.dioprix-sortable-rules tr.is-dragging { opacity: .48; }
+.dioprix-sortable-rules tr.is-dragging td { background: #f5f1f8 !important; }
+.dioprix-sortable-rules.is-saving .dioprix-rule-grip { cursor: progress; }
+
+.dioprix-status {
+	display: inline-block;
+	padding: 5px 10px;
+	border-radius: 4px;
+	font-size: 11px;
+	font-weight: 700;
+}
+.dioprix-pagination { margin-top: 16px; text-align: right; }
+.dioprix-pagination .page-numbers { display: inline-flex; align-items: center; justify-content: center; min-width: 32px; min-height: 32px; margin-left: 4px; padding: 0 8px; border: 1px solid #dfe5ee; border-radius: var(--dioprix-surface-radius); background: #fff; color: #764992; text-decoration: none; box-sizing: border-box; }
+.dioprix-pagination .page-numbers.current { border-color: #764992; background: #764992; color: #fff; }
+
+.dioprix-stats {
+	display: grid;
+	grid-template-columns: repeat(4, minmax(0, 1fr));
+	gap: 16px;
+	margin: 0 0 20px;
+}
+
+.dioprix-stat {
+	display: flex;
+	align-items: center;
+	gap: 14px;
+	min-height: 92px;
+	padding: 18px 20px;
+	border: 1px solid #e2e8f3;
+	border-radius: var(--dioprix-surface-radius);
+	background: #fff;
+	box-sizing: border-box;
+	box-shadow: 0 3px 12px rgba(29, 55, 96,.05);
+}
+
+.dioprix-stat > .dashicons {
+	display: grid;
+	place-items: center;
+	width: 42px;
+	height: 42px;
+	border-radius: var(--dioprix-surface-radius);
+	background: #f5eef9;
+	color: #764992;
+	font-size: 22px;
+}
+
+.dioprix-stat strong,
+.dioprix-stat span { display: block; }
+.dioprix-stat strong { margin-bottom: 4px; color: #262b36; font-size: 25px; line-height: 1; }
+.dioprix-stat div span { color: #667286; font-size: 13px; }
+
+.dioprix-home-grid {
+	display: grid;
+	grid-template-columns: minmax(0, 2fr) minmax(280px, 1fr);
+	gap: 20px;
+}
+
+.dioprix-rule-links {
+	display: grid;
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+	gap: 12px;
+}
+
+.dioprix-rule-links a {
+	position: relative;
+	display: grid;
+	grid-template-columns: 38px 1fr;
+	column-gap: 12px;
+	padding: 17px;
+	border: 1px solid #e4e8f1;
+	border-radius: var(--dioprix-surface-radius);
+	background: #fbfcff;
+	color: #2d3340;
+	text-decoration: none;
+	transition: border-color .15s ease, box-shadow .15s ease, transform .15s ease;
+}
+
+.dioprix-rule-links a:hover {
+	border-color: #bea3ce;
+	box-shadow: 0 6px 18px rgba(78, 42, 112,.1);
+	transform: translateY(-1px);
+}
+
+.dioprix-rule-links .dashicons {
+	grid-row: span 2;
+	display: grid;
+	place-items: center;
+	width: 38px;
+	height: 38px;
+	border-radius: var(--dioprix-surface-radius);
+	background: #764992;
+	color: #fff;
+	font-size: 19px;
+}
+
+.dioprix-rule-links strong { margin: 1px 0 4px; }
+.dioprix-rule-links small { color: #6d7788; line-height: 1.4; }
+.dioprix-system-card h2 { margin: 0 0 18px; font-size: 22px; }
+.dioprix-system-card ul { margin: 0 0 20px; }
+.dioprix-system-card li { display: flex; justify-content: space-between; gap: 14px; margin: 0; padding: 13px 0; border-bottom: 1px solid #edf0f5; }
+.dioprix-system-card li:first-child { border-top: 1px solid #edf0f5; }
+.dioprix-system-card li span { color: #667286; }
+.dioprix-system-card strong.is-good { color: #16835c; }
+.dioprix-system-card strong.is-off { color: #a45e19; }
+
+.dioprix-settings-grid {
+	display: grid;
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+	gap: 20px;
+	margin-bottom: 20px;
+}
+.dioprix-settings-grid--single { grid-template-columns: minmax(0, 1fr); }
+
+.dioprix-settings-nav {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 6px;
+	margin: 0 0 20px;
+	padding: 6px;
+	border: 1px solid #e0d5e7;
+	border-radius: var(--dioprix-panel-radius);
+	background: #fff;
+	box-shadow: 0 8px 24px rgba(57, 39, 76, .05);
+}
+
+.dioprix-settings-nav button {
+	display: inline-flex;
+	align-items: center;
+	gap: 8px;
+	min-height: 42px;
+	padding: 0 16px;
+	border: 0;
+	border-radius: var(--dioprix-surface-radius);
+	background: transparent;
+	color: #596579;
+	font-weight: 600;
+	cursor: pointer;
+}
+
+.dioprix-settings-nav button:hover { background: #f6f2f9; color: #57356c; }
+.dioprix-settings-nav button:focus-visible { outline: 2px solid #724a8b; outline-offset: 1px; }
+.dioprix-settings-nav button.is-active { background: #764992; color: #fff; box-shadow: 0 5px 13px rgba(78, 42, 112, .2); }
+.dioprix-settings-nav .dashicons { width: 18px; height: 18px; font-size: 18px; }
+.dioprix-settings-panel[hidden] { display: none; }
+.dioprix-settings-panel { animation: dioprix-panel-in .16s ease-out; }
+.dioprix-settings-panel > :last-child { margin-bottom: 20px; }
+
+@keyframes dioprix-panel-in {
+	from { opacity: 0; transform: translateY(4px); }
+	to { opacity: 1; transform: translateY(0); }
+}
+
+.dioprix-execution-card { margin-bottom: 20px; }
+.dioprix-general-settings, .dioprix-table-settings { margin-bottom: 20px; }
+.dioprix-settings-fields { display: grid; grid-template-columns: minmax(260px, 2fr) minmax(150px, 1fr); gap: 16px; }
+.dioprix-settings-fields label > span,
+.dioprix-table-settings > label { display: block; margin-bottom: 7px; color: #354158; font-weight: 600; }
+.dioprix-settings-fields select,
+.dioprix-settings-fields input,
+.dioprix-table-settings select { width: 100%; min-height: 40px; border-color: #cbd5e2; border-radius: var(--dioprix-surface-radius); }
+.dioprix-table-settings select { max-width: 520px; }
+.dioprix-execution-card .dioprix-section-heading { margin-bottom: 14px; }
+.dioprix-execution-card .dioprix-section-heading p { margin: 6px 0 0; color: #697588; }
+.dioprix-execution-list { display: grid; gap: 7px; }
+.dioprix-execution-item { display: grid; grid-template-columns: 22px 34px minmax(180px, 1fr) auto; align-items: center; gap: 11px; min-height: 48px; padding: 7px 10px; border: 1px solid #e1e6ef; border-radius: var(--dioprix-surface-radius); background: #fafbfe; }
+.dioprix-execution-grip { display: grid; place-items: center; width: 22px; height: 28px; border-radius: var(--dioprix-surface-radius); color: #8b96a5; cursor: grab; }
+.dioprix-execution-grip::before { width: 15px; height: 12px; background: linear-gradient(to bottom, currentColor 0 2px, transparent 2px 5px, currentColor 5px 7px, transparent 7px 10px, currentColor 10px 12px); content: ''; }
+.dioprix-execution-grip:hover,
+.dioprix-execution-grip:focus-visible { background: #f0e9f4; color: #764992; outline: none; }
+.dioprix-execution-grip:active { cursor: grabbing; }
+.dioprix-execution-item.is-dragging { border-color: #a98bbc; background: #f5f1f8; box-shadow: 0 7px 18px rgba(78, 42, 112,.14); opacity: .75; }
+.dioprix-execution-icon { display: grid; place-items: center; width: 32px; height: 32px; border-radius: var(--dioprix-surface-radius); background: #f0e9f4; color: #764992; }
+.dioprix-execution-item strong { color: #354158; }
+.dioprix-execution-switch { grid-template-columns: 42px; align-items: center; justify-items: start; }
+
+.dioprix-settings-card {
+	display: grid;
+	grid-template-columns: 48px minmax(0, 1fr) auto;
+	align-items: center;
+	gap: 16px;
+}
+
+.dioprix-settings-card__icon {
+	display: grid;
+	place-items: center;
+	width: 48px;
+	height: 48px;
+	border-radius: var(--dioprix-surface-radius);
+	background: #f5eef9;
+	color: #764992;
+}
+
+.dioprix-settings-card__icon .dashicons { width: 24px; height: 24px; font-size: 24px; }
+.dioprix-settings-card__content h2 { margin: 0 0 6px; font-size: 18px; }
+.dioprix-settings-card__content p { margin: 0; color: #697588; font-size: 13px; line-height: 1.5; }
+.dioprix-cart-goals-settings { margin-bottom: 20px; }
+.dioprix-cart-goals-settings > .dioprix-settings-grid { margin-bottom: 0; }
+.dioprix-cart-goal-card { min-height: 150px; box-sizing: border-box; }
+
+.dioprix-switch { display: grid; justify-items: center; gap: 6px; cursor: pointer; }
+.dioprix-switch input { position: absolute; opacity: 0; pointer-events: none; }
+.dioprix-switch > span { position: relative; width: 42px; height: 23px; border-radius: 999px; background: #c8ced8; transition: background .18s ease; }
+.dioprix-switch > span::after { position: absolute; top: 3px; left: 3px; width: 17px; height: 17px; border-radius: 50%; background: #fff; box-shadow: 0 1px 3px rgba(0, 0, 0,.22); content: ''; transition: transform .18s ease; }
+.dioprix-switch input:checked + span { background: #764992; }
+.dioprix-switch input:checked + span::after { transform: translateX(19px); }
+.dioprix-switch input:focus-visible + span { outline: 2px solid #764992; outline-offset: 2px; }
+.dioprix-switch b { color: #657185; font-size: 11px; }
+
+.dioprix-coupon-settings { margin-bottom: 20px; }
+.dioprix-coupon-settings > label { display: block; margin-bottom: 7px; color: #354158; font-weight: 600; }
+.dioprix-coupon-settings select { width: min(100%, 520px); min-height: 40px; border-color: #cbd5e2; border-radius: var(--dioprix-surface-radius); }
+.dioprix-coupon-settings .description { max-width: 700px; margin-top: 8px; color: #6c7788; }
+
+.dioprix-settings-actions {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 20px;
+	padding: 18px 22px;
+	border: 1px solid #e0d5e7;
+	border-radius: var(--dioprix-surface-radius);
+	background: #faf7fc;
+}
+
+.dioprix-settings-actions strong,
+.dioprix-settings-actions span { display: block; }
+.dioprix-settings-actions strong { margin-bottom: 4px; color: #312539; }
+.dioprix-settings-actions span { color: #746781; font-size: 13px; }
+.dioprix-settings-actions .button-primary { min-height: 38px; padding: 0 20px; border-color: #764992; background: #764992; }
+
+.dioprix-tools-grid {
+	display: grid;
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+	gap: 20px;
+}
+
+.dioprix-tool-card {
+	display: grid;
+	grid-template-columns: 48px minmax(0, 1fr);
+	align-content: start;
+	gap: 15px;
+}
+
+.dioprix-tool-card__icon {
+	display: grid;
+	place-items: center;
+	width: 48px;
+	height: 48px;
+	border-radius: var(--dioprix-surface-radius);
+	background: #f5eef9;
+	color: #764992;
+	font-size: 23px;
+}
+
+.dioprix-tool-card h2 { margin: 0 0 7px; font-size: 19px; }
+.dioprix-tool-card p { margin: 0; color: #687588; font-size: 13px; line-height: 1.55; }
+.dioprix-tool-card > .button,
+.dioprix-tool-card > form { grid-column: 2; justify-self: start; margin-top: 4px; }
+.dioprix-tool-card > .button { min-height: 36px; padding: 0 16px; border-color: #764992; background: #764992; }
+.dioprix-tool-card form { width: 100%; }
+.dioprix-file-field { display: block; margin-bottom: 12px; }
+.dioprix-file-field > span { display: block; margin-bottom: 6px; color: #3d4655; font-size: 12px; font-weight: 600; }
+.dioprix-file-field input { width: 100%; max-width: 420px; padding: 7px; border: 1px solid #d7dee9; border-radius: var(--dioprix-surface-radius); background: #fbfcfe; font-size: 12px; }
+
+@media (max-width: 1050px) {
+	.dioprix-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+	.dioprix-home-grid { grid-template-columns: 1fr; }
+	.dioprix-settings-grid { grid-template-columns: 1fr; }
+	.dioprix-tools-grid { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 600px) {
+	.dioprix-stats,
+	.dioprix-rule-links { grid-template-columns: 1fr; }
+	.dioprix-settings-card { grid-template-columns: 42px minmax(0, 1fr); }
+	.dioprix-settings-card .dioprix-switch { grid-column: 1 / -1; justify-self: start; grid-template-columns: auto auto; align-items: center; }
+	.dioprix-settings-actions { align-items: stretch; flex-direction: column; }
+}
+
+.dioprix-status.is-active { background: #edfaef; color: #18732a; }
+.dioprix-status.is-disabled { background: #f0f1f2; color: #646970; }
+
+.dioprix-actions .button {
+	border-color: transparent;
+	border-radius: var(--dioprix-surface-radius);
+	background: transparent;
+	color: #594764;
+	box-shadow: none;
+}
+
+.dioprix-actions .button:hover,
+.dioprix-actions .button:focus { border-color: transparent; background: transparent; color: #764992; box-shadow: none; }
+.dioprix-actions .dioprix-delete-action:hover,
+.dioprix-actions .dioprix-delete-action:focus { border-color: transparent; background: transparent; color: #b32d2e; }
+
+.dioprix-admin-toast {
+	position: fixed;
+	z-index: 100100;
+	top: 52px;
+	right: 24px;
+	min-width: 260px;
+	max-width: 390px;
+	padding: 13px 18px;
+	border-left: 4px solid #764992;
+	border-radius: var(--dioprix-surface-radius);
+	background: #fff;
+	box-shadow: 0 8px 24px rgba(29, 55, 96,.18);
+	color: #1d2327;
+	font-size: 14px;
+	font-weight: 500;
+	transition: opacity .25s ease, transform .25s ease;
+}
+
+.dioprix-admin-toast.is-hiding { opacity: 0; transform: translateY(-8px); }
+.dioprix-admin-toast.is-error { border-left-color: #b32d2e; }
+
+.dioprix-editor-card .form-table { margin-top: 0; }
+.dioprix-editor-card .form-table tr { border-bottom: 0; }
+.dioprix-editor-card .form-table tr:last-child { border-bottom: 0; }
+.dioprix-editor-card .form-table th { width: 230px; padding: 9px 8px; color: #33435a; font-size: 13px; }
+.dioprix-editor-card .form-table td { padding: 8px; font-size: 13px; }
+.dioprix-editor-card .description { margin-top: 4px; font-size: 12px; line-height: 1.4; }
+.dioprix-editor-card input[type="text"],
+.dioprix-editor-card input[type="number"],
+.dioprix-editor-card input[type="date"],
+.dioprix-editor-card input[type="time"],
+.dioprix-editor-card select { min-height: 32px; border-color: #cbd5e2; border-radius: var(--dioprix-surface-radius); font-size: 13px; }
+.dioprix-rule-form #dlv_sdr_name,
+.dioprix-rule-form #dlv_sdr_label { width: min(100%, 440px); min-height: 34px; box-sizing: border-box; }
+.dioprix-rule-form .select2-container { width: min(100%, 440px) !important; }
+.dioprix-rule-primary .form-table,
+.dioprix-bonus-extra__body .form-table { width: 100%; max-width: none; table-layout: fixed; }
+.dioprix-rule-primary .dioprix-tier-label-table { margin-top: 0; border-top: 1px solid #eef1f5; }
+.dioprix-rule-primary .dioprix-tier-label-table tr:last-child { border-bottom: 0; }
+.dioprix-rule-primary .dioprix-tier-label-table input.regular-text {
+	width: min(100%, 340px);
+	min-height: 34px;
+	padding: 0 10px;
+	border: 1px solid #cbd5e2 !important;
+	border-radius: var(--dioprix-surface-radius) !important;
+	background: #fff;
+	box-shadow: 0 0 0 transparent;
+	box-sizing: border-box;
+}
+.dioprix-rule-primary .dioprix-tier-label-table input.regular-text:focus {
+	border-color: #764992 !important;
+	box-shadow: 0 0 0 1px #764992;
+}
+.dioprix-tier-label-table .dioprix-inline-check { display: inline-flex; align-items: center; gap: 7px; min-height: 34px; }
+.dioprix-tier-label-table .description { max-width: 480px; }
+.dioprix-editor-card input[type="text"],
+.dioprix-editor-card input[type="number"],
+.dioprix-editor-card input[type="date"],
+.dioprix-editor-card input[type="time"],
+.dioprix-editor-card .select2-container .select2-selection--single,
+.dioprix-editor-card .select2-container .select2-selection--multiple { border-radius: var(--dioprix-surface-radius) !important; }
+.dioprix-editor-card .select2-container .select2-selection--single,
+.dioprix-editor-card .select2-container .select2-selection--multiple { min-height: 34px; border-color: #cbd5e2; }
+.dioprix-rule-form input[type="number"] { width: 120px; }
+.dioprix-editor-card .button-primary { min-height: 36px; padding: 0 18px; border-color: #764992; background: #764992; }
+.dioprix-editor-card .button-primary:hover,
+.dioprix-editor-card .button-primary:focus { border-color: #5b3870; background: #5b3870; }
+.dioprix-form-actions { display: flex; align-items: center; gap: 9px; margin-top: 14px; }
+.dioprix-form-actions .button { display: inline-flex; align-items: center; justify-content: center; min-width: 112px; min-height: 36px; margin: 0; padding: 0 18px; border-radius: var(--dioprix-surface-radius); line-height: 34px; box-sizing: border-box; }
+.dioprix-rule-primary { overflow: hidden; padding: 3px 15px; border: 1px solid #dfe5ee; border-radius: var(--dioprix-surface-radius); background: #fff; }
+.dioprix-rule-primary--continuation { margin-top: 12px; }
+.dioprix-bonus-extra { margin-top: 12px; overflow: hidden; border: 1px solid #dfe5ee; border-radius: var(--dioprix-surface-radius); background: #fff; }
+.dioprix-bonus-extra summary { display: flex; align-items: center; gap: 12px; padding: 12px 15px; background: #f7f8fb; color: #33435a; cursor: pointer; list-style: none; user-select: none; }
+.dioprix-bonus-extra summary::-webkit-details-marker { display: none; }
+.dioprix-bonus-extra summary > .dashicons { flex: 0 0 auto; width: 30px; height: 30px; padding: 6px; border-radius: var(--dioprix-surface-radius); background: #f0e9f4; color: #764992; font-size: 18px; box-sizing: border-box; }
+.dioprix-bonus-extra summary > span:nth-child(2) { min-width: 0; }
+.dioprix-bonus-extra summary strong,
+.dioprix-bonus-extra summary small { display: block; }
+.dioprix-bonus-extra summary strong { font-size: 13px; line-height: 1.35; }
+.dioprix-bonus-extra summary small { margin-top: 2px; color: #6b7482; font-size: 11px; line-height: 1.4; }
+.dioprix-bonus-extra summary::after { content: '\203A'; margin-left: auto; color: #79588d; font-size: 24px; line-height: 1; transform: rotate(90deg); transition: transform .18s ease; }
+.dioprix-bonus-extra[open] summary { border-bottom: 1px solid #e4e8ef; }
+.dioprix-bonus-extra[open] summary::after { transform: rotate(-90deg); }
+.dioprix-bonus-extra__body { padding: 3px 15px 8px; }
+.dioprix-editor-card > .notice { margin: 0 0 10px; padding: 7px 11px; }
+.dioprix-editor-card > .notice p { margin: 2px 0; font-size: 12px; }
+.dioprix-hero--editor { min-height: 112px; margin: 12px 0 14px; padding: 20px 30px; }
+.dioprix-hero--editor h1 { font-size: 27px; }
+.dioprix-hero--editor p { margin-top: 6px; font-size: 12px; }
+.dioprix-hero--editor > .dashicons { width: 40px; height: 40px; margin-right: 16px; font-size: 40px; }
+.dioprix-admin--modern .dioprix-hero--editor + .dioprix-navigation { margin-bottom: 14px; }
+.dioprix-admin--modern .dioprix-hero--editor + .dioprix-navigation a { padding: 7px 11px; font-size: 13px; }
+.dioprix-admin .dioprix-editor-card { padding: 17px 20px; }
+
+@media (max-width: 900px) {
+	.dioprix-hero { padding: 28px; }
+	.dioprix-hero > .button { margin-left: auto; }
+	.dioprix-hero__side { display: none; }
+	.dioprix-table { table-layout: auto; }
+	.dioprix-settings-grid { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 782px) {
+	.dioprix-hero { min-height: 145px; }
+	.dioprix-hero h1 { font-size: 29px; }
+	.dioprix-hero--editor > .dashicons { display: none; }
+	.dioprix-directory, .dioprix-editor-card { padding: 17px; }
+	.dioprix-table th:last-child, .dioprix-table td:last-child { width: auto; }
+	.dioprix-rule-primary, .dioprix-bonus-extra__body { padding-right: 10px; padding-left: 10px; }
+	.dioprix-editor-card .form-table th { width: auto; }
+	.dioprix-bonus-extra summary { padding: 11px 12px; }
+	.dioprix-form-actions { align-items: stretch; }
+	.dioprix-form-actions .button { flex: 1 1 0; }
+	.dioprix-settings-fields { grid-template-columns: 1fr; }
+	.dioprix-settings-nav { display: grid; grid-template-columns: 1fr; }
+	.dioprix-settings-nav button { justify-content: flex-start; width: 100%; }
+	.dioprix-execution-item { grid-template-columns: 28px minmax(130px, 1fr) auto; }
+	.dioprix-execution-grip, .dioprix-execution-switch b { display: none; }
+	.dioprix-execution-switch { grid-template-columns: 42px; }
+}
+.dioprix-rule-form[data-fixed-scope="true"] tr:has(#dlv_sdr_scope) { display: none; }
+
+
+/* 0.46.0 — compact admin density and clearer controls */
+.dioprix-admin--modern {
+	padding-top: 8px;
+}
+
+.dioprix-hero {
+	min-height: 128px;
+	margin: 10px 0 14px;
+	padding: 20px 28px;
+}
+.dioprix-hero--editor { min-height: 118px; }
+.dioprix-hero h1 { font-size: 30px; }
+.dioprix-hero p { margin-top: 6px; font-size: 14px; line-height: 1.4; }
+.dioprix-hero .dioprix-eyebrow { margin-bottom: 5px; }
+.dioprix-hero--editor > .dashicons { width: 44px; height: 44px; margin-right: 12px; font-size: 44px; }
+
+.dioprix-navigation,
+.dioprix-settings-nav {
+	margin-bottom: 12px;
+	padding: 4px;
+}
+.dioprix-navigation a { padding: 7px 11px; }
+.dioprix-settings-nav button { min-height: 36px; padding: 0 12px; }
+
+.dioprix-directory,
+.dioprix-editor-card {
+	padding: 18px;
+}
+.dioprix-section-heading { margin-bottom: 12px; }
+.dioprix-section-heading h2 { font-size: 20px; }
+.dioprix-section-heading p { margin-top: 5px !important; }
+.dioprix-eyebrow { margin-bottom: 5px; }
+
+.dioprix-directory .dioprix-table thead th { padding: 8px 10px; }
+.dioprix-table tbody td { padding: 8px 10px; }
+.dioprix-table th:first-child,
+.dioprix-table td:first-child { padding-left: 6px; padding-right: 3px; }
+.dioprix-pagination { margin-top: 10px; }
+
+.dioprix-stats { gap: 10px; margin-bottom: 12px; }
+.dioprix-stat { min-height: 72px; gap: 10px; padding: 12px 14px; }
+.dioprix-stat > .dashicons { width: 36px; height: 36px; font-size: 19px; }
+.dioprix-stat strong { font-size: 22px; }
+.dioprix-home-grid,
+.dioprix-settings-grid,
+.dioprix-tools-grid { gap: 12px; }
+.dioprix-settings-grid { margin-bottom: 12px; }
+.dioprix-rule-links { gap: 8px; }
+.dioprix-rule-links a { padding: 12px; }
+.dioprix-system-card h2 { margin-bottom: 12px; }
+.dioprix-system-card ul { margin-bottom: 12px; }
+.dioprix-system-card li { padding: 9px 0; }
+
+.dioprix-execution-card,
+.dioprix-general-settings,
+.dioprix-table-settings,
+.dioprix-cart-goals-settings,
+.dioprix-coupon-settings { margin-bottom: 12px; }
+.dioprix-execution-item { min-height: 42px; padding: 5px 8px; }
+.dioprix-settings-card { gap: 12px; }
+.dioprix-settings-card__icon { width: 42px; height: 42px; }
+.dioprix-cart-goal-card { min-height: 118px; }
+
+.dioprix-settings-fields {
+	grid-template-columns: minmax(260px, 1.2fr) repeat(2, minmax(190px, .8fr));
+	gap: 12px;
+}
+.dioprix-settings-fields label > span,
+.dioprix-table-settings > label { margin-bottom: 5px; }
+.dioprix-settings-fields select,
+.dioprix-settings-fields input,
+.dioprix-table-settings select,
+.dioprix-coupon-settings select { min-height: 34px; }
+.dioprix-settings-fields small { display: block; margin-top: 4px; color: #738094; line-height: 1.3; }
+
+/* Clear ON/OFF switch state. */
+.dioprix-loyalty-toggle { align-content: start; }
+.dioprix-loyalty-toggle > .dioprix-switch {
+	display: inline-grid;
+	grid-template-columns: 42px auto;
+	grid-template-rows: 1fr;
+	align-items: center;
+	justify-content: start;
+	justify-items: start;
+	column-gap: 8px;
+	width: max-content;
+	margin-top: 1px;
+}
+.dioprix-switch input { position: absolute; width: 1px !important; height: 1px; opacity: 0; pointer-events: none; }
+.dioprix-switch > .dioprix-switch__track {
+	grid-column: 1;
+	grid-row: 1;
+	position: relative;
+	width: 42px;
+	height: 23px;
+	margin: 0;
+	border: 1px solid #b7c0cc;
+	border-radius: 999px;
+	background: #c8ced8;
+	box-sizing: border-box;
+	transition: background .18s ease, border-color .18s ease, box-shadow .18s ease;
+}
+.dioprix-switch > .dioprix-switch__track::after {
+	position: absolute;
+	top: 2px;
+	left: 2px;
+	width: 17px;
+	height: 17px;
+	border-radius: 50%;
+	background: #fff;
+	box-shadow: 0 1px 3px rgba(0, 0, 0,.24);
+	content: '';
+	transition: transform .18s ease;
+}
+.dioprix-switch input:checked + .dioprix-switch__track { border-color: #764992; background: #764992; box-shadow: inset 0 0 0 1px rgba(255, 255, 255,.08); }
+.dioprix-switch input:checked + .dioprix-switch__track::after { transform: translateX(19px); }
+.dioprix-switch input:focus-visible + .dioprix-switch__track { outline: 2px solid #764992; outline-offset: 2px; }
+.dioprix-switch__off,
+.dioprix-switch__on {
+	grid-column: 2;
+	grid-row: 1;
+	margin: 0;
+	font-size: 12px;
+	font-weight: 700;
+	line-height: 23px;
+}
+.dioprix-switch__off { color: #697588; }
+.dioprix-switch__on { display: none; color: #764992; }
+.dioprix-switch input:checked ~ .dioprix-switch__off { display: none; }
+.dioprix-switch input:checked ~ .dioprix-switch__on { display: block; }
+
+.dioprix-settings-actions {
+	gap: 12px;
+	margin-top: 12px;
+	padding: 12px 16px;
+}
+.dioprix-settings-actions .button-primary { min-height: 34px; padding: 0 16px; }
+
+@media (max-width: 1080px) {
+	.dioprix-settings-fields { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+	.dioprix-loyalty-toggle { grid-column: 1 / -1; }
+}
+
+/* 0.47.1 — definitive compact loyalty table. */
+.dioprix-loyalty .dioprix-loyalty-general,
+.dioprix-loyalty .dioprix-loyalty-levels { margin-bottom: 12px; }
+.dioprix-loyalty .dioprix-loyalty-levels { padding: 16px 18px; }
+.dioprix-loyalty-levels__heading {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 16px;
+	margin-bottom: 10px;
+}
+.dioprix-loyalty-add {
+	display: inline-flex !important;
+	align-items: center;
+	gap: 5px;
+	min-height: 32px !important;
+	padding: 0 10px !important;
+	flex: 0 0 auto;
+}
+.dioprix-loyalty-add .dashicons { width: 16px; height: 16px; font-size: 16px; }
+.dioprix-loyalty-add:disabled { opacity: .5; cursor: not-allowed; }
+
+.dioprix-loyalty-table {
+	margin-top: 6px;
+	overflow: hidden;
+	border: 1px solid #e0e5ec;
+	border-radius: var(--dioprix-surface-radius);
+	background: #fff;
+}
+.dioprix-loyalty-table__head,
+.dioprix-loyalty-level {
+	display: grid;
+	grid-template-columns: 30px 38px minmax(160px, 1.35fr) minmax(118px, .65fr) 54px minmax(124px, .72fr) 32px;
+	gap: 8px;
+	align-items: center;
+}
+.dioprix-loyalty-table__head {
+	min-height: 30px;
+	padding: 0 8px;
+	border-bottom: 1px solid #e4e8ee;
+	background: #f7f8fa;
+	color: #697386;
+	font-size: 10px;
+	font-weight: 700;
+	line-height: 1.1;
+	text-transform: uppercase;
+	letter-spacing: .035em;
+}
+.dioprix-loyalty-level-list { display: block; padding: 0; margin: 0; }
+.dioprix-loyalty-level {
+	min-height: 44px;
+	padding: 5px 8px;
+	border: 0;
+	border-bottom: 1px solid #edf0f4;
+	border-radius: 0;
+	background: #fff;
+	box-sizing: border-box;
+	transition: background .12s ease, opacity .12s ease, box-shadow .12s ease;
+}
+.dioprix-loyalty-level:last-child { border-bottom: 0; }
+.dioprix-loyalty-level:hover { background: #fbfafc; }
+.dioprix-loyalty-level.is-dragging {
+	opacity: .62;
+	background: #f6f1f9;
+	box-shadow: inset 3px 0 0 #764992;
+}
+.dioprix-loyalty-level label { display: block; margin: 0; padding: 0; }
+.dioprix-loyalty-level input:not([type="color"]),
+.dioprix-loyalty-level select {
+	width: 100%;
+	min-height: 30px;
+	height: 30px;
+	margin: 0;
+	padding-top: 1px;
+	padding-bottom: 1px;
+	font-size: 13px;
+	line-height: 28px;
+}
+
+.dioprix-loyalty-level__badge {
+	display: grid;
+	place-items: center;
+	width: 28px;
+	height: 28px;
+	border-radius: 50%;
+	background: color-mix(in srgb, var(--level-color) 14%, white);
+	color: var(--level-color);
+	font-size: 17px;
+}
+.dioprix-loyalty-grip,
+.dioprix-loyalty-delete {
+	display: grid;
+	place-items: center;
+	width: 27px;
+	height: 28px;
+	padding: 0;
+	border: 0;
+	border-radius: var(--dioprix-surface-radius);
+	background: transparent;
+	box-shadow: none;
+}
+.dioprix-loyalty-grip { color: #98a2b3; cursor: grab; touch-action: none; }
+.dioprix-loyalty-grip:active { cursor: grabbing; }
+.dioprix-loyalty-grip:hover,
+.dioprix-loyalty-grip:focus-visible { color: #764992; background: #f2edf5; }
+.dioprix-loyalty-delete { color: #b42318; cursor: pointer; }
+.dioprix-loyalty-delete:hover,
+.dioprix-loyalty-delete:focus-visible { color: #912018; background: #fef3f2; }
+.dioprix-loyalty-grip .dashicons,
+.dioprix-loyalty-delete .dashicons { width: 16px; height: 16px; font-size: 16px; }
+
+.dioprix-loyalty-color { display: flex !important; align-items: center; justify-content: flex-start; }
+.dioprix-loyalty-level input[type="color"] {
+	width: 28px;
+	height: 28px;
+	min-height: 28px;
+	padding: 0;
+	border: 2px solid #fff;
+	border-radius: 50%;
+	background: transparent;
+	box-shadow: 0 0 0 1px #c8d0db;
+	cursor: pointer;
+	overflow: hidden;
+}
+.dioprix-loyalty-level input[type="color"]::-webkit-color-swatch-wrapper { padding: 0; }
+.dioprix-loyalty-level input[type="color"]::-webkit-color-swatch { border: 0; border-radius: 50%; }
+.dioprix-loyalty-level input[type="color"]::-moz-color-swatch { border: 0; border-radius: 50%; }
+.dioprix-loyalty-level input[type="color"]:focus-visible { outline: 2px solid #764992; outline-offset: 3px; }
+
+.dioprix-loyalty-order-note {
+	margin: 8px 2px 0;
+	color: #7a8494;
+	font-size: 11px;
+	line-height: 1.35;
+}
+
+@media (max-width: 900px) {
+	.dioprix-loyalty-table { overflow-x: auto; }
+	.dioprix-loyalty-table__head,
+	.dioprix-loyalty-level { min-width: 720px; }
+	.dioprix-loyalty-levels__heading { align-items: flex-end; }
+}
+
+/* 0.50.5 — BOGO product-page controls: match quantity-tier field geometry. */
+.dioprix-rule-primary .dioprix-bogo-product-page--first th,
+.dioprix-rule-primary .dioprix-bogo-product-page--first td {
+	padding-top: 14px;
+}
+.dioprix-rule-primary .dioprix-bogo-product-page--first {
+	border-top: 1px solid #eef1f5;
+}
+.dioprix-rule-primary .dioprix-bogo-product-page input.regular-text {
+	width: min(100%, 340px);
+	min-height: 34px;
+	padding: 0 10px;
+	border: 1px solid #cbd5e2 !important;
+	border-radius: var(--dioprix-surface-radius) !important;
+	background: #fff;
+	box-shadow: 0 0 0 transparent;
+	box-sizing: border-box;
+}
+.dioprix-rule-primary .dioprix-bogo-product-page input.regular-text:focus {
+	border-color: #764992 !important;
+	box-shadow: 0 0 0 1px #764992;
+}
+.dioprix-rule-primary .dioprix-bogo-product-page .dioprix-inline-check {
+	display: inline-flex;
+	align-items: center;
+	gap: 7px;
+	min-height: 34px;
+}
+.dioprix-rule-primary .dioprix-bogo-product-page .description {
+	max-width: 480px;
+}
+.dioprix-rule-primary .dioprix-bogo-product-page--first + .dioprix-bogo-product-page th,
+.dioprix-rule-primary .dioprix-bogo-product-page--first + .dioprix-bogo-product-page td {
+	padding-top: 8px;
+}
+/* 0.50.23 bonus banner palettes */
+.dioprix-bonus-palette{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:12px}.dioprix-palette-option{--p:#874bab;display:flex;align-items:center;gap:9px;padding:11px 13px;border:1px solid #dfe3ea;border-radius:var(--dioprix-surface-radius);background:#fff;cursor:pointer}.dioprix-palette-option input{margin:0}.dioprix-palette-swatch{width:28px;height:18px;border-radius:99px;background:var(--p);box-shadow:inset 0 0 0 5px rgba(255, 255, 255,.28)}.dioprix-palette-option--blue{--p:#3988d5}.dioprix-palette-option--green{--p:#4c9b52}.dioprix-palette-option--orange{--p:#d27a27}.dioprix-palette-option--rose{--p:#9156b6}.dioprix-palette-option--neutral{--p:#687385}.dioprix-palette-option:has(input:checked){border-color:var(--p);box-shadow:0 0 0 1px var(--p)}@media(max-width:782px){.dioprix-bonus-palette{grid-template-columns:1fr 1fr}}
+
+/* Unified compact controls for the second-item rule. */
+.dioprix-rule-form .dioprix-row-second-item-discount input[type="number"],
+.dioprix-rule-form .dioprix-row-second-item-product-page input[type="text"],
+.dioprix-rule-form .dioprix-row-second-item-product-page input:not([type]) {
+	min-height: 32px;
+	border-radius: var(--dioprix-surface-radius, 4px);
+}
+.dioprix-rule-form .dioprix-row-second-item-product-page .regular-text { width: min(100%, 440px); }
+.dioprix-rule-form .dioprix-row-second-item-discount td { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; }
+.dioprix-rule-form .dioprix-row-second-item-discount .description { flex: 1 1 420px; margin: 0; }
+
+/* Shared admin loading state. Keeps button geometry stable. */
+.dioprix-admin--modern .button.dioprix-is-loading,
+.dioprix-admin--modern button.dioprix-is-loading,
+.dioprix-admin--modern input[type="submit"].dioprix-is-loading {
+	position: relative;
+	pointer-events: none;
+	opacity: .88;
+}
+.dioprix-admin--modern .button.dioprix-is-loading::after,
+.dioprix-admin--modern button.dioprix-is-loading::after {
+	width: 14px;
+	height: 14px;
+	margin-left: 8px;
+	border: 2px solid #fff;
+	border-right-color: rgba(255, 255, 255,.28);
+	border-radius: 50%;
+	box-sizing: border-box;
+	content: "";
+	animation: dioprix-spin .7s linear infinite;
+}
+.dioprix-admin--modern input[type="submit"].dioprix-is-loading { padding-right: 38px !important; }
+.dioprix-admin--modern input[type="submit"].dioprix-is-loading + .dioprix-submit-spinner {
+	display: inline-block;
+	width: 14px;
+	height: 14px;
+	margin-left: -28px;
+	margin-right: 14px;
+	vertical-align: -3px;
+	border: 2px solid #fff;
+	border-right-color: rgba(255, 255, 255,.28);
+	border-radius: 50%;
+	box-sizing: border-box;
+	animation: dioprix-spin .7s linear infinite;
+}
+@keyframes dioprix-spin { to { transform: rotate(360deg); } }
+
+/* 0.50.49 — one loading-spinner inset for every Dioprix admin action. */
+.dioprix-admin--modern .button.dioprix-is-loading,
+.dioprix-admin--modern button.dioprix-is-loading {
+	display:inline-flex;
+	align-items:center;
+	justify-content:center;
+	padding-right:16px !important;
+}
+.dioprix-admin--modern .button.dioprix-is-loading::after,
+.dioprix-admin--modern button.dioprix-is-loading::after { margin-left:10px; }
+.dioprix-admin--modern input[type="submit"].dioprix-is-loading { padding-right:42px !important; }
+.dioprix-admin--modern input[type="submit"].dioprix-is-loading + .dioprix-submit-spinner {
+	margin-left:-30px;
+	margin-right:16px;
+}
+
+/* 0.50.50 — every Dioprix loading button uses the same internal spinner inset. */
+.dioprix-admin--modern button.dioprix-is-loading,
+.dioprix-admin--modern .button.dioprix-is-loading {
+	--dioprix-spinner-size:14px;
+	--dioprix-spinner-gap:10px;
+	--dioprix-spinner-right:18px;
+	position:relative;
+	display:inline-flex;
+	align-items:center;
+	justify-content:center;
+	padding-right:calc(var(--dioprix-spinner-right) + var(--dioprix-spinner-size) + var(--dioprix-spinner-gap)) !important;
+}
+.dioprix-admin--modern button.dioprix-is-loading::after,
+.dioprix-admin--modern .button.dioprix-is-loading::after {
+	position:absolute;
+	right:var(--dioprix-spinner-right);
+	top:50%;
+	width:var(--dioprix-spinner-size);
+	height:var(--dioprix-spinner-size);
+	margin:0 !important;
+	transform:translateY(-50%);
+	border:2px solid #fff;
+	border-right-color:rgba(255, 255, 255,.28);
+	border-radius:50%;
+	box-sizing:border-box;
+	content:"";
+	animation:dioprix-spin-centered .7s linear infinite;
+}
+@keyframes dioprix-spin-centered { to { transform:translateY(-50%) rotate(360deg); } }
+
+/* 0.50.53 — simplified Promo Badge controls. */
+.dioprix-promo-simple__row{display:flex;align-items:center;gap:28px;flex-wrap:wrap;padding-top:4px}
+.dioprix-promo-simple__toggle{min-width:120px}
+.dioprix-badge-style-picker{display:flex;align-items:center;gap:14px}
+.dioprix-badge-style-option{position:relative;display:block;cursor:pointer}
+.dioprix-badge-style-option input{position:absolute;opacity:0;pointer-events:none}
+.dioprix-badge-style-preview{position:relative;display:block;width:72px;height:54px;border:1px solid #8fc7f2;border-radius: var(--dioprix-surface-radius);background:#eef7ff;box-sizing:border-box;transition:.15s ease}
+.dioprix-badge-style-preview:before{content:"";position:absolute;left:50%;top:7px;bottom:7px;width:1px;background:#82bce7}
+.dioprix-badge-style-preview i{position:absolute;display:block;background:#3498db;width:24px;height:18px;top:18px}
+.dioprix-badge-style-preview--edge-left i{left:-1px;transform:translateX(-45%);border-radius:50%;width:22px;height:22px;top:16px}
+.dioprix-badge-style-preview--inside-left i{left:9px}
+.dioprix-badge-style-preview--inside-right i{right:9px;width:18px;height:14px;top:10px;background:#d7ecfb;border:2px solid #82bce7}
+.dioprix-badge-style-option:has(input:checked) .dioprix-badge-style-preview{border-color:#2271b1;box-shadow:0 0 0 3px #fff,0 0 0 5px #72b8ea}
+.dioprix-badge-style-option:focus-within .dioprix-badge-style-preview{outline:2px solid #764992;outline-offset:3px}
+/* Keep the settings save action identical to Dioprix primary actions, including hover/loading. */
+.dioprix-admin--modern .dioprix-settings-actions .button-primary,
+.dioprix-admin--modern .dioprix-settings-actions .button-primary:visited{border-color:#764992!important;background:#764992!important;color:#fff!important;box-shadow:none!important}
+.dioprix-admin--modern .dioprix-settings-actions .button-primary:hover,
+.dioprix-admin--modern .dioprix-settings-actions .button-primary:focus{border-color:#5b3870!important;background:#5b3870!important;color:#fff!important}
+.dioprix-admin--modern .dioprix-settings-actions .button-primary.dioprix-is-loading,
+.dioprix-admin--modern .dioprix-settings-actions .button-primary.dioprix-is-loading:hover,
+.dioprix-admin--modern .dioprix-settings-actions .button-primary.dioprix-is-loading:focus{border-color:#764992!important;background:#764992!important;color:#fff!important}
+
+
+/* 0.50.55 — visual promo badge position chooser, matching theme-style Bubble Style controls. */
+.dioprix-promo-simple__row{align-items:flex-start;justify-content:space-between;gap:28px}
+.dioprix-badge-style-picker{display:flex;align-items:flex-start;gap:18px;flex-wrap:wrap}
+.dioprix-badge-style-option{display:flex;flex-direction:column;align-items:center;gap:7px;cursor:pointer;color:#596274;font-weight:600}
+.dioprix-badge-style-option input{position:absolute!important;opacity:0!important;width:1px!important;height:1px!important;pointer-events:none}
+.dioprix-badge-style-option small{font-size:11px;line-height:1.2;text-align:center;max-width:92px}
+.dioprix-badge-style-preview{position:relative;display:block;width:82px;height:64px;padding:6px;border:1px solid #a8c9e8;border-radius: var(--dioprix-surface-radius);background:#f6fbff;box-sizing:border-box;transition:border-color .15s ease,box-shadow .15s ease,transform .15s ease}
+.dioprix-badge-preview-image{position:absolute;inset:7px;border:1px solid #87b9df;background:#edf6fc;box-sizing:border-box}
+.dioprix-badge-preview-image:after{content:"";position:absolute;left:50%;top:0;bottom:0;border-left:1px solid rgba(71, 151, 210,.28)}
+.dioprix-badge-style-preview i{position:absolute;z-index:2;display:block;width:25px;height:17px;background:#3b9bd8;top:13px;border-radius:1px}
+.dioprix-badge-style-preview--edge-left i{left:0;transform:translateX(-18%);width:18px;height:28px;top:18px;border-radius:50%}
+.dioprix-badge-style-preview--inside-left i{left:13px}
+.dioprix-badge-style-preview--inside-right i{right:13px;left:auto}
+.dioprix-badge-style-option:hover .dioprix-badge-style-preview{border-color:#72b8ea}
+.dioprix-badge-style-option:has(input:checked) .dioprix-badge-style-preview{border-color:#2271b1;box-shadow:0 0 0 3px #fff,0 0 0 5px #72b8ea}
+.dioprix-badge-style-option:has(input:checked) small{color:#2271b1}
+.dioprix-badge-style-option:focus-within .dioprix-badge-style-preview{outline:2px solid #764992;outline-offset:4px}
+/* Save Settings uses the exact Dioprix primary-button palette in every interactive state. */
+.dioprix-admin--modern button.dioprix-settings-save,
+.dioprix-admin--modern button.dioprix-settings-save:visited,
+.dioprix-admin--modern button.dioprix-settings-save:hover,
+.dioprix-admin--modern button.dioprix-settings-save:focus,
+.dioprix-admin--modern button.dioprix-settings-save:active{background:#764992!important;border-color:#764992!important;color:#fff!important;box-shadow:none!important;outline:none}
+.dioprix-admin--modern button.dioprix-settings-save:hover{filter:brightness(.94)}
+.dioprix-admin--modern button.dioprix-settings-save.dioprix-is-loading{background:#764992!important;border-color:#764992!important;color:#fff!important;filter:none}
+
+
+/* 0.50.56 — compact Dioprix promo badge position control. */
+.dioprix-promo-simple__row{display:flex;align-items:center;justify-content:space-between;gap:22px;flex-wrap:nowrap;padding-top:6px}
+.dioprix-badge-style-picker{display:flex;align-items:flex-start;gap:10px;flex-wrap:nowrap}
+.dioprix-badge-style-option{display:flex;flex-direction:column;align-items:center;gap:5px;color:#5d526b;font-weight:600}
+.dioprix-badge-style-option small{font-size:10px;line-height:1.15;max-width:72px;color:#5d526b}
+.dioprix-badge-style-preview{width:58px;height:46px;padding:4px;border:1px solid #bca7c9;border-radius:4px;background:#faf9fb}
+.dioprix-badge-preview-image{inset:5px;border-color:#9f81b2;background:#f5f0f8}
+.dioprix-badge-preview-image:after{border-left-color:rgba(118, 73, 146,.20)}
+.dioprix-badge-style-preview i{width:19px;height:11px;top:10px;background:#764992;border-radius:1px}
+.dioprix-badge-style-preview--edge-left i{left:0;top:10px;width:19px;height:11px;transform:translateX(-18%);border-radius:1px}
+.dioprix-badge-style-preview--inside-left i{left:9px}
+.dioprix-badge-style-preview--inside-right i{right:9px;left:auto}
+.dioprix-badge-style-option:hover .dioprix-badge-style-preview{border-color:#81569c}
+.dioprix-badge-style-option:has(input:checked) .dioprix-badge-style-preview{border-color:#764992;box-shadow:0 0 0 2px #fff,0 0 0 4px #8f60ac}
+.dioprix-badge-style-option:has(input:checked) small{color:#764992}
+.dioprix-promo-simple__toggle{min-width:112px;margin-left:auto;justify-content:flex-end}
+@media (max-width:782px){.dioprix-promo-simple__row{align-items:flex-start;flex-wrap:wrap}.dioprix-promo-simple__toggle{margin-left:0}}
+
+
+/* 0.50.57 — tighter promo badge settings composition. */
+.dioprix-promo-simple{padding-top:16px!important;padding-bottom:16px!important}
+.dioprix-promo-simple .dioprix-section-heading{margin-bottom:8px!important}
+.dioprix-promo-simple__row{justify-content:flex-start!important;gap:16px!important;padding-top:0!important;min-height:54px}
+.dioprix-badge-style-picker{gap:8px!important;flex:0 0 auto}
+.dioprix-badge-style-option{display:block!important}
+.dioprix-badge-style-option small{display:none!important}
+.dioprix-badge-style-preview{width:52px!important;height:40px!important}
+.dioprix-promo-simple__help{margin:0!important;max-width:440px;font-size:13px;line-height:1.4;color:#697386}
+.dioprix-promo-simple__toggle{margin-left:auto!important;min-width:96px!important}
+@media (max-width:782px){.dioprix-promo-simple__row{flex-wrap:wrap!important}.dioprix-promo-simple__help{order:2;flex:1 1 220px}.dioprix-promo-simple__toggle{margin-left:0!important}}
+
+/* 0.50.59: original wordmark and far-right action on dashboard only. */
+.dioprix-home .dioprix-home-hero { gap: 28px; }
+.dioprix-home .dioprix-home-hero > .dioprix-home-hero__content { display:flex; align-items:center; gap:30px; flex:1 1 auto; max-width:none; min-width:0; }
+.dioprix-home-hero__logo { display:block; width:clamp(205px, 27%, 355px); height:auto; flex:0 0 auto; object-fit:contain; }
+.dioprix-home-hero__copy { min-width:0; flex:1 1 auto; }
+.dioprix-home .dioprix-home-hero > .button { margin-left:auto; flex-shrink:0; }
+@media (max-width:1100px) { .dioprix-home .dioprix-home-hero > .dioprix-home-hero__content { gap:18px; } .dioprix-home-hero__logo { width:210px; } .dioprix-home .dioprix-home-hero h1 { font-size:26px; } }
+@media (max-width:780px) { .dioprix-home .dioprix-home-hero { flex-wrap:wrap; } .dioprix-home .dioprix-home-hero > .dioprix-home-hero__content { flex-wrap:wrap; flex-basis:100%; } .dioprix-home-hero__logo { width:min(310px,100%); } .dioprix-home .dioprix-home-hero > .button { margin-left:auto; } }
+
+/* 0.50.60: lighter dashboard banner; original logo file remains untouched. */
+.dioprix-home .dioprix-home-hero {
+    background: linear-gradient(112deg, #c39bdb 0%, #a16ac2 46%, #9f50cf 100%);
+    box-shadow: 0 10px 24px rgba(118, 73, 146, .12);
+}
+.dioprix-home .dioprix-home-hero > .dioprix-home-hero__content { gap: 26px; }
+.dioprix-home .dioprix-home-hero__logo { width: clamp(205px, 27%, 355px); }
+.dioprix-home .dioprix-home-hero__copy {
+    border-left: 1px solid rgba(255, 255, 255,.72);
+    padding-left: 26px;
+}
+.dioprix-home .dioprix-home-hero::after { border-color: rgba(255, 255, 255,.25); }
+@media (max-width: 1100px) {
+    .dioprix-home .dioprix-home-hero > .dioprix-home-hero__content { gap: 18px; }
+    .dioprix-home .dioprix-home-hero__copy { padding-left: 18px; }
+}
+@media (max-width: 780px) {
+    .dioprix-home .dioprix-home-hero__copy { border-left: 0; padding-left: 0; }
+}
+
+/* 0.50.61: keep the approved wordmark intact; avoid theme/image effects. */
+.dioprix-home .dioprix-home-hero img.dioprix-home-hero__logo {
+  max-width: 100%; height: auto; transform: none; scale: 1; filter: none;
+  border: 0; border-radius: 0; padding: 0; margin: 0;
+  object-fit: contain; object-position: center;
+}
+
+/* Keep the promotion badge text field aligned with the other rule inputs. */
+.dioprix-rule-form .dioprix-promo-badge-settings input#dlv_sdr_promo_badge_text { box-sizing: border-box; width: min(100%, 440px); min-height: 38px; }
+
+/* Rule editor: uniform controls, compact rows, and accessible contextual help. */
+.dioprix-rule-form .form-table th,
+.dioprix-rule-form .form-table td { vertical-align: middle; padding-top: 10px; padding-bottom: 10px; }
+.dioprix-rule-form .form-table td { line-height: 1.45; }
+.dioprix-rule-form input.regular-text { width: min(100%, 440px) !important; min-height: 34px; height: 34px; box-sizing: border-box; box-shadow: none !important; }
+.dioprix-rule-form input.regular-text:focus { box-shadow: none !important; }
+.dioprix-rule-form .dioprix-help-holder { display: inline-flex; position: relative; vertical-align: middle; margin-left: 9px; }
+.dioprix-rule-form .dioprix-help-button { display: inline-flex; justify-content: center; align-items: center; width: 20px; height: 20px; padding: 0; border: 0; border-radius: 50%; background: #764992; color: #fff; font-size: 13px; font-weight: 700; cursor: pointer; line-height: 1; }
+.dioprix-rule-form .dioprix-help-button:focus-visible { outline: 2px solid #764992; outline-offset: 3px; }
+.dioprix-rule-form .dioprix-help-popover { display: none; position: absolute; z-index: 50; top: calc(100% + 8px); left: 0; width: max-content; max-width: min(340px, 70vw); margin: 0; padding: 10px 12px; border: 1px solid #ded0e6; border-radius: 4px; background: #fff; color: #33435a; box-shadow: 0 5px 18px rgba(40, 20, 65,.12); white-space: normal; }
+.dioprix-rule-form .dioprix-help-holder.is-open .dioprix-help-popover { display: block; }
+.dioprix-rule-form .dioprix-field-invalid { border: 1px solid #d63638 !important; box-shadow: 0 0 0 1px #d63638 !important; }
+.dioprix-rule-form .dioprix-field-error { display: inline-block; margin-left: 10px; color: #b32d2e; font-size: 12px; font-weight: 600; vertical-align: middle; }
+
+/* 0.50.71: viewport-aware hover help, with a pointer aimed at its trigger. */
+.dioprix-rule-form .dioprix-help-popover {
+ position: fixed !important; z-index: 100000 !important; max-width: calc(100vw - 24px) !important;
+ box-sizing: border-box; margin: 0 !important; pointer-events: none;
+ box-shadow: 0 6px 20px rgba(40, 20, 65,.12);
+}
+.dioprix-rule-form .dioprix-help-popover::before,
+.dioprix-rule-form .dioprix-help-popover::after {
+ content: ''; position: absolute; left: var(--dioprix-arrow-x, 15px);
+ transform: translateX(-50%); width: 0; height: 0;
+ border-left: 8px solid transparent; border-right: 8px solid transparent;
+}
+.dioprix-rule-form .dioprix-help-popover::before { top: -9px; border-bottom: 9px solid #ded0e6; }
+.dioprix-rule-form .dioprix-help-popover::after { top: -7px; border-bottom: 8px solid #fff; }
+.dioprix-rule-form .dioprix-help-popover.is-above::before { top: auto; bottom: -9px; border-bottom: 0; border-top: 9px solid #ded0e6; }
+.dioprix-rule-form .dioprix-help-popover.is-above::after { top: auto; bottom: -7px; border-bottom: 0; border-top: 8px solid #fff; }
+.dioprix-admin--modern .dioprix-editor-card .button-primary,
+.dioprix-admin--modern .dioprix-editor-card .button-primary:visited,
+.dioprix-admin--modern .dioprix-rule-form .button-primary,
+.dioprix-admin--modern .dioprix-rule-form .button-primary:visited {
+ background: #764992 !important; border-color: #764992 !important; color: #fff !important; box-shadow: none !important;
+}
+.dioprix-admin--modern .dioprix-editor-card .button-primary:hover,
+.dioprix-admin--modern .dioprix-editor-card .button-primary:focus,
+.dioprix-admin--modern .dioprix-rule-form .button-primary:hover,
+.dioprix-admin--modern .dioprix-rule-form .button-primary:focus {
+ background: #5b3870 !important; border-color: #5b3870 !important; color: #fff !important; box-shadow: none !important;
+}
+
+/* 0.50.72: remove theme/WordPress inset treatment from the offer text fields. */
+.dioprix-admin--modern .dioprix-rule-form input#dlv_sdr_second_item_product_page_left_text,
+.dioprix-admin--modern .dioprix-rule-form input#dlv_sdr_second_item_product_page_right_text,
+.dioprix-admin--modern .dioprix-rule-form input#dlv_sdr_bogo_product_page_left_text,
+.dioprix-admin--modern .dioprix-rule-form input#dlv_sdr_bogo_product_page_right_text {
+  -webkit-appearance: none !important;
+  appearance: none !important;
+  width: 440px !important; max-width: calc(100vw - 120px);
+  height: 34px !important;
+  min-height: 34px !important;
+  padding: 5px 10px !important;
+  border: 1px solid #c8d3e1 !important;
+  border-radius: 4px !important;
+  background: #fff !important;
+  background-image: none !important;
+  box-shadow: none !important;
+  -webkit-box-shadow: none !important;
+  outline: none;
+  box-sizing: border-box !important;
+}
+.dioprix-admin--modern .dioprix-rule-form input#dlv_sdr_second_item_product_page_left_text:focus,
+.dioprix-admin--modern .dioprix-rule-form input#dlv_sdr_second_item_product_page_right_text:focus,
+.dioprix-admin--modern .dioprix-rule-form input#dlv_sdr_bogo_product_page_left_text:focus,
+.dioprix-admin--modern .dioprix-rule-form input#dlv_sdr_bogo_product_page_right_text:focus {
+  border-color: #764992 !important;
+  box-shadow: none !important;
+  -webkit-box-shadow: none !important;
+  outline: 2px solid transparent;
+}
+/* Hero CTA: retain the plugin's purple palette across theme hover/focus states. */
+.dioprix-admin--modern .dioprix-home .dioprix-home-hero > a.button,
+.dioprix-admin--modern .dioprix-home .dioprix-home-hero > a.button:visited {
+  background: #764992 !important;
+  border-color: #764992 !important;
+  color: #fff !important;
+  box-shadow: none !important;
+}
+.dioprix-admin--modern .dioprix-home .dioprix-home-hero > a.button:hover,
+.dioprix-admin--modern .dioprix-home .dioprix-home-hero > a.button:focus,
+.dioprix-admin--modern .dioprix-home .dioprix-home-hero > a.button:active {
+  background: #5b3870 !important;
+  border-color: #5b3870 !important;
+  color: #fff !important;
+  box-shadow: none !important;
+}
+
+/* 0.50.73: tier help belongs on the same line, immediately right of Add tier. */
+.dioprix-rule-form .dioprix-tier-editor > .dioprix-help-holder {
+  display: inline-flex !important; vertical-align: middle !important; margin: 2px 0 0 10px !important;
+  align-items: center; white-space: nowrap;
+}
+.dioprix-rule-form .dioprix-tier-editor > .dioprix-help-holder .dioprix-help-button { vertical-align: middle; }
+/* Dashboard is itself the .dioprix-home element: previous descendant selector never matched. */
+.wrap.dioprix-home.dioprix-admin--modern .dioprix-home-hero > a.button.button-primary,
+.wrap.dioprix-home.dioprix-admin--modern .dioprix-home-hero > a.button.button-primary:visited {
+  background-color: #764992 !important; border-color: #764992 !important; color: #fff !important;
+  background-image: none !important; box-shadow: none !important; text-shadow: none !important;
+}
+.wrap.dioprix-home.dioprix-admin--modern .dioprix-home-hero > a.button.button-primary:hover,
+.wrap.dioprix-home.dioprix-admin--modern .dioprix-home-hero > a.button.button-primary:focus,
+.wrap.dioprix-home.dioprix-admin--modern .dioprix-home-hero > a.button.button-primary:active {
+  background-color: #5b3870 !important; border-color: #5b3870 !important; color: #fff !important;
+  background-image: none !important; box-shadow: none !important; text-shadow: none !important;
+}
+
+/* 0.50.76: all banner create-rule CTAs start white and turn purple on hover. */
+.wrap.dioprix-admin .dioprix-hero > a.button.button-primary,
+.wrap.dioprix-admin .dioprix-hero > a.button.button-primary:visited,
+.wrap.dioprix-home .dioprix-home-hero > a.button.button-primary,
+.wrap.dioprix-home .dioprix-home-hero > a.button.button-primary:visited {
+ background: #fff !important; background-image:none !important; border-color:#fff !important;
+ color:#764992 !important; box-shadow:none !important; text-shadow:none !important;
+}
+.wrap.dioprix-admin .dioprix-hero > a.button.button-primary:hover,
+.wrap.dioprix-admin .dioprix-hero > a.button.button-primary:focus-visible,
+.wrap.dioprix-home .dioprix-home-hero > a.button.button-primary:hover,
+.wrap.dioprix-home .dioprix-home-hero > a.button.button-primary:focus-visible {
+ background:#764992 !important; background-image:none !important; border-color:#764992 !important;
+ color:#fff !important; box-shadow:none !important;
+}
+/* Attribute selector is always visible in its own section. */
+.dioprix-rule-form input#dlv_sdr_scope[value="attributes"] ~ * { }
+.dioprix-rule-form[data-fixed-scope="true"] tr.dioprix-row-attributes:not([hidden]) { display:table-row; }
+
+/* 0.50.78: banner create-rule CTAs: white by default, light violet on hover/focus (all pages, incl. Home). */
+body.wp-admin .wrap.dioprix-admin--modern .dioprix-hero > a.button.button-primary,
+body.wp-admin .wrap.dioprix-admin--modern .dioprix-hero > a.button.button-primary:visited {
+  background: #fff !important; background-image: none !important; border-color: #fff !important;
+  color: #5b3772 !important; box-shadow: none !important; text-shadow: none !important;
+  transition: background-color .15s ease, border-color .15s ease, color .15s ease;
+}
+body.wp-admin .wrap.dioprix-admin--modern .dioprix-hero > a.button.button-primary:hover,
+body.wp-admin .wrap.dioprix-admin--modern .dioprix-hero > a.button.button-primary:focus,
+body.wp-admin .wrap.dioprix-admin--modern .dioprix-hero > a.button.button-primary:focus-visible,
+body.wp-admin .wrap.dioprix-admin--modern .dioprix-hero > a.button.button-primary:active {
+  background: #f0e4f7 !important; background-image: none !important; border-color: #f0e4f7 !important;
+  color: #5b3870 !important; box-shadow: none !important; text-shadow: none !important;
+}
+body.wp-admin .wrap.dioprix-admin--modern .dioprix-hero > a.button.button-primary:focus-visible {
+  outline: 2px solid #fff !important; outline-offset: 2px;
+}
+
+/* 0.51.0: announcement bar admin UI */
+.dioprix-announce-preview { display:inline-block; padding:8px 14px; border-radius:4px; background:#54316a; color:#fff; font-size:13px; line-height:1.4; }
+.dioprix-announce-preview a, .dioprix-announce-preview a:visited { color:inherit; font-weight:700; text-decoration:underline; margin-left:4px; }
+.dioprix-announce-preview--dark { background:#1d2327; color:#fff; }
+.dioprix-announce-preview--red { background:#b42318; color:#fff; }
+.dioprix-announce-preview--green { background:#0f6b46; color:#fff; }
+.dioprix-announce-preview--gold { background:#f6c544; color:#1d2327; }
+.dioprix-announce-card .dioprix-section-heading { display:flex; justify-content:space-between; align-items:flex-start; gap:16px; }
+.dioprix-announce-fields { display:grid; gap:14px; margin:8px 0 18px; }
+.dioprix-announce-palettes { display:flex; flex-wrap:wrap; gap:8px; margin:0; padding:0; border:0; }
+.dioprix-announce-palettes legend { margin-bottom:8px; font-weight:600; }
+.dioprix-announce-palette input { position:absolute; opacity:0; }
+.dioprix-announce-palette .dioprix-announce-preview { cursor:pointer; outline:2px solid transparent; outline-offset:2px; min-width:64px; text-align:center; }
+.dioprix-announce-palette input:checked + .dioprix-announce-preview { outline-color:#764992; }
+.dioprix-announce-palette input:focus-visible + .dioprix-announce-preview { outline-color:#2271b1; }
+.dioprix-announce-rules { margin:0; display:grid; gap:8px; }
+.dioprix-announce-rules li { margin:0; padding:10px 12px; border:1px solid #e3e6ec; border-radius:4px; background:#fafbfc; }
+.dioprix-announce-status { display:inline-block; margin-right:6px; padding:2px 8px; border-radius:4px; background:#eef0f3; color:#50575e; font-size:11px; font-weight:600; }
+.dioprix-announce-status.is-live { background:#e7f6ec; color:#0f6b46; }
+
+/* 0.52.0: Home KPI cards (same layout as the shipping plugin). */
+.dioprix-kpis { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin: 16px 0; }
+.dioprix-admin--modern .dioprix-kpi { position: relative; display: flex; align-items: center; gap: 16px; min-height: 96px; padding: 18px 22px 18px 26px; overflow: hidden; border: 1px solid #e3e6ec; border-radius: 4px; background: #fff; color: #262b36; text-decoration: none; box-shadow: 0 1px 2px rgba(16, 24, 40, .04); transition: box-shadow .15s ease, transform .15s ease; }
+.dioprix-admin--modern .dioprix-kpi:hover, .dioprix-admin--modern .dioprix-kpi:focus { color: #262b36; box-shadow: 0 6px 18px rgba(16, 24, 40, .08); transform: translateY(-1px); }
+.dioprix-admin--modern .dioprix-kpi:focus-visible { outline: 2px solid #764992; outline-offset: 2px; }
+.dioprix-kpi::before { position: absolute; top: 0; bottom: 0; left: 0; width: 6px; background: var(--kpi-accent); content: ''; }
+.dioprix-kpi__icon.dashicons { display: inline-flex; flex: 0 0 52px; align-items: center; justify-content: center; width: 52px; height: 52px; border-radius: 4px; background: var(--kpi-tint); color: var(--kpi-accent); font-size: 26px; }
+.dioprix-kpi__text { display: flex; flex: 1 1 auto; flex-direction: column; gap: 4px; min-width: 0; }
+.dioprix-kpi__title { color: #3c4352; font-size: 15px; font-weight: 500; line-height: 1.3; }
+.dioprix-kpi__sub { color: #6b7385; font-size: 12.5px; line-height: 1.35; }
+.dioprix-kpi__value { flex: 0 0 auto; color: #1d2327; font-size: 34px; font-weight: 700; line-height: 1; }
+.dioprix-kpi--blue { --kpi-accent: #3d6fd6; --kpi-tint: #eef3fc; }
+.dioprix-kpi--green { --kpi-accent: #3f9a80; --kpi-tint: #e9f5f1; }
+.dioprix-kpi--orange { --kpi-accent: #e08b3a; --kpi-tint: #fdf1e6; }
+.dioprix-kpi--violet { --kpi-accent: #764992; --kpi-tint: #f4eef7; }
+@media (max-width: 1100px) { .dioprix-kpis { grid-template-columns: 1fr; } }
+@media (max-width: 600px) { .dioprix-kpis { grid-template-columns: 1fr; } }
+
+/* 0.52.0: switches never show an Enabled/Disabled caption. */
+.dioprix-switch > b { display: none !important; }
+
+/* 0.52.0: split card (title left, settings panel right) — same pattern as the shipping plugin. */
+.dioprix-split-card { display: grid; grid-template-columns: minmax(220px, 300px) minmax(0, 1fr); gap: 28px; align-items: start; margin-bottom: 16px; }
+.dioprix-split-card__head { display: flex; align-items: flex-start; gap: 14px; }
+.dioprix-split-card__head h2 { margin: 2px 0 6px; font-size: 19px; line-height: 1.3; }
+.dioprix-split-card__head p { margin: 0; color: #646d7e; font-size: 13px; line-height: 1.5; }
+.dioprix-split-card__icon.dashicons { display: inline-flex; flex: 0 0 44px; align-items: center; justify-content: center; width: 44px; height: 44px; border-radius: 4px; background: #f4eef7; color: #764992; font-size: 22px; }
+.dioprix-split-card__body { display: grid; gap: 18px; padding: 22px; border: 1px solid #e6e8ef; border-radius: 4px; background: #f8f9fc; }
+.dioprix-split-card__row { display: grid; grid-template-columns: minmax(220px, 1fr) minmax(0, 1.4fr); gap: 20px; align-items: start; }
+.dioprix-toggle-box { display: flex; align-items: center; gap: 14px; padding: 16px 18px; border: 1px solid #e3e6ec; border-radius: 4px; background: #fff; cursor: pointer; }
+.dioprix-toggle-box .dioprix-switch { display: inline-flex; }
+.dioprix-toggle-box__text { color: #3c4352; font-size: 14px; line-height: 1.45; }
+.dioprix-color-fields { display: grid; gap: 14px; }
+.dioprix-field-label { display: block; margin-bottom: 6px; color: #262b36; font-size: 13px; font-weight: 600; }
+.dioprix-color-field .wp-picker-container { display: block; }
+.dioprix-split-card__grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px 20px; align-items: start; }
+.dioprix-field-inline input[type="number"] { min-height: 38px; }
+.dioprix-field select { min-height: 38px; }
+.dioprix-field { display: block; margin: 0; }
+.dioprix-field select, .dioprix-field > select { width: 100%; max-width: none; }
+.dioprix-field-inline { display: inline-flex; align-items: center; gap: 8px; color: #3c4352; }
+.dioprix-field-inline input[type="number"] { width: 80px; }
+.dioprix-field--wide { grid-column: 1 / -1; }
+.dioprix-split-card__actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
+.dioprix-split-card__actions .button { display: inline-flex; align-items: center; gap: 6px; }
+.dioprix-split-card__actions .button .dashicons { width: 16px; height: 16px; font-size: 16px; }
+.dioprix-ab-preview { display: grid; gap: 6px; }
+.dioprix-ab-preview__label { color: #646d7e; font-size: 12px; font-weight: 600; text-transform: uppercase; letter-spacing: .04em; }
+.dioprix-ab-preview__bar { position: relative; display: block; padding: 11px 44px; border-radius: 4px; background: var(--dioprix-ab-bg, #54316a); color: var(--dioprix-ab-fg, #fff); font-size: 13.5px; text-align: center; }
+.dioprix-ab-preview__bar u { margin-left: 6px; font-weight: 700; text-underline-offset: 3px; }
+.dioprix-ab-preview__bar i { position: absolute; top: 50%; right: 14px; transform: translateY(-50%); font-size: 18px; font-style: normal; }
+.dioprix-ab-rules { display: grid; gap: 8px; margin: 0; }
+.dioprix-ab-rule { display: grid; grid-template-columns: auto minmax(0, 1fr) auto auto; gap: 14px; align-items: center; margin: 0; padding: 12px 16px; border: 1px solid #e3e6ec; border-radius: 4px; background: #fff; }
+.dioprix-ab-rule .dioprix-switch { display: inline-flex; }
+.dioprix-ab-rule__main { display: flex; flex-direction: column; gap: 3px; min-width: 0; }
+.dioprix-ab-rule__name { font-weight: 600; text-decoration: none; }
+.dioprix-ab-rule__text { overflow: hidden; color: #646d7e; font-size: 12.5px; text-overflow: ellipsis; white-space: nowrap; }
+.dioprix-ab-rule__meta { color: #646d7e; font-size: 12px; white-space: nowrap; }
+.dioprix-ab-rule__status { padding: 3px 10px; border-radius: 4px; background: #eef0f3; color: #50575e; font-size: 11.5px; font-weight: 600; white-space: nowrap; }
+.dioprix-ab-rule__status.is-live { background: #e7f6ec; color: #0f6b46; }
+@media (max-width: 1100px) { .dioprix-split-card, .dioprix-split-card__row { grid-template-columns: 1fr; } }
+@media (max-width: 782px) { .dioprix-split-card__grid { grid-template-columns: 1fr; } .dioprix-ab-rule { grid-template-columns: auto minmax(0, 1fr); } .dioprix-ab-rule__meta, .dioprix-ab-rule__status { grid-column: 2; justify-self: start; } }
+
+/* 0.52.0: Storefront & compatibility as two aligned cards. */
+.dioprix-pair-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; align-items: stretch; }
+.dioprix-pair-card { display: flex; flex-direction: column; gap: 14px; margin: 0; }
+.dioprix-pair-card__head { display: flex; align-items: center; gap: 14px; }
+.dioprix-pair-card__head > div { flex: 1 1 auto; min-width: 0; }
+.dioprix-pair-card__head h2 { margin: 2px 0 0; font-size: 18px; line-height: 1.3; }
+.dioprix-pair-card__switch { display: inline-flex; flex: 0 0 auto; }
+.dioprix-pair-card__text { flex: 1 1 auto; margin: 0; color: #646d7e; font-size: 13px; line-height: 1.55; }
+.dioprix-pair-card .dioprix-field { margin-top: auto; }
+@media (max-width: 960px) { .dioprix-pair-grid { grid-template-columns: 1fr; } }
+
+/* 0.53.0: announcement placement fields and per-promotion texts. */
+.dioprix-field[hidden] { display: none !important; }
+.dioprix-field .description { display: block; margin-top: 6px; color: #646d7e; font-size: 12.5px; line-height: 1.5; }
+.dioprix-field input.regular-text { width: 100%; max-width: none; min-height: 38px; }
+.dioprix-shortcode { display: inline-block; padding: 6px 10px; border-radius: 4px; background: #fff; border: 1px solid #e3e6ec; font-size: 13px; user-select: all; }
+.dioprix-field--align { align-self: end; min-height: 38px; display: flex; align-items: center; gap: 8px; }
+.dioprix-ab-help { margin: 0; color: #646d7e; font-size: 12.5px; line-height: 1.55; }
+.dioprix-ab-rule__input { width: 100%; min-height: 34px; margin-top: 4px; font-size: 13px; }
+.dioprix-ab-rule__input::placeholder { color: #8b93a3; opacity: 1; }
+
+/* 0.54.0: compact Home cards. */
+.dioprix-admin--modern .dioprix-kpi { min-height: 0; padding: 14px 18px 14px 22px; gap: 14px; }
+.dioprix-kpi__icon.dashicons { flex-basis: 42px; width: 42px; height: 42px; font-size: 22px; border-radius: 4px; }
+.dioprix-kpi__title { font-size: 14px; }
+.dioprix-kpi__sub { font-size: 12px; }
+.dioprix-kpi__value { font-size: 28px; }
+.dioprix-kpis { gap: 14px; margin: 14px 0; }
+
+/* 0.54.0: collapsible settings sections. */
+.dioprix-collapse { margin: 0 0 14px; padding: 0 !important; }
+.dioprix-collapse__summary { display: flex; align-items: center; gap: 12px; padding: 16px 20px; cursor: pointer; list-style: none; }
+.dioprix-collapse__summary::-webkit-details-marker { display: none; }
+.dioprix-collapse__summary:focus-visible { outline: 2px solid #764992; outline-offset: -2px; border-radius: 4px; }
+.dioprix-collapse__title { color: #1d2327; font-size: 17px; font-weight: 600; line-height: 1.3; }
+.dioprix-collapse__state { margin-left: auto; padding: 3px 10px; border-radius: 4px; background: #eef0f3; color: #50575e; font-size: 12px; font-weight: 600; white-space: nowrap; }
+.dioprix-collapse__state.is-on { background: #e7f6ec; color: #0f6b46; }
+.dioprix-collapse__chevron.dashicons { color: #646d7e; transition: transform .15s ease; }
+.dioprix-collapse[open] .dioprix-collapse__chevron { transform: rotate(180deg); }
+.dioprix-collapse__body { display: grid; gap: 18px; margin: 0 20px 20px; padding: 20px; border: 1px solid #e6e8ef; border-radius: 4px; background: #f8f9fc; }
+.dioprix-collapse .dioprix-split-card__icon.dashicons { flex-basis: 38px; width: 38px; height: 38px; font-size: 20px; }
+.dioprix-ab-top-row { display: grid; grid-template-columns: minmax(240px, 1.2fr) minmax(0, 1fr) minmax(0, 1fr); gap: 20px; align-items: end; }
+.dioprix-ab-top-row .dioprix-toggle-box { padding: 12px 16px; }
+@media (max-width: 1100px) { .dioprix-ab-top-row { grid-template-columns: 1fr 1fr; } .dioprix-ab-top-row .dioprix-toggle-box { grid-column: 1 / -1; } }
+
+/* 0.54.0: "?" help on the settings page (same look as in the rule editor). */
+.dioprix-settings .dioprix-help-holder { position: relative; display: inline-flex; vertical-align: middle; margin-left: 8px; }
+.dioprix-settings .dioprix-help-button { display: inline-flex; align-items: center; justify-content: center; width: 20px; height: 20px; padding: 0; border: 0; border-radius: 50%; background: #764992; color: #fff; font-size: 13px; font-weight: 700; line-height: 1; cursor: pointer; }
+.dioprix-settings .dioprix-help-button:focus-visible { outline: 2px solid #764992; outline-offset: 3px; }
+.dioprix-settings .dioprix-help-popover { display: none; position: absolute; z-index: 60; top: calc(100% + 8px); left: -10px; width: max-content; max-width: min(360px, 70vw); padding: 10px 12px; border: 1px solid #ded0e6; border-radius: 4px; background: #fff; color: #33435a; font-size: 13px; font-weight: 400; line-height: 1.5; text-transform: none; letter-spacing: 0; white-space: normal; box-shadow: 0 5px 18px rgba(40, 20, 65, .12); }
+.dioprix-settings .dioprix-help-holder.is-open .dioprix-help-popover { display: block; }
+.dioprix-settings .dioprix-field-label { display: flex; align-items: center; }
+
+/* 0.55.0: bar settings bottom row — interval and name option on the left, site preview on the right. */
+.dioprix-ab-bottom-row { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 16px 24px; }
+.dioprix-ab-bottom-row__left { display: grid; gap: 14px; }
+.dioprix-ab-bottom-row__right { margin-left: auto; }
+.dioprix-ab-bottom-row__right .dioprix-help-popover { left: auto; right: -10px; }
+
+/* 0.55.0: "?" hints open on hover (click and keyboard focus still work, e.g. on touch screens). */
+.dioprix-help-holder::after { position: absolute; top: 100%; left: -6px; right: -6px; height: 12px; content: ''; }
+.dioprix-settings .dioprix-help-holder:hover .dioprix-help-popover,
+.dioprix-settings .dioprix-help-holder:focus-within .dioprix-help-popover,
+.dioprix-rule-form .dioprix-help-holder:hover .dioprix-help-popover,
+.dioprix-rule-form .dioprix-help-holder:focus-within .dioprix-help-popover { display: block; }
+.dioprix-ab-bottom-row__right .dioprix-help-popover { top: auto; bottom: calc(100% + 8px); }
+.dioprix-ab-bottom-row__right .dioprix-help-holder::after { top: auto; bottom: 100%; }
+
+/* 0.56.0: promo badges — position picker (product-card icons) and shape picker. */
+.dioprix-stickers{--st:#764992}
+.dioprix-stickers__head{display:flex;align-items:center;gap:12px;margin-bottom:18px}
+.dioprix-stickers__head h2{margin:0;font-size:17px;line-height:1.3}
+.dioprix-stickers__switch{display:inline-flex;margin-left:auto}
+.dioprix-stickers__body{display:flex;flex-wrap:wrap;gap:20px 48px;padding:20px;border:1px solid #e6e8ef;border-radius:4px;background:#f8f9fc}
+.dioprix-stickers__group{margin:0;padding:0;border:0;min-width:0}
+.dioprix-stickers__group legend{margin-bottom:12px;padding:0;color:#262b36;font-size:13px;font-weight:600}
+.dioprix-stickers__options{display:flex;flex-wrap:wrap;gap:14px}
+.dioprix-sticker-opt{position:relative;display:flex;flex-direction:column;align-items:center;gap:8px;cursor:pointer}
+.dioprix-sticker-opt input{position:absolute;opacity:0;width:1px;height:1px;pointer-events:none}
+.dioprix-sticker-opt__label{color:#6b7385;font-size:12px;text-align:center}
+.dioprix-sticker-opt:has(input:checked) .dioprix-sticker-opt__label{color:var(--st);font-weight:600}
+/* product-card icon */
+.dioprix-sticker-card{position:relative;display:block;width:86px;height:110px;padding:7px;border:1.5px solid #e1d6e7;border-radius:4px;background:#fff;box-sizing:border-box;transition:border-color .15s ease,box-shadow .15s ease}
+.dioprix-sticker-card__img{position:relative;display:block;height:60px;border-radius:4px;background:linear-gradient(135deg,#f1eaf6,#e7d9ef)}
+.dioprix-sticker-card__img::after{content:"";position:absolute;left:50%;top:50%;width:24px;height:24px;margin:-12px;border-radius:4px;background:#d4c0e1}
+.dioprix-sticker-card i{display:block;height:6px;margin-top:8px;border-radius:3px;background:#e9e4ec;width:80%}
+.dioprix-sticker-card i+i{margin-top:6px;width:45%;background:#d6c7df}
+.dioprix-sticker-opt:hover .dioprix-sticker-card,.dioprix-sticker-opt:hover .dioprix-shape-tile{border-color:#bda2cd}
+.dioprix-sticker-opt:has(input:checked) .dioprix-sticker-card,.dioprix-sticker-opt:has(input:checked) .dioprix-shape-tile{border-color:var(--st);box-shadow:0 0 0 3px #e8dbf0}
+.dioprix-sticker-opt:focus-within .dioprix-sticker-card,.dioprix-sticker-opt:focus-within .dioprix-shape-tile{outline:2px solid var(--st);outline-offset:3px}
+/* the mini sticker */
+.dioprix-sticker{position:absolute;z-index:2;display:inline-flex;align-items:center;justify-content:center;padding:2px 5px;background:var(--st);color:#fff;font-size:9px;font-weight:700;line-height:1.2;border-radius:3px;white-space:nowrap}
+.dioprix-sticker-card--inside-left .dioprix-sticker{top:5px;left:5px}
+.dioprix-sticker-card--inside-right .dioprix-sticker{top:5px;right:5px}
+.dioprix-sticker-card--edge-left .dioprix-sticker{top:5px;left:-12px}
+/* shapes: applied from the chosen shape (data-shape on the section) or on the shape tiles themselves */
+.dioprix-stickers[data-shape="pill"] .dioprix-sticker-card .dioprix-sticker,.dioprix-sticker[data-shape="pill"]{border-radius:999px}
+.dioprix-stickers[data-shape="ribbon"] .dioprix-sticker-card .dioprix-sticker,.dioprix-sticker[data-shape="ribbon"]{border-radius:0;padding-right:9px;clip-path:polygon(0 0,100% 0,calc(100% - 5px) 50%,100% 100%,0 100%)}
+.dioprix-stickers[data-shape="ribbon"] .dioprix-sticker-card--inside-right .dioprix-sticker{padding:2px 5px 2px 9px;clip-path:polygon(0 0,100% 0,100% 100%,0 100%,5px 50%)}
+.dioprix-stickers[data-shape="ribbon"] .dioprix-sticker-card--edge-left .dioprix-sticker{clip-path:none;border-radius:0 2px 2px 0;padding-right:6px}
+.dioprix-stickers[data-shape="ribbon"] .dioprix-sticker-card--edge-left .dioprix-sticker::after{content:"";position:absolute;left:0;top:100%;border-top:4px solid #412651;border-left:5px solid transparent}
+.dioprix-stickers[data-shape="tag"] .dioprix-sticker-card .dioprix-sticker,.dioprix-sticker[data-shape="tag"]{border-radius:0 3px 3px 0;padding-left:9px;clip-path:polygon(5px 0,100% 0,100% 100%,5px 100%,0 50%);background-image:radial-gradient(circle at 5px 50%,#fff 1.3px,transparent 1.7px)}
+.dioprix-stickers[data-shape="tag"] .dioprix-sticker-card--inside-right .dioprix-sticker{border-radius:3px 0 0 3px;padding:2px 9px 2px 5px;clip-path:polygon(0 0,calc(100% - 5px) 0,100% 50%,calc(100% - 5px) 100%,0 100%);background-image:radial-gradient(circle at calc(100% - 5px) 50%,#fff 1.3px,transparent 1.7px)}
+.dioprix-stickers[data-shape="circle"] .dioprix-sticker-card .dioprix-sticker,.dioprix-sticker[data-shape="circle"]{width:28px;height:28px;padding:0;border-radius:50%;font-size:8px}
+.dioprix-stickers[data-shape="circle"] .dioprix-sticker-card--edge-left .dioprix-sticker{left:-14px;top:2px}
+/* shape tiles */
+.dioprix-shape-tile{position:relative;display:flex;align-items:center;justify-content:center;width:86px;height:64px;border:1.5px solid #e1d6e7;border-radius:4px;background:#fff;box-sizing:border-box;transition:border-color .15s ease,box-shadow .15s ease}
+.dioprix-shape-tile .dioprix-sticker{position:static;font-size:11px;padding:4px 8px}
+.dioprix-shape-tile .dioprix-sticker[data-shape="ribbon"]{padding-right:13px}
+.dioprix-shape-tile .dioprix-sticker[data-shape="tag"]{padding-left:13px}
+.dioprix-shape-tile .dioprix-sticker[data-shape="circle"]{width:40px;height:40px;padding:0;font-size:10px}
+
+/* 0.57.0: "At the image edge" — the sticker sticks out past the left edge of the photo (as on the storefront). */
+.dioprix-sticker-card--edge-left .dioprix-sticker{top:7px;left:-9px;border-radius:2px}
+.dioprix-stickers[data-shape="pill"] .dioprix-sticker-card--edge-left .dioprix-sticker{border-radius:999px}
+.dioprix-stickers[data-shape="ribbon"] .dioprix-sticker-card--edge-left .dioprix-sticker{clip-path:none;border-radius:0 2px 2px 0;padding:2px 5px}
+.dioprix-stickers[data-shape="ribbon"] .dioprix-sticker-card--edge-left .dioprix-sticker::after{content:"";position:absolute;left:0;top:100%;border-top:4px solid #412651;border-left:6px solid transparent}
+.dioprix-stickers[data-shape="circle"] .dioprix-sticker-card--edge-left .dioprix-sticker{left:-12px;top:4px;border-radius:50%}
+
+/* 0.58.0: mini stickers use the real badge colors; edge ribbon has a notched right end and a fold. */
+.dioprix-stickers .dioprix-sticker{background-color:var(--sb,#62bd5a);color:var(--sf,#fff)}
+.dioprix-stickers[data-shape="ribbon"] .dioprix-sticker-card--edge-left .dioprix-sticker{clip-path:polygon(0 0,100% 0,calc(100% - 5px) 50%,100% 100%,6px 100%,6px calc(100% + 4px),0 100%);padding:2px 9px 2px 5px;overflow:visible}
+.dioprix-stickers[data-shape="ribbon"] .dioprix-sticker-card--edge-left .dioprix-sticker::after{border-top-color:rgba(0, 0, 0,.45)}
+.dioprix-stickers__colors{display:grid;gap:14px;align-content:start}
+.dioprix-stickers__colors .wp-picker-container{display:block}
+
+/* 0.58.1: promo badge block fills the full width — three proportional columns, tiles stretch. */
+.dioprix-stickers__body{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,5fr) minmax(190px,2fr);gap:28px;align-items:start}
+.dioprix-stickers__options{display:grid;gap:12px}
+.dioprix-stickers__group:nth-child(1) .dioprix-stickers__options{grid-template-columns:repeat(3,minmax(0,1fr))}
+.dioprix-stickers__group:nth-child(2) .dioprix-stickers__options{grid-template-columns:repeat(5,minmax(0,1fr))}
+.dioprix-sticker-opt{min-width:0}
+.dioprix-sticker-card{width:100%;max-width:150px;height:auto;aspect-ratio:86/110}
+.dioprix-sticker-card__img{height:auto;aspect-ratio:72/60}
+.dioprix-shape-tile{width:100%;max-width:150px;height:auto;aspect-ratio:86/64}
+.dioprix-stickers__colors .dioprix-color-field{min-width:0}
+@media (max-width:1200px){.dioprix-stickers__body{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.dioprix-stickers__colors{grid-column:1/-1;grid-template-columns:repeat(2,max-content);gap:24px}}
+@media (max-width:782px){.dioprix-stickers__body{grid-template-columns:1fr}.dioprix-stickers__group:nth-child(2) .dioprix-stickers__options{grid-template-columns:repeat(3,minmax(0,1fr))}}
+
+/* 0.60.0: Settings > Gifts */
+.dioprix-gifts-card__body{display:grid;grid-template-columns:minmax(0,3fr) minmax(240px,2fr);gap:28px;padding:20px;border:1px solid #e6e8ef;border-radius:4px;background:#f8f9fc}
+.dioprix-gifts-card__texts{display:grid;gap:14px;align-content:start}
+.dioprix-gifts-card__side{display:grid;gap:16px;align-content:start}
+.dioprix-gifts-card__vars,.dioprix-gifts-card__status{margin:0;color:#646d7e;font-size:12.5px;line-height:1.5}
+.dioprix-gift-preview{display:grid;gap:6px}
+.dioprix-gift-preview__box{display:flex;gap:12px;align-items:center;padding:12px 14px;border:1px solid color-mix(in srgb,var(--ga) 28%,#fff);border-radius:4px;background:color-mix(in srgb,var(--ga) 6%,#fff)}
+.dioprix-gift-preview__thumb{display:flex;align-items:center;justify-content:center;flex:0 0 42px;height:42px;border-radius:4px;background:#fff;font-size:20px}
+.dioprix-gift-preview__body{display:grid;gap:7px;min-width:0;font-size:13px}
+.dioprix-gift-preview__body b{font-weight:600}
+.dioprix-gift-preview__body i{display:block;height:7px;border-radius:4px;background:color-mix(in srgb,var(--ga) 14%,#fff);overflow:hidden}
+.dioprix-gift-preview__body em{display:block;height:100%;background:var(--ga)}
+@media (max-width:1100px){.dioprix-gifts-card__body{grid-template-columns:1fr}}
+
+/* 0.61.0: announcement section in the rule editor — inputs the same size as the other rule fields. */
+.dioprix-rule-form .dioprix-announce-settings input#dlv_sdr_announce_text,
+.dioprix-rule-form .dioprix-announce-settings input#dlv_sdr_announce_link_text,
+.dioprix-rule-form .dioprix-announce-settings input#dlv_sdr_announce_link_url{width:440px!important;max-width:calc(100vw - 120px);height:34px;min-height:34px;box-sizing:border-box;box-shadow:none;vertical-align:middle}
+
+/* 0.63.0 — Settings → Product offers */
+.dioprix-offer-style__options{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.dioprix-offer-style__option{display:flex;gap:12px;align-items:flex-start;padding:14px 16px;border:1px solid #e1e4ec;border-radius:4px;background:#fff;cursor:pointer}
+.dioprix-offer-style__option input{margin:3px 0 0}
+.dioprix-offer-style__option span{display:grid;gap:3px}
+.dioprix-offer-style__option b{font-size:14px}
+.dioprix-offer-style__option small{color:#646d7e;font-size:12.5px;line-height:1.45}
+.dioprix-offer-style__option:has(input:checked){border-color:#764992;box-shadow:0 0 0 1px #764992;background:#faf7fc}
+.dioprix-offer-kind__letter{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:4px;background:#f1eaf5;color:#764992;font-size:18px;font-weight:800}
+.dioprix-offer-kind__flags{display:grid;gap:8px}
+.dioprix-offer-preview{display:grid;gap:6px}
+.dioprix-offer-preview .dioprix-offers{margin:0;padding:16px;border:1px dashed #d8dce6;border-radius:4px;background:#fff}
+.dioprix-offer-kind .dioprix-gifts-card__body{grid-template-columns:minmax(0,2fr) minmax(320px,3fr)}
+@media (max-width:1100px){.dioprix-offer-style__options,.dioprix-offer-kind .dioprix-gifts-card__body{grid-template-columns:1fr}}
+.dioprix-offer-preview .dioprix-offers{box-sizing:border-box}
+.dioprix-offer-kind__flags .dioprix-toggle-box{padding:10px 14px}
+
+/* 0.63.1 — Product offers tab: small, equal corners and larger hints. */
+.dioprix-offer-style__option,.dioprix-offer-preview .dioprix-offers,.dioprix-offer-kind .dioprix-gifts-card__body,.dioprix-offer-kind__flags .dioprix-toggle-box{border-radius:4px}
+.dioprix-offer-kind__letter{border-radius:4px}
+.dioprix-offer-style__option small,.dioprix-offer-kind .dioprix-gifts-card__vars{font-size:13px}
+.dioprix-offer-style__options{grid-template-columns:repeat(2,minmax(0,1fr))}
+
+/* 0.63.2 — text sizes of the newer settings blocks brought to the sizes of the original screens:
+   section titles 18px like "Storefront", helper texts 13px like the original descriptions, labels at least 12px. */
+.dioprix-stickers__head h2,.dioprix-collapse__title{font-size:18px}
+.dioprix-kpi__sub,.dioprix-admin--modern .dioprix-kpi__sub{font-size:13px}
+.dioprix-ab-rule__text,.dioprix-ab-rule__meta,.dioprix-field .description,.dioprix-ab-help,.dioprix-gifts-card__vars,.dioprix-gifts-card__status,.dioprix-offer-style__option small,.dioprix-sticker-opt__label,.dioprix-offer-kind .dioprix-gifts-card__vars{font-size:13px}
+.dioprix-collapse__state,.dioprix-ab-rule__status,.dioprix-announce-status{font-size:12px}
+.dioprix-shape-tile .dioprix-sticker{font-size:12px}
+.dioprix-shape-tile .dioprix-sticker[data-shape="circle"]{font-size:11px}
+/* Rule form: badge, cart label and announcement fields get the same 4px corners as the other fields. */
+.dioprix-admin--modern .dioprix-rule-form input#dlv_sdr_promo_badge_text,
+.dioprix-admin--modern .dioprix-rule-form input#dlv_sdr_label,
+.dioprix-admin--modern .dioprix-rule-form input#dlv_sdr_announce_text,
+.dioprix-admin--modern .dioprix-rule-form input#dlv_sdr_announce_link_text,
+.dioprix-admin--modern .dioprix-rule-form input#dlv_sdr_announce_link_url { border-radius: 4px !important; }
+
+/* 0.63.3 — no inner shadows in any field: flat 1px border, 4px corners; focus is a thin outer ring. */
+.dioprix-admin--modern input[type="text"],
+.dioprix-admin--modern input[type="url"],
+.dioprix-admin--modern input[type="number"],
+.dioprix-admin--modern input[type="date"],
+.dioprix-admin--modern input[type="time"],
+.dioprix-admin--modern input[type="search"],
+.dioprix-admin--modern input:not([type]),
+.dioprix-admin--modern textarea,
+.dioprix-admin--modern select {
+	border: 1px solid #c8d3e1 !important;
+	border-radius: 4px !important;
+	box-shadow: none !important;
+	background-color: #fff;
+}
+.dioprix-admin--modern input[type="text"]:focus,
+.dioprix-admin--modern input[type="url"]:focus,
+.dioprix-admin--modern input[type="number"]:focus,
+.dioprix-admin--modern input[type="date"]:focus,
+.dioprix-admin--modern input[type="time"]:focus,
+.dioprix-admin--modern input[type="search"]:focus,
+.dioprix-admin--modern input:not([type]):focus,
+.dioprix-admin--modern textarea:focus,
+.dioprix-admin--modern select:focus { border-color: #764992 !important; box-shadow: 0 0 0 1px #764992 !important; outline: none; }
+.dioprix-admin--modern .wp-picker-container input[type="text"].wp-color-picker { width: 80px; }
+
+/* 0.63.3 — Product offers: collapsible sections A–D (closed by default), hints behind "?" next to the fields. */
+.dioprix-offer-kind.dioprix-collapse { margin: 0 0 14px; }
+.dioprix-offer-kind .dioprix-collapse__summary .dioprix-help-holder { margin-left: 2px; }
+.dioprix-offer-kind__swatch { width: 18px; height: 18px; margin-left: auto; border: 1px solid rgba(0, 0, 0,.12); border-radius: 4px; }
+.dioprix-offer-kind__body { grid-template-columns: minmax(0,2fr) minmax(320px,3fr); gap: 28px; }
+.dioprix-field-row { display: flex; align-items: center; gap: 8px; }
+.dioprix-field-row input[type="text"] { flex: 1 1 auto; min-width: 0; width: auto; }
+.dioprix-settings .dioprix-field-row .dioprix-help-holder { margin-left: 0; flex: none; }
+.dioprix-settings .dioprix-field-row .dioprix-help-popover { left: auto; right: -10px; }
+@media (max-width:1100px){ .dioprix-offer-kind__body { grid-template-columns: 1fr; } }
+/* The typing field inside multi-selects stays borderless. */
+.dioprix-admin--modern .select2-container .select2-search__field,
+.dioprix-admin--modern .select2-container .select2-search__field:focus { border: 0 !important; border-radius: 0 !important; box-shadow: none !important; background: transparent; }
+.dioprix-admin--modern .select2-container--default .select2-selection--multiple,
+.dioprix-admin--modern .select2-container--default .select2-selection--single { border-color: #c8d3e1 !important; box-shadow: none !important; }
+
+/* 0.63.4 — "Preview" captions: sentence case, same color and weight as the other field labels. */
+.dioprix-admin--modern .dioprix-ab-preview__label,
+.dioprix-ab-preview__label { color: #262b36; font-size: 13px; font-weight: 600; text-transform: none; letter-spacing: normal; }
+
+/* 0.64.0 — rule type as tiles with icons */
+.dioprix-admin--modern select.dioprix-type-select { position: absolute !important; width: 1px !important; height: 1px !important; opacity: 0; pointer-events: none; }
+.dioprix-type-tiles { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 8px; max-width: 720px; }
+.dioprix-admin--modern .dioprix-type-tile { display: flex; align-items: center; gap: 10px; min-height: 48px; padding: 8px 12px; border: 1px solid #d9dee8; border-radius: 4px; background: #fff; color: #262b36; font: inherit; font-size: 13px; font-weight: 600; line-height: 1.25; text-align: left; cursor: pointer; transition: border-color .15s ease, background .15s ease; }
+.dioprix-type-tile svg { flex: 0 0 24px; width: 24px; height: 24px; fill: none; stroke: #764992; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+.dioprix-admin--modern .dioprix-type-tile:hover { border-color: #c4abd6; background: #faf7fc; }
+.dioprix-admin--modern .dioprix-type-tile.is-selected { border-color: #764992; background: #f7f2fa; box-shadow: inset 0 0 0 1px #764992; color: #4e3060; }
+.dioprix-admin--modern .dioprix-type-tile:focus-visible { outline: 2px solid #764992; outline-offset: 2px; }
+.dioprix-type-cell { display: inline-flex; align-items: center; gap: 8px; }
+.dioprix-type-ico { display: inline-flex; flex: 0 0 28px; width: 28px; height: 28px; align-items: center; justify-content: center; border-radius: 4px; background: #f7f2fa; }
+.dioprix-type-ico svg { width: 18px; height: 18px; fill: none; stroke: #764992; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+
+/* 0.64.0 — popup calendar and time picker */
+.dioprix-admin--modern .dioprix-picker { display: inline-flex; align-items: center; gap: 8px; min-width: 170px; min-height: 34px; margin: 0 6px; padding: 0 12px; border: 1px solid #c8d3e1; border-radius: 4px; background: #fff; color: #262b36; font: inherit; font-size: 13px; cursor: pointer; vertical-align: middle; }
+.dioprix-admin--modern .dioprix-picker--time { min-width: 100px; }
+.dioprix-admin--modern .dioprix-picker.is-empty { color: #8a93a3; }
+.dioprix-admin--modern .dioprix-picker:hover, .dioprix-admin--modern .dioprix-picker[aria-expanded="true"] { border-color: #764992; }
+.dioprix-picker svg { width: 16px; height: 16px; fill: none; stroke: #764992; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+.dioprix-picker__pop { position: absolute; z-index: 100050; padding: 12px; border: 1px solid #e1e4ec; border-radius: 4px; background: #fff; box-shadow: 0 12px 32px rgba(20, 30, 60,.16); font-size: 13px; color: #262b36; }
+.dioprix-picker__pop button { margin: 0; border: 0; background: none; font: inherit; color: inherit; cursor: pointer; }
+.dioprix-picker__head { display: flex; align-items: center; justify-content: space-between; margin-bottom: 8px; }
+.dioprix-picker__head strong { font-size: 14px; }
+.dioprix-picker__nav { width: 28px; height: 28px; border-radius: 4px !important; font-size: 18px !important; line-height: 1; }
+.dioprix-picker__nav:hover { background: #f7f2fa !important; }
+.dioprix-picker__grid { display: grid; grid-template-columns: repeat(7, 34px); gap: 2px; }
+.dioprix-picker__wd { text-align: center; color: #8a93a3; font-size: 11.5px; padding: 4px 0; text-transform: capitalize; }
+.dioprix-picker__day { width: 34px; height: 32px; border-radius: 4px !important; }
+.dioprix-picker__day:hover { background: #f7f2fa !important; }
+.dioprix-picker__day.is-other { color: #b8bfcc !important; }
+.dioprix-picker__day.is-today { box-shadow: inset 0 0 0 1px #764992; }
+.dioprix-picker__day.is-selected { background: #764992 !important; color: #fff !important; font-weight: 600; }
+.dioprix-picker__foot { display: flex; justify-content: space-between; margin-top: 8px; padding-top: 8px; border-top: 1px solid #eef0f4; }
+.dioprix-picker__foot button { padding: 4px 8px; border-radius: 4px; color: #764992 !important; font-weight: 600 !important; }
+.dioprix-picker__foot button:hover { background: #f7f2fa !important; }
+.dioprix-picker__times { display: flex; gap: 6px; }
+.dioprix-picker__col { display: flex; flex-direction: column; gap: 2px; height: 220px; overflow-y: auto; padding-right: 2px; }
+.dioprix-picker__col button { width: 52px; padding: 6px 0; border-radius: 4px; }
+.dioprix-picker__col button:hover { background: #f7f2fa !important; }
+.dioprix-picker__col button.is-selected { background: #764992 !important; color: #fff !important; font-weight: 600; }
+
+/* 0.64.0 — "Display on the site" panel in the rule */
+.dioprix-display-panel { margin: 14px 0; padding: 18px 20px; border: 1px solid #e3e6ec; border-radius: 4px; background: #fff; }
+.dioprix-display-panel__head { display: flex; align-items: center; gap: 12px; margin-bottom: 14px; }
+.dioprix-display-panel__head .dashicons { display: inline-flex; align-items: center; justify-content: center; width: 38px; height: 38px; border-radius: 4px; background: #f4eef7; color: #764992; font-size: 20px; }
+.dioprix-display-panel__head strong { display: block; font-size: 15px; color: #1d2327; }
+.dioprix-display-panel__head small { display: block; margin-top: 2px; color: #646d7e; font-size: 13px; }
+.dioprix-display-panel__cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 12px; }
+.dioprix-display-card { display: flex; flex-direction: column; gap: 10px; padding: 12px; border: 1px solid #e3e6ec; border-radius: 4px; background: #f8f9fc; transition: border-color .15s ease; }
+.dioprix-display-card.is-on { border-color: #c4abd6; background: #fcfafd; }
+.dioprix-display-card.is-unavailable { opacity: .7; }
+.dioprix-display-card__body strong { display: block; font-size: 14px; color: #262b36; }
+.dioprix-display-card__body small { display: block; margin-top: 2px; color: #646d7e; font-size: 12.5px; line-height: 1.4; }
+.dioprix-display-card__note { display: block; margin-top: 6px; color: #9a6a12; font-size: 12.5px; font-style: normal; }
+.dioprix-display-card__actions { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-top: auto; }
+.dioprix-display-card__actions .button { min-height: 30px !important; }
+.dioprix-display-card__preview { position: relative; height: 72px; border-radius: 4px; background: #fff; border: 1px solid #eceff4; overflow: hidden; }
+.dioprix-display-card__preview i { position: absolute; display: block; }
+/* sticker: product image with a badge */
+.dioprix-display-card__preview--badge i:nth-child(1) { left: 50%; top: 10px; width: 52px; height: 52px; margin-left: -26px; border-radius: 4px; background: linear-gradient(135deg,#f1eaf6,#e7d9ef); }
+.dioprix-display-card__preview--badge i:nth-child(2) { left: calc(50% - 34px); top: 12px; padding: 2px 6px; border-radius: 3px; background: #dd3333; color: #fff; font: 700 9px/1.2 sans-serif; font-style: normal; }
+.dioprix-display-card__preview--badge i:nth-child(2)::after { content: "−20%"; }
+/* block: a coupon */
+.dioprix-display-card__preview--block i:nth-child(1) { left: 14px; right: 14px; top: 18px; height: 36px; border: 1.5px solid #d9861c; border-radius: 3px; background: #fdf5ec; }
+.dioprix-display-card__preview--block i:nth-child(2) { left: 15.5px; top: 19.5px; width: 34px; height: 33px; background: #d9861c; }
+.dioprix-display-card__preview--block i:nth-child(3) { left: 58px; right: 40px; top: 27px; height: 6px; border-radius: 3px; background: #e9b36f; }
+.dioprix-display-card__preview--block i:nth-child(4) { left: 58px; right: 70px; top: 39px; height: 5px; border-radius: 3px; background: #f1cfa4; }
+/* bar: a line at the top of a page */
+.dioprix-display-card__preview--bar i:nth-child(1) { left: 0; right: 0; top: 0; height: 16px; background: #54316a; }
+.dioprix-display-card__preview--bar i:nth-child(2) { left: 30%; right: 30%; top: 6px; height: 4px; border-radius: 2px; background: rgba(255, 255, 255,.8); }
+.dioprix-display-card__preview--bar i:nth-child(3) { left: 12px; right: 12px; top: 28px; height: 8px; border-radius: 3px; background: #eceff4; }
+.dioprix-display-card__preview--bar i:nth-child(4) { left: 12px; width: 40%; top: 44px; height: 8px; border-radius: 3px; background: #eceff4; }
+/* timer: four boxes */
+.dioprix-display-card__preview--timer i { top: 20px; width: 34px; height: 32px; border-radius: 3px; background: #d6336c; }
+.dioprix-display-card__preview--timer i::after { position: absolute; left: 0; right: 0; top: 8px; color: #fff; font: 600 13px/1 sans-serif; font-style: normal; text-align: center; }
+.dioprix-display-card__preview--timer i:nth-child(1) { left: calc(50% - 78px); } .dioprix-display-card__preview--timer i:nth-child(1)::after { content: "03"; }
+.dioprix-display-card__preview--timer i:nth-child(2) { left: calc(50% - 38px); } .dioprix-display-card__preview--timer i:nth-child(2)::after { content: "22"; }
+.dioprix-display-card__preview--timer i:nth-child(3) { left: calc(50% + 2px); } .dioprix-display-card__preview--timer i:nth-child(3)::after { content: "48"; }
+.dioprix-display-card__preview--timer i:nth-child(4) { left: calc(50% + 42px); } .dioprix-display-card__preview--timer i:nth-child(4)::after { content: "57"; }
+.dioprix-flash { animation: dioprix-flash 1.6s ease; }
+@keyframes dioprix-flash { 0%, 60% { box-shadow: 0 0 0 3px rgba(118, 73, 146,.35); } 100% { box-shadow: 0 0 0 0 rgba(118, 73, 146,0); } }
+
+/* 0.64.0 — rule statistics */
+.dioprix-admin--modern .dioprix-stat-cell strong{display:block;font-weight:600;color:#1d2327;font-size:13px;line-height:1.3}
+.dioprix-admin--modern .dioprix-stat-cell small{display:block;white-space:nowrap;color:#2f7d4a;font-size:12px;line-height:1.3;margin-top:2px}
+.dioprix-admin--modern .dioprix-stat-cell small .woocommerce-Price-amount{color:inherit}
+.dioprix-admin--modern .dioprix-stat-none{color:#a7aaad}
+.dioprix-kpis:has(> .dioprix-kpi:nth-child(4)) { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.dioprix-admin--modern .dioprix-kpi--violet .dioprix-kpi__value { font-size: 26px; white-space: nowrap; }
+@media (max-width: 1500px) { .dioprix-kpis:has(> .dioprix-kpi:nth-child(4)) { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 782px) { .dioprix-kpis:has(> .dioprix-kpi:nth-child(4)) { grid-template-columns: 1fr; } }
+
+/* 0.64.1 — icons in the rule section tabs */
+.dioprix-navigation a { display: inline-flex; align-items: center; gap: 8px; }
+.dioprix-navigation__ico { flex: none; width: 18px; height: 18px; color: #764992; }
+.dioprix-navigation a.is-current .dioprix-navigation__ico { color: #fff; }
+
+/* 0.64.1 — rule tables: centered columns with even spacing */
+.dioprix-admin--modern .dioprix-table { table-layout: fixed; width: 100%; }
+.dioprix-admin--modern .dioprix-directory .dioprix-table thead th,
+.dioprix-admin--modern .dioprix-table tbody td { padding: 14px 16px; text-align: center; vertical-align: middle; }
+.dioprix-admin--modern .dioprix-table tr > :nth-child(1) { width: 5%; padding-left: 16px; padding-right: 4px; }
+.dioprix-admin--modern .dioprix-table tr > :nth-child(2),
+.dioprix-admin--modern .dioprix-directory .dioprix-table thead th:nth-child(2) { width: 19%; text-align: left; }
+.dioprix-admin--modern .dioprix-table tr > :nth-child(3) { width: 12%; }
+.dioprix-admin--modern .dioprix-table tr > :nth-child(4) { width: 23%; }
+.dioprix-admin--modern .dioprix-table tr > :nth-child(5) { width: 15%; }
+.dioprix-admin--modern .dioprix-table tr > :nth-child(6) { width: 11%; }
+.dioprix-admin--modern .dioprix-table tr > :nth-child(7) { width: 15%; padding-right: 16px; }
+.dioprix-admin--modern .dioprix-table td[colspan] { width: auto; text-align: center; }
+.dioprix-admin--modern .dioprix-table .dioprix-type-cell { display: inline-flex; align-items: center; justify-content: center; gap: 10px; text-align: left; max-width: 100%; }
+.dioprix-admin--modern .dioprix-table .dioprix-actions { justify-content: center; }
+@media (max-width: 1280px) {
+	.dioprix-admin--modern .dioprix-directory .dioprix-table thead th,
+	.dioprix-admin--modern .dioprix-table tbody td { padding: 10px 8px; }
+	.dioprix-admin--modern .dioprix-table .dioprix-type-ico { display: none; }
+	.dioprix-admin--modern .dioprix-table .dioprix-actions { gap: 0; }
+	.dioprix-admin--modern .dioprix-stat-cell small { white-space: normal; }
+}
+@media (max-width: 782px) {
+	.dioprix-admin--modern .dioprix-table { table-layout: auto; }
+	.dioprix-admin--modern .dioprix-table tr > * { width: auto !important; }
+}
+
+/* 0.64.2 — discount column: icons on one vertical line regardless of text length */
+.dioprix-admin--modern .dioprix-table tbody td:nth-child(4),
+.dioprix-admin--modern .dioprix-directory .dioprix-table thead th:nth-child(4) { text-align: left; padding-left: 28px; }
+.dioprix-admin--modern .dioprix-table .dioprix-type-cell { display: flex; justify-content: flex-start; width: 100%; }
+.dioprix-admin--modern .dioprix-table .dioprix-type-ico { flex: none; }
+.dioprix-execution-icon--svg svg { display: block; width: 20px; height: 20px; }
+@media (max-width: 1280px) { .dioprix-admin--modern .dioprix-table tbody td:nth-child(4), .dioprix-admin--modern .dioprix-directory .dioprix-table thead th:nth-child(4) { padding-left: 12px; } }
+
+/* 0.64.3 — the "?" of the rule type sits to the right of the tiles, not under them */
+.dioprix-admin--modern .dioprix-type-tiles { display: inline-grid; width: calc(100% - 44px); vertical-align: top; }
+.dioprix-admin--modern .dioprix-type-tiles:has(> .dioprix-type-tile:only-child) { width: auto; grid-template-columns: auto; vertical-align: middle; }
+.dioprix-admin--modern .dioprix-type-tiles + .dioprix-help-holder { vertical-align: top; margin-top: 13px; }
+.dioprix-admin--modern .dioprix-type-tiles:has(> .dioprix-type-tile:only-child) + .dioprix-help-holder { vertical-align: middle; margin-top: 0; }
+
+/* 0.64.3 — "Display on the site" is a collapsible section like the others (closed by default) */
+.dioprix-admin--modern details.dioprix-display-panel { margin: 12px 0 0; padding: 0; border: 1px solid #dfe5ee; background: #fff; }
+.dioprix-admin--modern details.dioprix-display-panel > .dioprix-display-panel__cards { padding: 16px; }
+
+/* 0.64.6 — minimum order strip card: preview and color swatches */
+.dioprix-display-card[data-card="minorder"] { --mo: #764992; }
+.dioprix-display-card__preview--minorder i:nth-child(1) { left: 0; right: 0; top: 0; height: 40px; background: color-mix(in srgb, var(--mo) 10%, #fff); border-bottom: 1px solid color-mix(in srgb, var(--mo) 25%, #fff); }
+.dioprix-display-card__preview--minorder i:nth-child(2) { left: 14px; top: 8px; width: 22px; height: 22px; border-radius: 4px; background: var(--mo); }
+.dioprix-display-card__preview--minorder i:nth-child(3) { left: 46px; right: 40px; top: 10px; height: 6px; border-radius: 3px; background: color-mix(in srgb, var(--mo) 45%, #fff); }
+.dioprix-display-card__preview--minorder i:nth-child(4) { left: 46px; right: 14px; top: 23px; height: 5px; border-radius: 3px; background: linear-gradient(90deg, var(--mo) 70%, #e2e5ea 70%); }
+.dioprix-display-card__preview--minorder i { position: absolute; }
+.dioprix-swatches { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+.dioprix-admin--modern .dioprix-swatch { position: relative; width: 22px; height: 22px; min-height: 0; padding: 0; border: 2px solid #fff; border-radius: 50%; background: var(--sw); box-shadow: 0 0 0 1px #c9ced8; cursor: pointer; }
+.dioprix-admin--modern .dioprix-swatch.is-selected { box-shadow: 0 0 0 2px #1d2327; }
+.dioprix-admin--modern .dioprix-swatch--auto { background: conic-gradient(var(--sw) 0 50%, #fff 50% 100%); }
+.dioprix-admin--modern .dioprix-swatch--custom { overflow: hidden; background: conic-gradient(#e53935, #fdd835, #43a047, #1e88e5, #6e3292, #e53935); }
+.dioprix-admin--modern .dioprix-swatch--custom input { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; cursor: pointer; border: 0; padding: 0; }
+
+/* 0.64.6 — smaller "?" buttons */
+.dioprix-admin--modern .dioprix-help-button,
+.dioprix-rule-form .dioprix-help-button,
+.dioprix-settings .dioprix-help-button { width: 17px !important; height: 17px !important; min-width: 17px !important; min-height: 0 !important; font-size: 11px !important; }
+.dioprix-display-card[hidden], .dioprix-display-panel[hidden] { display: none !important; }
+/* 0.64.7 — minimum order preview: a plain colored strip at the top of the page */
+.dioprix-display-card__preview--minorder i:nth-child(1) { left: 0; right: 0; top: 0; height: 22px; background: var(--mo); border: 0; }
+.dioprix-display-card__preview--minorder i:nth-child(2) { left: 30%; right: 30%; top: 9px; width: auto; height: 4px; border-radius: 2px; background: rgba(255, 255, 255,.85); }
+.dioprix-display-card__preview--minorder i:nth-child(3) { left: 12px; right: 12px; top: 34px; height: 8px; border-radius: 3px; background: #eceff4; }
+.dioprix-display-card__preview--minorder i:nth-child(4) { left: 12px; right: 45%; top: 50px; height: 8px; border-radius: 3px; background: #eceff4; }
+
+/* 0.64.11 — the toast appears and disappears without animation: in Safari an animated fixed layer
+   switches text smoothing on the whole page for a moment (icons and text looked pale, the page "jumped"). */
+.dioprix-admin-toast, .dioprix-admin-toast.is-hiding { transition: none !important; transform: none !important; }
+.dioprix-admin-toast.is-hiding { display: none; }
+.dioprix-settings-panel { animation: none !important; }
+
+/* 0.64.15 — "?" a bit smaller, level with the top edge of the field next to it */
+.dioprix-admin--modern .dioprix-help-button,
+.dioprix-rule-form .dioprix-help-button,
+.dioprix-settings .dioprix-help-button { width: 15px !important; height: 15px !important; min-width: 15px !important; font-size: 10px !important; }
+.dioprix-rule-form .dioprix-help-holder,
+.dioprix-settings .dioprix-help-holder { vertical-align: top !important; align-self: flex-start !important; margin-top: 2px; }
+.dioprix-admin--modern .dioprix-type-tiles + .dioprix-help-holder,
+.dioprix-admin--modern .dioprix-type-tiles:has(> .dioprix-type-tile:only-child) + .dioprix-help-holder { vertical-align: top !important; margin-top: 2px; }
+
+/* 0.64.17 — buttons, active tabs and switches in the same soft lilac as the banner */
+.dioprix-admin--modern .button.button-primary,
+.dioprix-admin--modern .button.button-primary:visited,
+.dioprix-admin--modern .dioprix-settings-actions .button-primary,
+.dioprix-admin--modern .dioprix-settings-actions .button-primary:visited,
+.dioprix-admin--modern .dioprix-editor-card .button-primary,
+.dioprix-admin--modern input[type="submit"].button-primary { border-color: #9061ae !important; background: #9061ae !important; color: #fff !important; }
+.dioprix-admin--modern .button.button-primary:hover,
+.dioprix-admin--modern .button.button-primary:focus,
+.dioprix-admin--modern .dioprix-settings-actions .button-primary:hover,
+.dioprix-admin--modern .dioprix-settings-actions .button-primary:focus,
+.dioprix-admin--modern .dioprix-editor-card .button-primary:hover,
+.dioprix-admin--modern .dioprix-editor-card .button-primary:focus,
+.dioprix-admin--modern input[type="submit"].button-primary:hover { border-color: #81519e !important; background: #81519e !important; color: #fff !important; }
+.dioprix-admin--modern .dioprix-hero > .button.button-primary,
+.dioprix-admin--modern .dioprix-hero > .button.button-primary:hover { border-color: #fff !important; background: #fff !important; color: #81519e !important; }
+.dioprix-navigation a.is-current,
+.dioprix-settings-nav button.is-active { background: #9061ae !important; box-shadow: 0 3px 8px rgba(118, 73, 146, .25) !important; }
+.dioprix-switch input:checked + span,
+.dioprix-switch input:checked + .dioprix-switch__track { border-color: #9061ae !important; background: #9061ae !important; }
+
+/* 0.64.18 — banner icon on the right: white on a light tile, so it stands out on the lilac banner */
+/* No tile behind the icon: just a white icon on the banner. */
+.dioprix-admin--modern .dioprix-hero--editor > .dashicons { color: #fff; position: relative; z-index: 1; }
+.dioprix-admin--modern .dioprix-hero__side { background: rgba(255, 255, 255,.2) !important; border-color: rgba(255, 255, 255,.35) !important; color: #fff !important; }
+.dioprix-admin--modern .dioprix-hero__side .dashicons, .dioprix-admin--modern .dioprix-hero__side span { color: #fff !important; }
+
+/* 0.64.20 — Home banner in the same soft lilac as the other pages; slightly smaller logo */
+.dioprix-home .dioprix-home-hero { background: linear-gradient(118deg, #9061ae 0%, #ad88c4 60%, #c3a6d8 100%) !important; box-shadow: 0 10px 26px rgba(118, 73, 146, .14) !important; }
+.dioprix-home .dioprix-home-hero__logo,
+.dioprix-home .dioprix-home-hero img.dioprix-home-hero__logo { width: clamp(170px, 22%, 290px) !important; }
+@media (max-width:1100px) { .dioprix-home .dioprix-home-hero img.dioprix-home-hero__logo { width: 180px !important; } }
+
+/* 0.66.0 analytics */
+.dioprix-analytics .dioprix-an-filter { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; margin: 16px 0; }
+.dioprix-an-presets { display: flex; flex-wrap: wrap; gap: 6px; }
+.dioprix-an-presets a { padding: 7px 13px; border: 1px solid #dfe3ec; border-radius: 4px; background: #fff; color: #3a4150; text-decoration: none; font-weight: 500; }
+.dioprix-an-presets a:hover { border-color: #c3a6d8; color: #9061ae; }
+.dioprix-an-presets a.is-current { border-color: #9061ae; background: #9061ae; color: #fff; }
+.dioprix-an-custom { display: flex; align-items: center; gap: 6px; padding: 3px; border: 1px solid transparent; border-radius: 4px; }
+.dioprix-an-custom.is-current { border-color: #9061ae; background: #f7f3fa; }
+.dioprix-an-custom input[type="date"] { min-height: 34px; border-color: #cbd5e2; }
+.dioprix-an-kpis { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 14px; margin-bottom: 16px; }
+.dioprix-an-kpi { display: flex; flex-direction: column; gap: 6px; padding: 16px 18px; border: 1px solid #e3e6ec; border-top: 3px solid #ad88c4; border-radius: 4px; background: #fff; box-shadow: 0 1px 2px rgba(16, 24, 40, .04); }
+.dioprix-an-kpi__label { color: #5b6272; font-size: 13px; }
+.dioprix-an-kpi strong { color: #1f2430; font-size: 24px; font-weight: 650; line-height: 1.2; }
+.dioprix-an-kpi strong small { display: block; margin-top: 2px; color: #5b6272; font-size: 12px; font-weight: 400; }
+.dioprix-an-delta { color: #5b6272; font-size: 12px; }
+.dioprix-an-delta.is-up { color: #23845f; }
+.dioprix-an-delta.is-down { color: #c0392b; }
+.dioprix-an-delta.is-none { color: #8a90a0; }
+.dioprix-an-card { margin-bottom: 16px; }
+.dioprix-an-card__head { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; margin-bottom: 10px; }
+.dioprix-an-card__head h2 { margin: 0; font-size: 16px; }
+.dioprix-an-card__head > span { color: #5b6272; }
+.dioprix-an-hint { display: inline-flex; align-items: center; justify-content: center; width: 15px; height: 15px; border-radius: 50%; background: #9061ae; color: #fff !important; font-size: 10px; font-weight: 700; cursor: help; }
+.dioprix-an-chart { position: relative; width: 100%; }
+.dioprix-an-chart svg { display: block; width: 100%; height: auto; overflow: visible; }
+.dioprix-an-chart .an-grid { stroke: #eef0f4; stroke-width: 1; }
+.dioprix-an-chart .an-base { stroke: #cfd4de; stroke-width: 1; }
+.dioprix-an-chart .an-axis { fill: #6b7282; font-size: 11px; }
+.dioprix-an-chart .an-hit { fill: transparent; }
+.dioprix-an-chart .an-mark { fill: #ad88c4; transition: fill .12s ease; }
+.dioprix-an-chart .an-bar.is-active .an-hit { fill: rgba(118, 73, 146, .06); }
+.dioprix-an-chart .an-bar.is-active .an-mark { fill: #81519e; }
+.dioprix-an-chart .an-bar:focus { outline: none; }
+.dioprix-an-tip { position: absolute; z-index: 2; display: flex; flex-direction: column; gap: 3px; min-width: 170px; padding: 9px 11px; border: 1px solid #e3e6ec; border-radius: 4px; background: #fff; box-shadow: 0 8px 22px rgba(16, 24, 40, .12); pointer-events: none; font-size: 12px; }
+.dioprix-an-tip strong { margin-bottom: 2px; color: #1f2430; }
+.dioprix-an-tip span { display: flex; justify-content: space-between; gap: 14px; }
+.dioprix-an-tip em { color: #5b6272; font-style: normal; }
+.dioprix-an-tip b { color: #1f2430; font-weight: 600; }
+.dioprix-an-empty { display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 180px; color: #6b7282; }
+.dioprix-an-empty .dashicons { width: 40px; height: 40px; color: #c3a6d8; font-size: 40px; }
+.dioprix-an-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 16px; }
+.dioprix-an-table { width: 100%; border-collapse: collapse; }
+.dioprix-an-table th { padding: 8px 10px; border-bottom: 1px solid #e3e6ec; color: #5b6272; font-size: 12px; font-weight: 600; text-align: right; white-space: nowrap; }
+.dioprix-an-table td { padding: 9px 10px; border-bottom: 1px solid #f0f2f6; text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.dioprix-an-table th:first-child, .dioprix-an-table td.is-name { width: 100%; text-align: left; white-space: normal; }
+.dioprix-an-table td.is-name a { display: inline-flex; align-items: center; gap: 8px; color: #2c3240; text-decoration: none; font-weight: 500; }
+.dioprix-an-table td.is-name a:hover { color: #9061ae; }
+.dioprix-an-table td.is-name svg { flex: none; color: #9061ae; }
+.dioprix-an-table .is-deleted { color: #8a90a0; font-style: italic; }
+.dioprix-an-table tbody tr:last-child td { border-bottom: 0; }
+.dioprix-an-none { margin: 18px 0; color: #6b7282; }
+.dioprix-an-note { color: #6b7282; font-size: 12px; }
+@media (max-width: 1400px) { .dioprix-an-kpis { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (max-width: 1100px) { .dioprix-an-grid { grid-template-columns: 1fr; } }
+@media (max-width: 782px) { .dioprix-an-kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+/* dashboard widget */
+.dioprix-an-widget__row { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
+.dioprix-an-widget__row > div { display: flex; flex-direction: column; gap: 3px; padding: 10px 12px; border-top: 3px solid #ad88c4; border-radius: 4px; background: #f9f6fb; }
+.dioprix-an-widget__row span { color: #5b6272; font-size: 12px; }
+.dioprix-an-widget__row strong { color: #1f2430; font-size: 18px; }
+.dioprix-an-widget__top { margin: 12px 0 0; }
+.dioprix-an-widget__link { margin: 8px 0 0; }
+.dioprix-an-widget__link a { color: #9061ae; font-weight: 600; text-decoration: none; }
+
+/* 0.67.0 — berry accent from the logo, white headers */
+.dioprix-admin--modern .dioprix-hero,
+.dioprix-home .dioprix-home-hero,
+.dioprix-home .dioprix-home-hero[class] { background: #fff !important; border: 1px solid #e3e6ec !important; box-shadow: 0 1px 2px rgba(16, 24, 40, .04) !important; }
+.dioprix-admin--modern .dioprix-hero::after { display: none !important; }
+.dioprix-admin--modern .dioprix-hero h1 { color: #14171f !important; }
+.dioprix-admin--modern .dioprix-hero p { color: #5b6272 !important; }
+.dioprix-admin--modern .dioprix-hero .dioprix-eyebrow { color: #764992 !important; }
+.dioprix-admin--modern .dioprix-hero--editor > .dashicons { color: #9061ae !important; }
+.dioprix-admin--modern .dioprix-hero > .button.button-primary { border-color: #9061ae !important; background: #9061ae !important; color: #fff !important; }
+.dioprix-admin--modern .dioprix-hero > .button.button-primary:hover,
+.dioprix-admin--modern .dioprix-hero > .button.button-primary:focus { border-color: #81519e !important; background: #81519e !important; color: #fff !important; }
+.dioprix-admin--modern .dioprix-hero__side { background: #f7f2fa !important; border-color: #e6d8ee !important; color: #5b3870 !important; }
+.dioprix-admin--modern .dioprix-hero__side .dashicons, .dioprix-admin--modern .dioprix-hero__side strong { color: #9061ae !important; }
+.dioprix-admin--modern .dioprix-hero__side span:last-child { color: #5b3870 !important; }
+.dioprix-home .dioprix-home-hero__copy { border-left-color: #e3e6ec !important; }
+.dioprix-navigation a.is-current, .dioprix-settings-nav button.is-active { box-shadow: none !important; }
+html body.wp-admin .wrap.dioprix-admin--modern .dioprix-hero a.button.button-primary,
+html body.wp-admin .wrap.dioprix-admin--modern .dioprix-hero a.button.button-primary:visited { border: 1px solid #9061ae !important; background: #9061ae !important; color: #fff !important; box-shadow: none !important; }
+html body.wp-admin .wrap.dioprix-admin--modern .dioprix-hero a.button.button-primary:hover,
+html body.wp-admin .wrap.dioprix-admin--modern .dioprix-hero a.button.button-primary:focus { border-color: #81519e !important; background: #81519e !important; color: #fff !important; }
+html body.wp-admin .wrap.dioprix-admin--modern .dioprix-hero a.button.button-primary .dashicons { color: #fff !important; }
+.dioprix-admin--modern .button:not(.button-primary):not(.button-link):not(.dioprix-toggle-action):not(.button-small) { border-color: #9061ae; color: #9061ae; }
+.dioprix-admin--modern .button:not(.button-primary):not(.button-link):not(.dioprix-toggle-action):not(.button-small):hover,
+.dioprix-admin--modern .button:not(.button-primary):not(.button-link):not(.dioprix-toggle-action):not(.button-small):focus { border-color: #81519e; background: #f7f2fa; color: #81519e; box-shadow: none; }
+.dioprix-admin--modern .dioprix-table a.row-title, .dioprix-admin--modern .dioprix-table td a strong, .dioprix-admin--modern .dioprix-table .column-name a { color: #1f2430; }
+.dioprix-admin--modern .dioprix-table a.row-title:hover, .dioprix-admin--modern .dioprix-table .column-name a:hover { color: #9061ae; }
+.dioprix-rule-links .dashicons { background: #f7f2fa !important; color: #9061ae !important; }
+.dioprix-admin--modern .dioprix-table td strong a { color: #1f2430; }
+.dioprix-admin--modern .dioprix-table td strong a:hover { color: #9061ae; }
+.dioprix-admin--modern input[type="checkbox"], .dioprix-admin--modern input[type="radio"] { accent-color: #9061ae; }
+.dioprix-admin--modern, #dlv_sdr_analytics_widget { --wp-admin-theme-color: #9061ae; --wp-admin-theme-color--rgb: 144, 97, 174; --wp-admin-theme-color-darker-10: #81519e; --wp-admin-theme-color-darker-10--rgb: 129, 81, 158; --wp-admin-theme-color-darker-20: #5b3870; --wp-admin-theme-color-darker-20--rgb: 91, 56, 112; }
+.dioprix-an-tip[hidden] { display: none !important; }
+
+/* 0.67.2 — rule type tiles: lift + icon bubble on hover */
+.dioprix-admin--modern .dioprix-type-tile { position: relative; min-height: 52px; transition: border-color .18s ease, background .18s ease, box-shadow .18s ease, transform .18s ease, color .18s ease; }
+.dioprix-type-tile__ico { display: inline-flex; flex: 0 0 34px; align-items: center; justify-content: center; width: 34px; height: 34px; border-radius: 50%; background: #f7f2fa; font-style: normal; transition: background .2s ease, transform .25s ease; }
+.dioprix-type-tile .dioprix-type-tile__ico svg { flex: 0 0 20px; width: 20px; height: 20px; transition: stroke .2s ease; }
+.dioprix-admin--modern .dioprix-type-tile:hover { border-color: #9061ae; background: #fff; transform: translateY(-2px); box-shadow: 0 6px 16px rgba(118, 73, 146, .16); }
+.dioprix-admin--modern .dioprix-type-tile:hover .dioprix-type-tile__ico { background: #9061ae; animation: dioprix-hop .45s ease; }
+.dioprix-admin--modern .dioprix-type-tile:hover svg,
+.dioprix-admin--modern .dioprix-type-tile.is-selected svg { stroke: #fff; }
+.dioprix-admin--modern .dioprix-type-tile.is-selected .dioprix-type-tile__ico { background: #764992; }
+.dioprix-admin--modern .dioprix-type-tile.is-selected:hover { background: #f7f2fa; }
+.dioprix-admin--modern .dioprix-type-tile:active { transform: scale(.98); box-shadow: none; }
+@keyframes dioprix-hop { 0% { transform: translateY(0); } 35% { transform: translateY(-3px) scale(1.06); } 70% { transform: translateY(0) scale(.98); } 100% { transform: none; } }
+@media (prefers-reduced-motion: reduce) { .dioprix-admin--modern .dioprix-type-tile, .dioprix-type-tile__ico { transition: none; animation: none !important; } .dioprix-admin--modern .dioprix-type-tile:hover { transform: none; } }
+
+/* 0.67.3 — dropdowns: custom single select + select2/selectWoo in the plugin style */
+.dioprix-admin--modern select.dioprix-dd-native { position: absolute !important; width: 1px !important; height: 1px !important; margin: 0 !important; padding: 0 !important; overflow: hidden; clip: rect(0 0 0 0); border: 0 !important; opacity: 0; pointer-events: none; }
+.dioprix-dd { position: relative; display: inline-block; width: 440px; max-width: 100%; vertical-align: middle; }
+.dioprix-admin--modern .dioprix-dd__btn { display: flex; align-items: center; justify-content: space-between; gap: 10px; width: 100%; min-height: 40px; padding: 7px 12px 7px 14px; border: 1px solid #c8d3e1; border-radius: 4px; background: #fff; color: #262b36; font: inherit; font-size: 14px; line-height: 1.35; text-align: left; cursor: pointer; transition: border-color .15s ease, box-shadow .15s ease; }
+.dioprix-admin--modern .dioprix-dd__btn:hover { border-color: #c4abd6; }
+.dioprix-admin--modern .dioprix-dd__btn:focus-visible, .dioprix-dd.is-open .dioprix-dd__btn { border-color: #9061ae; box-shadow: 0 0 0 3px rgba(144, 97, 174, .14); outline: none; }
+.dioprix-admin--modern .dioprix-dd__btn:disabled { background: #f6f7f9; color: #8a90a0; cursor: not-allowed; }
+.dioprix-dd__value { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.dioprix-dd__chev { flex: none; width: 18px; height: 18px; fill: none; stroke: #9061ae; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; transition: transform .2s ease; }
+.dioprix-dd.is-open .dioprix-dd__chev { transform: rotate(180deg); }
+.dioprix-dd__list { position: absolute; z-index: 10000; top: calc(100% + 6px); left: 0; right: 0; display: none; max-height: 280px; margin: 0; padding: 6px; overflow-y: auto; list-style: none; border: 1px solid #e3e6ec; border-radius: 4px; background: #fff; box-shadow: 0 12px 28px rgba(16, 24, 40, .12), 0 2px 6px rgba(16, 24, 40, .06); }
+.dioprix-dd.is-up .dioprix-dd__list { top: auto; bottom: calc(100% + 6px); }
+.dioprix-dd.is-open .dioprix-dd__list { display: block; animation: dioprix-dd-in .14s ease-out; }
+@keyframes dioprix-dd-in { from { opacity: 0; transform: translateY(-4px); } to { opacity: 1; transform: none; } }
+.dioprix-dd__opt { position: relative; margin: 0; padding: 9px 34px 9px 12px; border-radius: 4px; color: #262b36; font-size: 14px; line-height: 1.35; cursor: pointer; }
+.dioprix-dd__opt.is-active { background: #f7f2fa; }
+.dioprix-dd__opt.is-selected { color: #4e3060; font-weight: 600; }
+.dioprix-dd__opt.is-selected::after { content: ''; position: absolute; top: 50%; right: 12px; width: 10px; height: 5px; margin-top: -4px; border-left: 2px solid #9061ae; border-bottom: 2px solid #9061ae; transform: rotate(-45deg); }
+.dioprix-dd__opt[aria-disabled] { color: #a5abb8; cursor: default; }
+@media (prefers-reduced-motion: reduce) { .dioprix-dd.is-open .dioprix-dd__list { animation: none; } .dioprix-dd__chev { transition: none; } }
+
+/* select2 / selectWoo (search & multi-select fields) on plugin screens */
+body[class*="dioprix-"] { --wp-admin-theme-color: #9061ae; --wp-admin-theme-color--rgb: 144, 97, 174; --wp-admin-theme-color-darker-10: #81519e; --wp-admin-theme-color-darker-10--rgb: 129, 81, 158; --wp-admin-theme-color-darker-20: #5b3870; --wp-admin-theme-color-darker-20--rgb: 91, 56, 112; }
+body[class*="dioprix-"] .select2-dropdown { overflow: hidden; border: 1px solid #e3e6ec !important; border-radius: 4px !important; background: #fff; box-shadow: 0 12px 28px rgba(16, 24, 40, .12), 0 2px 6px rgba(16, 24, 40, .06) !important; }
+body[class*="dioprix-"] .select2-container--open .select2-dropdown--below { margin-top: 6px; }
+body[class*="dioprix-"] .select2-container--open .select2-dropdown--above { margin-top: -6px; }
+body[class*="dioprix-"] .select2-results > .select2-results__options { max-height: 280px; padding: 6px; }
+body[class*="dioprix-"] .select2-results__option { position: relative; margin: 0; padding: 9px 34px 9px 12px !important; border-radius: 4px; color: #262b36 !important; font-size: 14px; line-height: 1.35; }
+body[class*="dioprix-"] .select2-container--default .select2-results__option--highlighted[aria-selected],
+body[class*="dioprix-"] .select2-container--default .select2-results__option--highlighted[data-selected],
+body[class*="dioprix-"] .select2-container--default .select2-results__option--highlighted { background: #f7f2fa !important; color: #262b36 !important; }
+body[class*="dioprix-"] .select2-container--default .select2-results__option[data-selected="true"] { background: transparent; color: #4e3060 !important; font-weight: 600; }
+body[class*="dioprix-"] .select2-container--default .select2-results__option[data-selected="true"]::after { content: ''; position: absolute; top: 50%; right: 12px; width: 10px; height: 5px; margin-top: -4px; border-left: 2px solid #9061ae; border-bottom: 2px solid #9061ae; transform: rotate(-45deg); }
+body[class*="dioprix-"] .select2-search--dropdown { padding: 8px 8px 2px; }
+body[class*="dioprix-"] .select2-search--dropdown .select2-search__field { padding: 7px 10px; border: 1px solid #c8d3e1 !important; border-radius: 4px; }
+body[class*="dioprix-"] .select2-search--dropdown .select2-search__field:focus { border-color: #9061ae !important; box-shadow: 0 0 0 3px rgba(144, 97, 174, .14) !important; outline: none; }
+body[class*="dioprix-"] .select2-results__message { color: #6b7282 !important; }
+.dioprix-admin--modern .select2-container--default .select2-selection--multiple,
+.dioprix-admin--modern .select2-container--default .select2-selection--single { min-height: 40px; border: 1px solid #c8d3e1 !important; border-radius: 4px !important; transition: border-color .15s ease, box-shadow .15s ease; }
+.dioprix-admin--modern .select2-container--default:hover .select2-selection--multiple,
+.dioprix-admin--modern .select2-container--default:hover .select2-selection--single { border-color: #c4abd6 !important; }
+.dioprix-admin--modern .select2-container--default.select2-container--focus .select2-selection--multiple,
+.dioprix-admin--modern .select2-container--default.select2-container--open .select2-selection--multiple,
+.dioprix-admin--modern .select2-container--default.select2-container--open .select2-selection--single { border-color: #9061ae !important; box-shadow: 0 0 0 3px rgba(144, 97, 174, .14) !important; }
+.dioprix-admin--modern .select2-container--default .select2-selection--multiple .select2-selection__choice { display: inline-flex; align-items: center; gap: 4px; margin: 5px 6px 0 0; padding: 3px 9px; border: 0 !important; border-radius: 4px !important; background: #f7f2fa !important; color: #4e3060; font-size: 13px; font-weight: 500; }
+.dioprix-admin--modern .select2-container--default .select2-selection--multiple .select2-selection__choice__remove { position: static !important; order: 2; margin: 0 0 0 2px !important; padding: 0 !important; border: 0 !important; background: none !important; color: #9061ae !important; font-size: 15px; line-height: 1; }
+.dioprix-admin--modern .select2-container--default .select2-selection--multiple .select2-selection__choice__remove:hover { color: #5b3870 !important; }
+.dioprix-admin--modern .select2-container--default .select2-selection--single .select2-selection__rendered { line-height: 38px; padding-left: 14px; }
+.dioprix-admin--modern .select2-container--default .select2-selection--single .select2-selection__arrow { height: 38px; right: 8px; }
+.dioprix-admin--modern .select2-container--default .select2-selection--single .select2-selection__arrow b { border-color: #9061ae transparent transparent; }
+body[class*="dioprix-"] .select2-results__options:focus, body[class*="dioprix-"] .select2-dropdown:focus { outline: none !important; box-shadow: none; }
+
+/* 0.67.4 — identical section tabs on the list and in the editor (no 2px jump when switching) */
+.wrap.dioprix-admin .dioprix-navigation { min-height: 44px; margin-bottom: 14px !important; box-sizing: border-box; }
+.wrap.dioprix-admin .dioprix-navigation a { min-height: 34px; font-size: 14px !important; line-height: 1.4 !important; box-sizing: border-box; }
+/* The rule form appears once the editor script has hidden the fields of other rule types — no collapsing jump. */
+.dioprix-editor-card:has(.dioprix-rule-form:not(.is-ready)) { visibility: hidden; animation: dioprix-reveal 0s linear 1.5s forwards; }
+.dioprix-rule-form.is-ready { animation: dioprix-fade .12s ease-out; }
+@keyframes dioprix-reveal { to { visibility: visible; } }
+@keyframes dioprix-fade { from { opacity: 0; } to { opacity: 1; } }
+/* Quick start cards: description right under the title in every card */
+.dioprix-rule-links a { align-content: start; grid-template-rows: auto 1fr; }
+.dioprix-rule-links a strong { align-self: end; }
+.dioprix-rule-links a small { align-self: start; }
+
+/* 0.67.5 — tier editor: delete icon exactly on the level of the fields; accent "Add tier" button */
+.dioprix-rule-form .dioprix-tier-row input { margin: 0 !important; }
+.dioprix-rule-form .dioprix-tier-row .dioprix-tier-remove { align-self: stretch; display: inline-flex !important; align-items: center; justify-content: center; height: auto !important; min-height: 0 !important; margin: 0 !important; line-height: 1 !important; vertical-align: middle; border-radius: 4px !important; transition: background .15s ease; }
+.dioprix-rule-form .dioprix-tier-row .dioprix-tier-remove:hover { background: #fdecea !important; }
+.dioprix-rule-form .dioprix-tier-row .dioprix-tier-remove .dashicons { transform: none; line-height: 1 !important; }
+.dioprix-rule-form .dioprix-tier-row .dioprix-tier-remove .dashicons::before { line-height: 1; }
+.dioprix-admin--modern .dioprix-tier-add { border-color: #9061ae !important; color: #764992 !important; }
+.dioprix-admin--modern .dioprix-tier-add:hover, .dioprix-admin--modern .dioprix-tier-add:focus { border-color: #81519e !important; background: #f7f2fa !important; color: #5b3870 !important; }
+.dioprix-badge-style-option:has(input:checked) .dioprix-badge-style-preview { border-color: #9061ae !important; box-shadow: 0 0 0 3px #fff, 0 0 0 5px #cdb6dd !important; }
+.dioprix-badge-style-option:has(input:checked) small { color: #764992 !important; }
+.dioprix-announce-palette input:focus-visible + .dioprix-announce-preview { outline-color: #9061ae; }
+
+/* 0.68.0 — page headers: title | divider | description (like the Home header) */
+.dioprix-admin--modern .dioprix-hero:not(.dioprix-home-hero) > div:first-child { display: grid; grid-template-columns: auto 1px minmax(0, 1fr); grid-template-rows: auto auto; column-gap: 28px; align-items: center; flex: 1 1 auto; max-width: none; }
+.dioprix-admin--modern .dioprix-hero:not(.dioprix-home-hero) > div:first-child::before { content: ''; grid-column: 2; grid-row: 1 / span 2; align-self: stretch; min-height: 56px; background: #e3e6ec; }
+.dioprix-admin--modern .dioprix-hero:not(.dioprix-home-hero) .dioprix-eyebrow { grid-column: 1; grid-row: 1; align-self: end; margin-bottom: 4px; }
+.dioprix-admin--modern .dioprix-hero:not(.dioprix-home-hero) h1 { grid-column: 1; grid-row: 2; align-self: start; max-width: 460px; white-space: normal; text-wrap: balance; }
+.dioprix-admin--modern .dioprix-hero:not(.dioprix-home-hero) p { grid-column: 3; grid-row: 1 / span 2; align-self: center; max-width: 560px; margin: 0 !important; }
+@media (max-width: 960px) {
+	.dioprix-admin--modern .dioprix-hero:not(.dioprix-home-hero) > div:first-child { grid-template-columns: minmax(0, 1fr); row-gap: 0; }
+	.dioprix-admin--modern .dioprix-hero:not(.dioprix-home-hero) > div:first-child::before { display: none; }
+	.dioprix-admin--modern .dioprix-hero:not(.dioprix-home-hero) p { grid-column: 1; grid-row: 3; margin-top: 10px !important; padding-top: 10px; border-top: 1px solid #e3e6ec; }
+}
+
+/* 0.68.4 — Home: outline icons from the plugin set instead of WordPress dashicons */
+.dioprix-admin--modern .dioprix-kpi__icon--svg { display: inline-flex; flex: 0 0 42px; align-items: center; justify-content: center; width: 42px; height: 42px; border-radius: 50%; background: var(--kpi-tint); color: var(--kpi-accent); }
+.dioprix-kpi__icon--svg svg { width: 22px; height: 22px; }
+.dioprix-rule-links__ico { grid-row: span 2; display: inline-flex; align-items: center; justify-content: center; width: 40px; height: 40px; border-radius: 50%; background: #f7f2fa; color: #764992; transition: background .2s ease, color .2s ease; }
+.dioprix-rule-links__ico svg { width: 21px; height: 21px; }
+.dioprix-rule-links a:hover .dioprix-rule-links__ico { background: #9061ae; color: #fff; animation: dioprix-hop .45s ease; }
+.dioprix-rule-links a { grid-template-columns: 40px 1fr; }
+.dioprix-home .dioprix-hero a.button svg { width: 18px; height: 18px; }
+@media (prefers-reduced-motion: reduce) { .dioprix-rule-links a:hover .dioprix-rule-links__ico { animation: none; } }
+/* 0.68.5 — description on the same level as the page title (eyebrow stays above the title) */
+.dioprix-admin--modern .dioprix-hero:not(.dioprix-home-hero) > div:first-child { align-items: center; }
+.dioprix-admin--modern .dioprix-hero:not(.dioprix-home-hero) > div:first-child::before { grid-row: 2; align-self: stretch; min-height: 40px; }
+.dioprix-admin--modern .dioprix-hero:not(.dioprix-home-hero) h1 { align-self: center; }
+.dioprix-admin--modern .dioprix-hero:not(.dioprix-home-hero) p { grid-row: 2; align-self: center; }
+@media (max-width: 960px) { .dioprix-admin--modern .dioprix-hero:not(.dioprix-home-hero) p { grid-row: 3; } }
+.dioprix-admin--modern .dioprix-hero:not(.dioprix-home-hero) > div:first-child { padding-bottom: 20px; }
+@media (max-width: 960px) { .dioprix-admin--modern .dioprix-hero:not(.dioprix-home-hero) > div:first-child { padding-bottom: 0; } }
+.dioprix-admin--modern .dioprix-hero__side span:last-child { white-space: nowrap; }
+
+/* 0.68.6 — one type scale for all plugin screens
+   30 page title · 18 card title · 14 item title / body · 13 description, table, form · 12 table head, meta · 11 eyebrow */
+.wrap.dioprix-admin--modern h2:not(.screen-reader-text) { font-size: 18px !important; font-weight: 600 !important; line-height: 1.3 !important; letter-spacing: -.01em; }
+.wrap.dioprix-admin--modern .dioprix-eyebrow { font-size: 11px !important; font-weight: 700 !important; letter-spacing: .08em !important; }
+.wrap.dioprix-admin--modern .dioprix-hero p { font-size: 14px !important; line-height: 1.5 !important; }
+/* item titles and their descriptions */
+.wrap.dioprix-admin--modern .dioprix-rule-links strong,
+.wrap.dioprix-admin--modern details.dioprix-bonus-extra > summary strong { font-size: 14px !important; font-weight: 600 !important; }
+.wrap.dioprix-admin--modern .dioprix-rule-links small,
+.wrap.dioprix-admin--modern details.dioprix-bonus-extra > summary small { font-size: 13px !important; line-height: 1.45 !important; }
+.wrap.dioprix-admin--modern .dioprix-editor-card p:not(.description):not(.dioprix-an-note) { font-size: 13px; }
+/* tables */
+.wrap.dioprix-admin--modern .dioprix-table thead th,
+.wrap.dioprix-admin--modern .dioprix-table thead th *,
+.wrap.dioprix-admin--modern .dioprix-an-table thead th { font-size: 12px !important; font-weight: 600 !important; letter-spacing: .04em; text-transform: uppercase; color: #5b6272; }
+.wrap.dioprix-admin--modern .dioprix-table tbody td,
+.wrap.dioprix-admin--modern .dioprix-an-table tbody td { font-size: 13px; }
+.wrap.dioprix-admin--modern .dioprix-table td strong a,
+.wrap.dioprix-admin--modern .dioprix-an-table td.is-name a { font-size: 14px !important; font-weight: 600 !important; }
+/* big numbers */
+.wrap.dioprix-admin--modern .dioprix-kpi__value,
+.wrap.dioprix-admin--modern .dioprix-kpi--violet .dioprix-kpi__value,
+.wrap.dioprix-admin--modern .dioprix-an-kpi strong { font-size: 24px !important; font-weight: 700 !important; }
+/* buttons */
+.wrap.dioprix-admin--modern .button { font-size: 13px !important; font-weight: 600 !important; }
+.wrap.dioprix-admin--modern .dioprix-display-card small { font-size: 12px !important; }
+
+/* 0.68.12 — plugin tooltip */
+.dioprix-tip { position: fixed; z-index: 100001; display: none; max-width: min(300px, calc(100vw - 16px)); padding: 7px 10px; border: 1px solid #ded0e6; border-radius: 4px; background: #fff; color: #33435a; box-shadow: 0 6px 20px rgba(40, 20, 65, .12); font-size: 12.5px; font-weight: 500; line-height: 1.4; white-space: nowrap; pointer-events: none; }
+.dioprix-tip.is-long { white-space: normal; width: max-content; font-weight: 400; }
+.dioprix-tip.is-visible { display: block; animation: dioprix-tip-in .12s ease-out; }
+.dioprix-tip::before, .dioprix-tip::after { content: ''; position: absolute; left: var(--arrow-x, 50%); width: 0; height: 0; transform: translateX(-50%); border-left: 7px solid transparent; border-right: 7px solid transparent; }
+.dioprix-tip::before { top: -8px; border-bottom: 8px solid #ded0e6; }
+.dioprix-tip::after { top: -6px; border-bottom: 7px solid #fff; }
+.dioprix-tip.is-above::before { top: auto; bottom: -8px; border-bottom: 0; border-top: 8px solid #ded0e6; }
+.dioprix-tip.is-above::after { top: auto; bottom: -6px; border-bottom: 0; border-top: 7px solid #fff; }
+@keyframes dioprix-tip-in { from { opacity: 0; transform: translateY(2px); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) { .dioprix-tip.is-visible { animation: none; } }
+.dioprix-an-hint { width: 20px !important; height: 20px !important; font-size: 12px !important; cursor: help; }
+
+/* 0.68.13 — Tools: three balanced cards */
+.dioprix-tools-grid--three { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; align-items: stretch; }
+.dioprix-tools-grid--three .dioprix-tool-card { display: flex; flex-direction: column; gap: 12px; padding: 20px 22px !important; }
+.dioprix-tool-card__head { display: flex; align-items: center; gap: 14px; }
+.dioprix-tools-grid--three .dioprix-tool-card__icon { display: inline-flex; flex: 0 0 44px; align-items: center; justify-content: center; width: 44px; height: 44px; border-radius: 50%; background: #f7f2fa; color: #764992; }
+.dioprix-tools-grid--three .dioprix-tool-card__head .dioprix-eyebrow { margin-bottom: 2px; }
+.dioprix-tools-grid--three .dioprix-tool-card h2 { margin: 0 !important; }
+.dioprix-tools-grid--three .dioprix-tool-card p { margin: 0; color: #5b6272; font-size: 13px; line-height: 1.5; }
+.dioprix-tool-card__actions { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-top: auto !important; padding-top: 4px; }
+.dioprix-tool-card__actions .button { min-height: 36px !important; padding: 0 16px !important; }
+.dioprix-tool-card__figures { display: flex; gap: 22px; }
+.dioprix-tool-card__figures span { display: flex; flex-direction: column; color: #5b6272; font-size: 12px; }
+.dioprix-tool-card__figures strong { color: #1f2430; font-size: 20px; font-weight: 700; line-height: 1.2; font-variant-numeric: tabular-nums; }
+.dioprix-file-pick { position: relative; display: flex; flex: 1 1 100%; align-items: center; gap: 10px; min-width: 0; padding: 4px; border: 1px dashed #c4abd6; border-radius: 4px; background: #fbf9fc; cursor: pointer; }
+.dioprix-file-pick:hover { border-color: #9061ae; background: #f7f2fa; }
+.dioprix-file-pick input { position: absolute; inset: 0; opacity: 0; cursor: pointer; }
+.dioprix-file-pick input:focus-visible + .dioprix-file-pick__btn { outline: 2px solid #764992; outline-offset: 2px; }
+.dioprix-file-pick__btn { flex: none; padding: 6px 12px; border-radius: 4px; background: #fff; border: 1px solid #c4abd6; color: #764992; font-size: 13px; font-weight: 600; }
+.dioprix-file-pick__name { overflow: hidden; color: #646d7e; font-size: 13px; text-overflow: ellipsis; white-space: nowrap; }
+.dioprix-file-pick.has-file .dioprix-file-pick__name { color: #262b36; font-weight: 500; }
+@media (max-width: 1200px) { .dioprix-tools-grid--three { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 782px) { .dioprix-tools-grid--three { grid-template-columns: 1fr; } }
+/* page headers: content height instead of a fixed tall box */
+.dioprix-admin--modern .dioprix-hero:not(.dioprix-home-hero) { min-height: 0 !important; padding: 24px 36px !important; }
+
+/* Outline icons instead of dashicons on plugin screens: see Dioprix_Admin_Shell::icon_css(). */
+
+/* 0.68.14 — Settings: balanced cards, round icons, compact tabs */
+.wrap.dioprix-admin--modern .dioprix-settings-card__icon,
+.wrap.dioprix-admin--modern .dioprix-split-card__icon { display: inline-flex !important; flex: 0 0 40px !important; align-items: center; justify-content: center; width: 40px !important; height: 40px !important; border-radius: 50% !important; background: #f7f2fa !important; color: #764992 !important; font-size: 21px !important; }
+.wrap.dioprix-admin--modern .dioprix-settings-card__icon .dashicons { width: 21px; height: 21px; font-size: 21px; color: inherit; }
+.wrap.dioprix-admin--modern .dioprix-settings-card__content h2 { font-size: 15px !important; margin: 0 0 3px !important; }
+.wrap.dioprix-admin--modern .dioprix-settings-card__content p { margin: 0; font-size: 13px; line-height: 1.45; }
+.wrap.dioprix-admin--modern .dioprix-stickers__head h2,
+.wrap.dioprix-admin--modern .dioprix-collapse__title { font-size: 16px !important; font-weight: 600 !important; }
+.wrap.dioprix-admin--modern .dioprix-settings-nav { gap: 2px; }
+.wrap.dioprix-admin--modern .dioprix-settings-nav button { padding: 7px 11px !important; font-size: 13px !important; }
+.wrap.dioprix-admin--modern .dioprix-settings-nav button .dashicons { width: 17px; height: 17px; font-size: 17px; }
+.wrap.dioprix-admin--modern .dioprix-settings-actions { padding: 12px 16px !important; }
+.wrap.dioprix-admin--modern .dioprix-settings-actions strong { display: none; }
+.wrap.dioprix-admin--modern .dioprix-settings-actions span { color: #5b6272; font-size: 13px; }
+
+/* 0.69.0 — Home: ready-made scenarios */
+.dioprix-recipes { margin-top: 20px; }
+.dioprix-recipe { display: grid; grid-template-columns: 44px minmax(0, 1fr) auto; align-items: center; gap: 16px; margin-top: 14px; padding: 16px; border: 1px solid #e4e8f1; border-radius: 4px; background: #fbfcff; }
+.dioprix-recipe__ico { display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; border-radius: 50%; background: #f7f2fa; color: #764992; }
+.dioprix-recipe__ico svg { width: 22px; height: 22px; }
+.dioprix-recipe__text strong { display: block; margin-bottom: 3px; font-size: 14px; color: #1f2430; }
+.dioprix-recipe__text > span { display: block; color: #5b6272; font-size: 13px; line-height: 1.45; }
+.dioprix-recipe__steps { display: flex; flex-wrap: wrap; gap: 6px; margin: 10px 0 0; padding: 0; list-style: none; }
+.dioprix-recipe__steps li { margin: 0; padding: 3px 10px; border-radius: 4px; background: #f7f2fa; color: #5b3870; font-size: 12px; }
+@media (max-width: 782px) { .dioprix-recipe { grid-template-columns: 44px minmax(0, 1fr); } .dioprix-recipe > .button { grid-column: 1 / -1; justify-self: start; } }
+
+/* 0.70.1 — popup button colour */
+.dioprix-popup-color { display: flex; flex-wrap: wrap; align-items: center; gap: 14px; }
+.dioprix-popup-color__btn { display: inline-flex; align-items: center; padding: 8px 16px; border-radius: 4px; background: var(--pc, #764992); color: var(--pc-ink, #fff); font-size: 13px; font-weight: 700; }
+.dioprix-rule-form .dioprix-field-warning { max-width: 520px; margin: 8px 0 0; padding: 8px 12px; border-left: 3px solid #d9741c; border-radius: 4px; background: #fdf3ea; color: #6b3a10; font-size: 13px; line-height: 1.45; }
+.dioprix-media { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
+.dioprix-media__thumb { display: inline-flex; align-items: center; justify-content: center; width: 120px; height: 72px; overflow: hidden; border: 1px solid #e3e6ec; border-radius: 4px; background: #f7f8fa; }
+.dioprix-media__thumb img { width: 100%; height: 100%; object-fit: cover; }
+.dioprix-media-row .dioprix-media__thumb img[src*="logo"], .dioprix-media[data-field="popup_logo"] .dioprix-media__thumb img { object-fit: contain; padding: 6px; box-sizing: border-box; }
+.dioprix-media__remove { color: #b42318 !important; }
+.dioprix-media__thumb[hidden], .dioprix-media__remove[hidden] { display: none !important; }
+
+/* 0.75.0 — Settings → Sign-up window */
+.dioprix-signup-settings { padding: 22px 26px 8px; }
+.dioprix-signup-settings .dioprix-pair-card__head { display: flex; align-items: center; gap: 14px; }
+.dioprix-signup-settings .dioprix-pair-card__head > div { flex: 1 1 auto; }
+.dioprix-signup-settings .dioprix-pair-card__text { margin: 10px 0 6px; color: #5b6272; font-size: 13px; }
+.dioprix-signup-table th { width: 220px; padding-left: 0; font-size: 13px; font-weight: 600; color: #262b36; }
+.dioprix-signup-table .dioprix-field-warning { margin: 8px 0 0; }
+.dioprix-signup-settings .dioprix-pair-card__head { padding-bottom: 14px; }
+.dioprix-signup-table { margin-top: 6px; }
+.dioprix-signup-table th, .dioprix-signup-table td { border: 0 !important; padding-top: 10px; padding-bottom: 10px; }
+.dioprix-editor-card .dioprix-signup-table tr { border-bottom: 0; }
+/* 0.75.0 — "?" at the top right of every field, in one column; the same row spacing everywhere. */
+.dioprix-rule-form .form-table th, .dioprix-rule-form .form-table td,
+.dioprix-signup-table th, .dioprix-signup-table td { padding-top: 12px !important; padding-bottom: 12px !important; vertical-align: top; }
+.dioprix-has-help { display: flex; align-items: flex-start; gap: 10px; }
+.dioprix-has-help > .dioprix-field-main { flex: 0 0 auto; width: auto; }
+
+.dioprix-has-help > .dioprix-help-holder { flex: none; margin: 0 !important; align-self: flex-start; }
+.dioprix-rule-form .form-table th, .dioprix-signup-table th { padding-top: 21px !important; line-height: 1.4; }
+.dioprix-rule-form .form-table td input, .dioprix-rule-form .form-table td .dioprix-dd, .dioprix-rule-form .form-table td .select2-container,
+.dioprix-signup-table td input, .dioprix-signup-table td .dioprix-dd, .dioprix-signup-table td .button { vertical-align: middle; }
+.dioprix-field-main > input[type="text"]:only-child, .dioprix-field-main > .dioprix-dd, .dioprix-field-main > input[type="number"]:only-child { display: block; }
+.dioprix-signup-table td > input[type="text"], .dioprix-rule-form .form-table td > input[type="text"]:only-child { display: block; }
+.dioprix-rule-form .form-table td input[type="text"], .dioprix-rule-form .form-table td input[type="number"], .dioprix-signup-table td input[type="text"], .dioprix-signup-table td input[type="number"] { min-height: 40px; }
+.dioprix-rule-form .form-table td input[type="text"], .dioprix-signup-table td input[type="text"] { height: 40px; }
+.dioprix-media { min-height: 40px; }
+.dioprix-media .button { margin: 0 !important; min-height: 40px; vertical-align: top; }
+.dioprix-signup-table .dioprix-popup-color, .dioprix-rule-form .dioprix-popup-color { min-height: 40px; display: flex; align-items: center; flex-wrap: wrap; gap: 12px; }
+
+.dioprix-has-help { display: inline-flex; max-width: 100%; }
+.dioprix-has-help + .dioprix-field-warning { margin-top: 8px; }
+.dioprix-rule-form .dioprix-field-main input.regular-text { width: 440px !important; }
+html body .dioprix-field-main > input.regular-text, html body .dioprix-field-main > .select2-container { width: 440px !important; max-width: 440px !important; }
+.dioprix-rule-form .form-table tr:has(> td input[type="checkbox"]) > th, .dioprix-signup-table tr:has(> td input[type="checkbox"]) > th { padding-top: 13px !important; }
+.dioprix-popup-rules { display: flex; flex-direction: column; align-items: flex-start; gap: 8px; padding-top: 10px; }
+.dioprix-popup-rules__off { margin-left: 6px; padding: 1px 6px; border-radius: 4px; background: #f1f2f5; color: #6b7282; font-size: 11px; }
+.dioprix-popup-rules__new { margin-top: 2px; color: #764992; font-weight: 600; text-decoration: none; }
+.dioprix-popup-rules__new:hover { color: #5b3870; text-decoration: underline; }
+
+/* Free edition: "Pro" labels and locked features. */
+.dioprix-pro-badge { display: inline-flex; align-items: center; gap: 3px; height: 18px; padding: 0 6px; border: 1px solid #e0d5e7; border-radius: 3px; background: #f5eef9; color: #5b3870; font-size: 10.5px; font-weight: 700; line-height: 16px; letter-spacing: .03em; vertical-align: middle; white-space: nowrap; }
+.dioprix-pro-badge .dioprix-lock { flex: none; width: 9px; height: 9px; }
+.dioprix-navigation a.is-pro { color: #7b7f89; }
+.dioprix-navigation a.is-pro .dioprix-pro-badge { margin-left: 6px; }
+.dioprix-navigation a.is-pro.is-current { color: #fff; }
+.dioprix-navigation a.is-pro.is-current .dioprix-pro-badge { background: #fff; color: #764992; }
+.dioprix-pro-card { display: flex; align-items: center; gap: 18px; margin-top: 16px; padding: 22px 24px; }
+.dioprix-pro-card__icon { flex: 0 0 44px; width: 44px !important; height: 44px !important; border-radius: 4px; background: #f5eef9; color: #764992; font-size: 24px !important; line-height: 44px !important; text-align: center; }
+.dioprix-pro-card__body { flex: 1 1 auto; min-width: 0; }
+.dioprix-pro-card__body h2 { margin: 0 0 4px; font-size: 16px; }
+.dioprix-pro-card__body p { margin: 0; color: #50575e; font-size: 13px; line-height: 1.5; }
+.dioprix-admin--modern .dioprix-pro-button, .dioprix-pro-button { flex: none; border-color: #764992 !important; color: #764992 !important; }
+.dioprix-pro-button:hover, .dioprix-pro-button:focus { background: #764992 !important; color: #fff !important; }
+.dioprix-pro-row th, .dioprix-pro-row td { color: #8c8f94; }
+.dioprix-pro-row .dioprix-pro-row__text { font-size: 13px; }
+.dioprix-admin--modern .dioprix-type-tile.is-pro { position: relative; border-style: dashed; background: #fafafb; color: #7b7f89; cursor: pointer; }
+.dioprix-type-tile.is-pro svg { stroke: #a7aab1; }
+.dioprix-type-tile.is-pro .dioprix-pro-badge { position: absolute; top: -8px; right: 8px; }
+.dioprix-display-card.is-pro { background: #fafafb; border-style: dashed; }
+.dioprix-display-card.is-pro .dioprix-display-card__preview { opacity: .55; filter: grayscale(.6); }
+.dioprix-display-card__preview--block i:nth-child(1) { border-color: #12943b; background: #eef8f1; }
+.dioprix-display-card__preview--block i:nth-child(2) { background: #12943b; }
+.dioprix-display-card__preview--block i:nth-child(3) { background: #7cc795; }
+.dioprix-display-card__preview--block i:nth-child(4) { background: #b7e0c4; }
+.dioprix-execution-item.is-pro { opacity: .65; }
+.dioprix-execution-item.is-pro .dioprix-execution-grip { cursor: default; visibility: hidden; }
+.dioprix-sticker-opt.is-pro { opacity: .55; cursor: not-allowed; }
+.dioprix-sticker-opt.is-pro .dioprix-pro-badge { margin-left: 4px; }
+.dioprix-stickers__colors.is-pro .dioprix-pro-note { margin: 6px 0 0; color: #646970; font-size: 13px; }
+.dioprix-offer-kind--pro { margin-top: 8px; padding: 0; background: #fafafb; border-style: dashed; }
+.dioprix-offer-kind--pro .dioprix-collapse__summary { display: flex; align-items: center; gap: 10px; padding: 14px 18px; cursor: default; }
+.dioprix-offer-kind--pro .dioprix-offer-kind__letter { opacity: .6; }
+.dioprix-offer-kind--pro .dioprix-collapse__title { color: #7b7f89; }
+.dioprix-offer-kind__more { margin-left: auto; font-size: 13px; }
+.dioprix-rule-links a.is-pro { border-style: dashed; }
+.dioprix-rule-links a.is-pro .dioprix-pro-badge { margin-left: 4px; }
+.dioprix-table .dioprix-pro-badge { margin-left: 4px; }
+@media (max-width: 782px) { .dioprix-pro-card { flex-wrap: wrap; } }
+
+/* Banner about the Pro edition (Home and the rules list): light lilac, dark text. */
+.dioprix-pro-banner { position: relative; display: flex; align-items: center; gap: 24px; margin: 22px 0 0; padding: 24px 30px; border: 1px solid #e0d5e7; border-radius: 4px; background: linear-gradient(120deg, #faf7fc 0%, #f2eaf7 100%); color: #2f2640; overflow: hidden; }
+.dioprix-pro-banner::after { content: ""; position: absolute; right: -60px; top: -80px; width: 260px; height: 260px; border-radius: 50%; border: 1px solid rgba(118, 73, 146, .14); pointer-events: none; }
+.dioprix-pro-banner__art { flex: 0 0 72px; width: 72px; height: 72px; display: flex; align-items: center; justify-content: center; background: none; border: 0; }
+.dioprix-pro-banner__art svg { width: 54px; height: auto; color: #764992; }
+.dioprix-pro-banner__body { flex: 1 1 auto; min-width: 0; }
+.dioprix-pro-banner__eyebrow { display: block; margin-bottom: 4px; color: #764992; font-size: 11px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
+.dioprix-pro-banner h2 { margin: 0 0 10px; color: #2f2640; font-size: 20px; line-height: 1.3; }
+.dioprix-pro-banner ul { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px 24px; margin: 0; padding: 0; list-style: none; }
+.dioprix-pro-banner li { position: relative; margin: 0; padding-left: 22px; color: #50575e; font-size: 13px; line-height: 1.45; }
+.dioprix-pro-banner li::before { content: ""; position: absolute; left: 2px; top: 4px; width: 10px; height: 5px; border-left: 2px solid #764992; border-bottom: 2px solid #764992; transform: rotate(-45deg); }
+.dioprix-pro-banner__actions { position: relative; z-index: 1; flex: none; display: flex; flex-direction: column; align-items: center; gap: 8px; max-width: 200px; text-align: center; }
+.dioprix-admin--modern .dioprix-pro-banner .button.dioprix-pro-banner__cta, .dioprix-pro-banner .dioprix-pro-banner__cta { min-height: 40px; padding: 0 22px; border: 0 !important; background: #764992 !important; color: #fff !important; font-size: 14px; font-weight: 700; line-height: 40px; box-shadow: none; }
+.dioprix-admin--modern .dioprix-pro-banner .button.dioprix-pro-banner__cta:hover, .dioprix-pro-banner .dioprix-pro-banner__cta:hover, .dioprix-pro-banner .dioprix-pro-banner__cta:focus { background: #5b3870 !important; }
+.dioprix-pro-banner__actions small { color: #646970; font-size: 12px; line-height: 1.4; }
+.dioprix-pro-banner__close { position: absolute; z-index: 2; top: 8px; right: 12px; color: #8c8f94; font-size: 22px; line-height: 1; text-decoration: none; }
+.dioprix-pro-banner__close:hover, .dioprix-pro-banner__close:focus { color: #2f2640; }
+.dioprix-pro-banner--compact { padding: 18px 44px 18px 22px; gap: 18px; }
+.dioprix-pro-banner--compact .dioprix-pro-banner__art { flex-basis: 52px; width: 52px; height: 52px; }
+.dioprix-pro-banner--compact .dioprix-pro-banner__art svg { width: 40px; height: auto; }
+.dioprix-pro-banner--compact h2 { margin-bottom: 6px; font-size: 16px; }
+.dioprix-pro-banner--compact ul { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+@media (max-width: 960px) { .dioprix-pro-banner { flex-wrap: wrap; } .dioprix-pro-banner ul, .dioprix-pro-banner--compact ul { grid-template-columns: 1fr; } .dioprix-pro-banner__actions { max-width: none; flex-direction: row; } }
+
+/* Free vs Pro page. */
+.dioprix-pro-page { max-width: 1100px; }
+.dioprix-pro-hero { position: relative; margin: 18px 0 22px; padding: 40px 32px 36px; border: 1px solid #e0d5e7; border-radius: 4px; background: linear-gradient(120deg, #faf7fc 0%, #f2eaf7 100%); text-align: center; overflow: hidden; }
+.dioprix-pro-hero::after { content: ""; position: absolute; right: -70px; top: -90px; width: 280px; height: 280px; border-radius: 50%; border: 1px solid rgba(118, 73, 146, .14); pointer-events: none; }
+.dioprix-pro-hero__pill { display: inline-flex; align-items: center; gap: 6px; padding: 4px 12px; border: 1px solid #e0d5e7; border-radius: 4px; background: #fff; color: #5b3870; font-size: 12px; font-weight: 600; }
+.dioprix-pro-hero__pill .dioprix-lock { width: 11px; height: 11px; }
+.dioprix-pro-hero h2 { margin: 14px 0 8px; color: #2f2640; font-size: 30px; line-height: 1.2; }
+.dioprix-pro-hero h2 span { color: #764992; }
+.dioprix-pro-hero p { max-width: 620px; margin: 0 auto 18px; color: #50575e; font-size: 14px; line-height: 1.55; }
+.dioprix-admin--modern .button.dioprix-pro-hero__cta { display: inline-flex !important; align-items: center; gap: 7px; min-height: 42px; padding: 0 24px !important; font-size: 14px; font-weight: 700; }
+.dioprix-pro-hero__cta .dioprix-lock { width: 12px; height: 12px; }
+.dioprix-compare { padding: 24px 28px; }
+.dioprix-compare__head { margin-bottom: 14px; text-align: center; }
+.dioprix-compare__head h2 { margin: 0 0 4px; font-size: 20px; color: #2f2640; }
+.dioprix-compare__head p { margin: 0; color: #646970; }
+.dioprix-compare__table { width: 100%; border-collapse: collapse; font-size: 13px; }
+.dioprix-compare__table thead th { padding: 10px 14px; background: #f5eef9; color: #4e2a70; font-size: 11.5px; font-weight: 700; letter-spacing: .05em; text-align: center; text-transform: uppercase; }
+.dioprix-compare__table thead th:first-child { text-align: left; }
+.dioprix-compare__table td { padding: 9px 14px; border-bottom: 1px solid #f0f0f3; color: #2f2640; text-align: center; }
+.dioprix-compare__table td:first-child { text-align: left; }
+.dioprix-compare__table th:nth-child(n+2), .dioprix-compare__table td:nth-child(n+2) { width: 120px; }
+.dioprix-compare__section th { padding: 16px 14px 6px; color: #764992; font-size: 12px; font-weight: 700; letter-spacing: .04em; text-align: left; text-transform: uppercase; }
+.dioprix-compare__yes { display: inline-flex; color: #2f9a54; }
+.dioprix-reasons { margin-top: 28px; }
+.dioprix-reasons > h2 { margin: 0 0 14px; color: #2f2640; font-size: 20px; text-align: center; }
+.dioprix-reasons__grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; }
+.dioprix-reason { padding: 18px 20px; }
+.dioprix-reason .dashicons { width: 36px; height: 36px; border-radius: 4px; background: #f5eef9; color: #764992; font-size: 20px; line-height: 36px; text-align: center; }
+.dioprix-reason h3 { margin: 12px 0 6px; color: #2f2640; font-size: 14px; }
+.dioprix-reason p { margin: 0; color: #646970; font-size: 13px; line-height: 1.5; }
+.dioprix-pro-final { display: flex; align-items: center; justify-content: space-between; gap: 20px; margin: 28px 0 10px; padding: 26px 30px; border: 1px solid #e0d5e7; border-radius: 4px; background: linear-gradient(120deg, #faf7fc 0%, #f2eaf7 100%); }
+.dioprix-pro-final h2 { margin: 2px 0 6px; color: #2f2640; font-size: 20px; }
+.dioprix-pro-final p { margin: 0; color: #646970; }
+@media (max-width: 960px) { .dioprix-reasons__grid { grid-template-columns: 1fr; } .dioprix-pro-final { flex-wrap: wrap; } }
+
+/* Help & Docs page. */
+.dioprix-help { max-width: 1240px; }
+.dioprix-help-hero { position: relative; display: flex; align-items: center; justify-content: space-between; gap: 24px; margin: 18px 0 20px; padding: 30px 32px; border: 1px solid #e0d5e7; border-radius: 4px; background: linear-gradient(120deg, #faf7fc 0%, #f2eaf7 100%); overflow: hidden; }
+.dioprix-help-hero::after { content: ""; position: absolute; right: -70px; top: -90px; width: 280px; height: 280px; border-radius: 50%; border: 1px solid rgba(118, 73, 146, .14); pointer-events: none; }
+.dioprix-help-hero__eyebrow { display: block; margin-bottom: 4px; color: #764992; font-size: 11.5px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; }
+.dioprix-help-hero h2 { margin: 0 0 6px; color: #2f2640; font-size: 28px; line-height: 1.2; }
+.dioprix-help-hero h2 span { color: #764992; }
+.dioprix-help-hero p { max-width: 560px; margin: 0; color: #50575e; font-size: 14px; }
+.dioprix-help-hero__links { position: relative; z-index: 1; display: flex; flex-wrap: wrap; gap: 10px; }
+.dioprix-help-hero__links .button { display: inline-flex !important; align-items: center; gap: 6px; min-height: 38px; padding: 0 16px !important; }
+.dioprix-help-hero__links .dashicons { font-size: 17px; width: 17px; height: 17px; line-height: 17px !important; }
+.dioprix-help-grid { display: grid; grid-template-columns: minmax(0, 1fr) 330px; gap: 18px; align-items: start; }
+.dioprix-help-main { display: grid; gap: 10px; }
+.dioprix-help-guide { margin: 0 !important; padding: 0 !important; }
+.dioprix-help-guide summary { display: flex; align-items: center; gap: 14px; padding: 14px 18px; cursor: pointer; list-style: none; }
+.dioprix-help-guide summary::-webkit-details-marker { display: none; }
+.dioprix-help-guide__icon { width: 36px !important; height: 36px !important; border-radius: 4px; background: #f5eef9; color: #764992; font-size: 19px !important; line-height: 36px !important; text-align: center; }
+.dioprix-help-guide__title { flex: 1 1 auto; color: #2f2640; font-size: 15px; font-weight: 600; }
+.dioprix-help-guide__count { min-width: 22px; height: 22px; padding: 0 6px; border-radius: 4px; background: #f5eef9; color: #5b3870; font-size: 12px; font-weight: 700; line-height: 22px; text-align: center; }
+.dioprix-help-guide .dioprix-collapse__chevron { color: #8c8f94; transition: transform .15s ease; }
+.dioprix-help-guide[open] .dioprix-collapse__chevron { transform: rotate(180deg); }
+.dioprix-help-guide__body { padding: 0 18px 18px 68px; }
+.dioprix-help-guide__body ol { margin: 0 0 12px 18px; color: #3c434a; font-size: 13.5px; line-height: 1.6; }
+.dioprix-help-guide__body li { margin-bottom: 6px; padding-left: 4px; }
+.dioprix-help-support { display: grid; grid-template-columns: 1fr 1.2fr; gap: 24px; align-items: center; margin: 8px 0 0 !important; padding: 26px 28px !important; }
+.dioprix-help-support h2 { margin: 0 0 8px; color: #2f2640; font-size: 20px; }
+.dioprix-help-support p { margin: 0; color: #646970; font-size: 13px; line-height: 1.55; }
+.dioprix-help-support__channels { display: grid; gap: 10px; }
+.dioprix-help-channel { display: flex; align-items: center; gap: 14px; padding: 14px 16px; border: 1px solid #e3e6ec; border-radius: 4px; background: #fafafb; color: #2f2640; text-decoration: none; }
+.dioprix-help-channel:hover, .dioprix-help-channel:focus { border-color: #bea3ce; background: #faf7fc; color: #2f2640; }
+.dioprix-help-channel .dashicons { width: 38px; height: 38px; border-radius: 4px; background: #f5eef9; color: #764992; font-size: 20px; line-height: 38px; text-align: center; }
+.dioprix-help-channel strong { display: block; font-size: 14px; }
+.dioprix-help-channel small { display: block; color: #646970; font-size: 12.5px; }
+.dioprix-help-side { display: grid; gap: 14px; }
+.dioprix-help-pro { padding: 22px; border: 1px solid #e0d5e7; border-radius: 4px; background: linear-gradient(160deg, #faf7fc 0%, #f2eaf7 100%); }
+.dioprix-help-pro h2 { margin: 0 0 6px; color: #2f2640; font-size: 18px; line-height: 1.3; }
+.dioprix-help-pro h2 span { color: #764992; }
+.dioprix-help-pro p { margin: 0 0 12px; color: #50575e; font-size: 13px; }
+.dioprix-help-pro ul { margin: 0 0 16px; padding: 0; list-style: none; }
+.dioprix-help-pro li { display: flex; gap: 8px; margin: 0 0 7px; color: #3c434a; font-size: 13px; line-height: 1.4; }
+.dioprix-help-pro li svg { flex: none; margin-top: 1px; color: #764992; }
+.dioprix-help-pro .dioprix-pro-hero__cta { width: 100%; justify-content: center; }
+.dioprix-help-quick { margin: 0 !important; padding: 20px 22px !important; }
+.dioprix-help-quick h2 { margin: 0 0 10px; padding-left: 10px; border-left: 3px solid #764992; color: #2f2640; font-size: 16px; }
+.dioprix-help-quick ul { margin: 0; padding: 0; list-style: none; }
+.dioprix-help-quick li { margin: 0; }
+.dioprix-help-quick a { display: flex; align-items: center; gap: 10px; padding: 8px 6px; border-radius: 4px; color: #2f2640; font-size: 13.5px; text-decoration: none; }
+.dioprix-help-quick a:hover, .dioprix-help-quick a:focus { background: #faf7fc; color: #5b3870; }
+.dioprix-help-quick .dashicons { color: #764992; font-size: 18px; width: 18px; height: 18px; }
+@media (max-width: 1100px) { .dioprix-help-grid { grid-template-columns: 1fr; } .dioprix-help-support { grid-template-columns: 1fr; } .dioprix-help-hero { flex-wrap: wrap; } }
+.dioprix-pro-hero__list { display: grid; width: fit-content; max-width: 100%; gap: 8px; margin: 0 auto 22px; padding: 0; list-style: none; text-align: left; }
+.dioprix-pro-hero__list li { display: flex; gap: 8px; margin: 0; color: #3c434a; font-size: 14px; }
+.dioprix-pro-hero__list svg { flex: none; margin-top: 3px; color: #764992; }
+
+/* Other CiertoSoft plugins (images ship with the plugin). */
+.dioprix-more-plugins { margin-top: 22px !important; }
+.dioprix-more-plugins .dioprix-section-heading { margin-bottom: 12px; }
+.dioprix-more-plugins__grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+.dioprix-more-plugin { display: flex; align-items: center; gap: 16px; padding: 12px; min-width: 0; border: 1px solid #e3e6ec; border-radius: 4px; background: #fff; color: #262b36; text-decoration: none; transition: border-color .15s ease, background-color .15s ease; }
+.dioprix-more-plugin:hover, .dioprix-more-plugin:focus-visible { border-color: #bea3ce; background: #fcfafd; color: #262b36; outline: none; box-shadow: none; }
+.dioprix-more-plugin img { flex: 0 0 50%; display: block; width: 50%; max-width: 300px; height: auto; aspect-ratio: 16 / 9; border-radius: 4px; object-fit: cover; }
+.dioprix-more-plugin__body { display: grid; gap: 2px; min-width: 0; }
+.dioprix-more-plugin__body strong { font-size: 15px; }
+.dioprix-more-plugin__body small { color: #646d7e; font-size: 13px; line-height: 1.45; }
+.dioprix-more-plugin__body em { margin-top: 4px; color: #764992; font-size: 13px; font-style: normal; font-weight: 600; }
+.dioprix-help-main .dioprix-more-plugins { margin: 8px 0 0 !important; padding: 18px 20px !important; }
+.dioprix-recipes.is-pro .dioprix-recipe__ico { background: #f3f0f5; color: #9a8aa6; }
+.dioprix-tool-card.is-pro { background: #fbfafc; border-style: dashed; }
+@media (max-width: 1180px) { .dioprix-more-plugin img { flex-basis: 46%; width: 46%; } }
+@media (max-width: 782px) { .dioprix-more-plugins__grid { grid-template-columns: 1fr; } }
+
+/* Rules list: counter in one line, room on both sides. */
+.dioprix-admin--modern .dioprix-hero__side { display: flex !important; align-items: center; gap: 10px; flex: none; min-width: 0; padding: 12px 22px !important; white-space: nowrap; }
+.dioprix-admin--modern .dioprix-hero__side strong { font-size: 24px; line-height: 1; }
+.dioprix-admin--modern .dioprix-hero__side span:last-child { font-size: 13px; line-height: 1.2; }
+/* Help, quick links: a soft hover only, a ring only for keyboard focus. */
+.dioprix-help-quick a { padding: 8px 10px; margin: 0 -10px; }
+.dioprix-help-quick a:focus { background: transparent; box-shadow: none; outline: none; }
+.dioprix-help-quick a:hover { background: #f7f2fa; color: #5b3870; }
+.dioprix-help-quick a:focus-visible { background: #f7f2fa; box-shadow: inset 0 0 0 2px #bea3ce; }
+/* "Learn more" links next to locked Pro features: plugin color instead of the default WordPress blue. */
+.dioprix-offer-kind__more,
+.dioprix-pro-row a,
+.dioprix-pro-note a { color: #764992 !important; font-weight: 600; text-decoration: none !important; }
+.dioprix-offer-kind__more:hover, .dioprix-offer-kind__more:focus,
+.dioprix-pro-row a:hover, .dioprix-pro-row a:focus,
+.dioprix-pro-note a:hover, .dioprix-pro-note a:focus { color: #5b3870 !important; text-decoration: underline !important; box-shadow: none; }
+.dioprix-offer-kind__more::after { content: " \2192"; }
+/* Locked badge shapes: the disabled radio button must not peek above the tile. */
+.dioprix-sticker-opt.is-pro input[type="radio"] { position: absolute; width: 1px; height: 1px; margin: 0; opacity: 0; pointer-events: none; }
+/* Settings tabs: icons in the plugin color, as in the rule tabs. */
+.wrap.dioprix-admin--modern .dioprix-settings-nav button:not(.is-active) .dashicons,
+.wrap.dioprix-admin--modern .dioprix-settings-nav button:not(.is-active) svg { color: #764992; }
+/* "Free vs Pro": plans with a yearly / lifetime switch (radio buttons, no script). */
+.dioprix-plans { margin-top: 22px !important; padding: 28px 28px 22px !important; scroll-margin-top: 48px; }
+.dioprix-plans__head { text-align: center; }
+.dioprix-plans__head h2 { margin: 4px 0 6px; color: #262b36; font-size: 22px; }
+.dioprix-plans__head p { margin: 0 auto; max-width: 560px; color: #646d7e; font-size: 14px; }
+.dioprix-plans__mode { position: absolute; width: 1px; height: 1px; margin: 0; opacity: 0; pointer-events: none; }
+.dioprix-plans__switch { display: flex; justify-content: center; width: fit-content; margin: 18px auto 22px; padding: 4px; border: 1px solid #e0d5e7; border-radius: 4px; background: #f7f2fa; }
+.dioprix-plans__switch label { display: inline-flex; align-items: center; gap: 6px; padding: 7px 16px; border-radius: 4px; color: #5b3870; font-size: 13px; font-weight: 600; cursor: pointer; }
+.dioprix-plans__switch em { padding: 1px 6px; border-radius: 4px; background: #e9dcf1; font-size: 11px; font-style: normal; }
+#dioprix-plan-year:checked ~ .dioprix-plans__switch label[for="dioprix-plan-year"],
+#dioprix-plan-life:checked ~ .dioprix-plans__switch label[for="dioprix-plan-life"] { background: #764992; color: #fff; }
+#dioprix-plan-life:checked ~ .dioprix-plans__switch label[for="dioprix-plan-life"] em { background: rgba(255, 255, 255, .22); }
+.dioprix-plans__mode:focus-visible ~ .dioprix-plans__switch { outline: 2px solid #bea3ce; outline-offset: 2px; }
+#dioprix-plan-year:checked ~ .dioprix-plans__grid--life,
+#dioprix-plan-life:checked ~ .dioprix-plans__grid--year { display: none; }
+.dioprix-plans__grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; align-items: stretch; }
+.dioprix-plan { position: relative; display: flex; flex-direction: column; padding: 22px 20px 20px; border: 1px solid #e3e6ec; border-radius: 4px; background: #fff; }
+.dioprix-plan.is-popular { border-color: #764992; box-shadow: 0 8px 22px rgba(78, 42, 112, .1); }
+.dioprix-plan.is-current { background: #fafafb; }
+.dioprix-plan__badge { position: absolute; top: -11px; left: 20px; padding: 2px 10px; border-radius: 4px; background: #764992; color: #fff; font-size: 11px; font-weight: 600; }
+.dioprix-plan h3 { margin: 0; color: #262b36; font-size: 17px; }
+.dioprix-plan__who { margin: 2px 0 12px; color: #646d7e; font-size: 13px; }
+.dioprix-plans .dioprix-plan .dioprix-plan__price { margin: 0 !important; color: #262b36 !important; font-size: 32px !important; font-weight: 700; line-height: 1.1 !important; }
+.dioprix-plans .dioprix-plan__price s { margin-left: 6px; color: #9aa0ab; font-size: 17px; font-weight: 400; }
+.dioprix-plan__per { margin: 2px 0 0; color: #646d7e; font-size: 13px; }
+.dioprix-plan__save { align-self: flex-start; margin: 8px 0 0; padding: 2px 8px; border-radius: 4px; background: #f3ecf8; color: #5b3870; font-size: 12px; font-weight: 600; }
+.dioprix-plan ul { flex: 1; margin: 16px 0 18px; padding: 0; list-style: none; }
+.dioprix-plan li { display: flex; gap: 8px; margin: 0 0 8px; color: #3c434a; font-size: 13px; line-height: 1.4; }
+.dioprix-plan li svg { flex: none; margin-top: 2px; color: #764992; }
+.dioprix-plan .button.dioprix-plan__btn { display: flex; justify-content: center; width: 100%; min-height: 38px; align-items: center; }
+.dioprix-plan.is-current .dioprix-plan__btn { border-color: #e0d5e7 !important; background: transparent !important; color: #8a8f99 !important; cursor: default; }
+.dioprix-plans__note { margin: 18px 0 0; color: #646d7e; font-size: 13px; text-align: center; }
+@media (max-width: 960px) { .dioprix-plans__grid { grid-template-columns: 1fr; } }
+/* Locked cards: "Learn more" (site) next to "Upgrade to Pro". */
+.dioprix-pro-card__actions { display: flex; flex: none; flex-wrap: wrap; align-items: center; gap: 8px; }
+.dioprix-admin--modern .button.dioprix-pro-card__learn,
+.dioprix-admin--modern .button.dioprix-pro-hero__learn { border-color: #bea3ce !important; background: #fff !important; color: #764992 !important; }
+.dioprix-admin--modern .button.dioprix-pro-card__learn:hover,
+.dioprix-admin--modern .button.dioprix-pro-hero__learn:hover { border-color: #764992 !important; color: #5b3870 !important; }
+.dioprix-admin--modern .button.dioprix-pro-hero__learn { display: inline-flex !important; align-items: center; min-height: 42px; margin-left: 8px; padding: 0 22px !important; font-size: 14px; font-weight: 600; }
+
+/* Locked badge shapes link to the demo on the site. */
+.dioprix-sticker-opt.is-pro[data-learn] { cursor: pointer; }
+.dioprix-sticker-opt.is-pro[data-learn]:hover .dioprix-shape-tile { border-color: #bea3ce; }
+
+/* Review request (shown on the plugin screens only) */
+.notice.dioprix-review {
+  position: relative;
+  margin: 16px 0;
+  padding: 18px 56px 18px 24px;
+  background: #fff;
+  border: 1px solid #e0d5e7;
+  border-left: 4px solid #764992;
+  border-radius: 4px;
+  box-shadow: none;
+}
+.dioprix-review__head { display: flex; align-items: center; gap: 14px; margin-bottom: 10px; }
+.dioprix-review__brand { display: inline-flex; align-items: center; gap: 8px; font-size: 15px; font-weight: 600; color: #1d2327; }
+.dioprix-review__glyph { display: inline-flex; width: 30px; height: 27px; color: #764992; }
+.dioprix-review__glyph svg { width: 100%; height: 100%; }
+.dioprix-review__tag { padding-left: 14px; border-left: 1px solid #e0d5e7; color: #764992; font-size: 13px; font-weight: 500; }
+.dioprix-review__body { display: flex; align-items: flex-start; gap: 28px; }
+.dioprix-review__art { flex: none; padding-left: 8px; line-height: 0; }
+.dioprix-review__text h2 { margin: 4px 0 8px; padding: 0; font-size: 18px; line-height: 1.3; color: #1d2327; }
+.dioprix-review__text p { margin: 0; padding: 0; max-width: 820px; font-size: 14px; line-height: 1.6; color: #50575e; }
+.dioprix-review__actions { display: inline-flex; flex-direction: column; align-items: center; gap: 8px; margin-top: 14px; }
+.dioprix-review__rate,
+.dioprix-review__rate:visited {
+  display: inline-block;
+  min-width: 180px;
+  padding: 10px 28px;
+  background: #764992;
+  color: #fff !important;
+  border-radius: 4px;
+  font-size: 14px;
+  font-weight: 600;
+  text-align: center;
+  text-decoration: none;
+}
+.dioprix-review__rate:hover,
+.dioprix-review__rate:focus { background: #5b3870; color: #fff !important; }
+.dioprix-review__rate:focus-visible { outline: 2px solid #764992; outline-offset: 2px; box-shadow: none; }
+.dioprix-review__done,
+.dioprix-review__done:visited { color: #764992 !important; font-size: 13px; }
+.dioprix-review__done:hover { color: #5b3870 !important; }
+.dioprix-review__close,
+.dioprix-review__close:visited {
+  position: absolute;
+  top: 12px;
+  right: 14px;
+  width: 32px;
+  height: 32px;
+  border-radius: 4px;
+  color: #764992 !important;
+  font-size: 26px;
+  line-height: 30px;
+  text-align: center;
+  text-decoration: none;
+}
+.dioprix-review__close:hover { background: #f7f2fa; color: #5b3870 !important; }
+.dioprix-review__close:focus-visible { outline: 2px solid #764992; outline-offset: 0; box-shadow: none; }
+@media (max-width: 782px) {
+  .dioprix-review__body { flex-direction: column; gap: 12px; }
+  .dioprix-review__actions { display: flex; }
+}
+.dioprix-review .dioprix-review__rate,
+.dioprix-review .dioprix-review__rate:hover,
+.dioprix-review .dioprix-review__close,
+.dioprix-review .dioprix-review__close:hover { text-decoration: none !important; }
+@media (max-width: 782px) {
+  .dioprix-review__actions { align-items: stretch; }
+}
+.dioprix-review__links { display: inline-flex; flex-wrap: wrap; justify-content: center; gap: 6px 18px; }
+

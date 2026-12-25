@@ -1,0 +1,2183 @@
+# Copyright (C) 2026 CiertoSoft
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Dioprix – Pricing & Discount Rules for WooCommerce 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/dioprix-pricing-rules\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-11-20T01:53:21+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.11.0\n"
+"X-Domain: dioprix-pricing-rules\n"
+
+#. Plugin Name of the plugin
+#: dioprix-pricing-rules.php
+msgid "Dioprix – Pricing & Discount Rules for WooCommerce"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: dioprix-pricing-rules.php
+msgid "https://dioprix.com/"
+msgstr ""
+
+#. Description of the plugin
+#: dioprix-pricing-rules.php
+msgid "Flexible pricing and discount rules for WooCommerce: product, category, quantity and cart discounts."
+msgstr ""
+
+#. Author of the plugin
+#: dioprix-pricing-rules.php
+msgid "CiertoSoft"
+msgstr ""
+
+#. Author URI of the plugin
+#: dioprix-pricing-rules.php
+msgid "https://ciertosoft.com/"
+msgstr ""
+
+#: dioprix-pricing-rules.php:41
+msgid "An earlier version of the plugin is active, so this plugin is not running. Deactivate one of them; your rules and settings are kept."
+msgstr ""
+
+#: includes/class-dioprix-admin-shell.php:88
+#: includes/class-dioprix-admin-shell.php:89
+#: includes/class-dioprix-admin-shell.php:148
+#: src/Rules/class-dioprix-rule-store.php:27
+msgid "Dioprix"
+msgstr ""
+
+#: includes/class-dioprix-admin-shell.php:98
+#: includes/class-dioprix-admin-shell.php:99
+msgid "Home"
+msgstr ""
+
+#: includes/class-dioprix-admin-shell.php:133
+msgid "Dioprix is installed, but WooCommerce is not active. The discount modules remain disabled."
+msgstr ""
+
+#: includes/class-dioprix-admin-shell.php:138
+#: src/Admin/class-dioprix-review-notice.php:181
+#: src/Admin/class-dioprix-rules-page.php:156
+msgid "You do not have permission to view this page."
+msgstr ""
+
+#: includes/class-dioprix-admin-shell.php:150
+msgid "Pricing & Discount Rules"
+msgstr ""
+
+#: includes/class-dioprix-admin-shell.php:150
+msgid "Discount control center"
+msgstr ""
+
+#: includes/class-dioprix-admin-shell.php:150
+msgid "Manage product offers, cart discounts and category campaigns from one place."
+msgstr ""
+
+#: includes/class-dioprix-admin-shell.php:151
+msgid "Create rule"
+msgstr ""
+
+#: includes/class-dioprix-admin-shell.php:157
+msgid "Total rules"
+msgstr ""
+
+#: includes/class-dioprix-admin-shell.php:157
+msgid "in all rule sections"
+msgstr ""
+
+#: includes/class-dioprix-admin-shell.php:158
+msgid "Active rules"
+msgstr ""
+
+#: includes/class-dioprix-admin-shell.php:158
+msgid "enabled and applied in the store"
+msgstr ""
+
+#: includes/class-dioprix-admin-shell.php:173
+msgid "Quick start"
+msgstr ""
+
+#: includes/class-dioprix-admin-shell.php:173
+msgid "Choose a rule type"
+msgstr ""
+
+#: includes/class-dioprix-admin-shell.php:175
+#: src/Admin/class-dioprix-rules-page.php:72
+#: src/Admin/class-dioprix-settings-page.php:51
+msgid "Product Rules"
+msgstr ""
+
+#: includes/class-dioprix-admin-shell.php:175
+msgid "Discount on selected products or variations."
+msgstr ""
+
+#: includes/class-dioprix-admin-shell.php:176
+#: src/Admin/class-dioprix-rules-page.php:77
+#: src/Admin/class-dioprix-settings-page.php:55
+msgid "Cart Rules"
+msgstr ""
+
+#: includes/class-dioprix-admin-shell.php:176
+msgid "Discounts for the whole cart."
+msgstr ""
+
+#: includes/class-dioprix-admin-shell.php:177
+#: src/Admin/class-dioprix-rules-page.php:73
+#: src/Admin/class-dioprix-settings-page.php:56
+msgid "Category Rules"
+msgstr ""
+
+#: includes/class-dioprix-admin-shell.php:177
+msgid "Promotions for product categories."
+msgstr ""
+
+#: includes/class-dioprix-admin-shell.php:179
+msgid "Pro edition"
+msgstr ""
+
+#: includes/class-dioprix-admin-shell.php:179
+msgid "Gifts, \"Buy N, get M\", schedules and analytics."
+msgstr ""
+
+#: includes/class-dioprix-admin-shell.php:184
+msgid "System status"
+msgstr ""
+
+#: includes/class-dioprix-admin-shell.php:184
+msgid "Plugin health"
+msgstr ""
+
+#: includes/class-dioprix-admin-shell.php:186
+msgid "WooCommerce"
+msgstr ""
+
+#: includes/class-dioprix-admin-shell.php:186
+#: src/Admin/class-dioprix-settings-page.php:115
+msgid "Active"
+msgstr ""
+
+#: includes/class-dioprix-admin-shell.php:186
+msgid "Not active"
+msgstr ""
+
+#: includes/class-dioprix-admin-shell.php:187
+#: src/Admin/class-dioprix-settings-page.php:96
+msgid "Calculation engine"
+msgstr ""
+
+#: includes/class-dioprix-admin-shell.php:187
+#: src/Admin/class-dioprix-rules-page.php:238
+#: src/Admin/class-dioprix-rules-page.php:422
+#: src/Admin/class-dioprix-rules-page.php:573
+msgid "Enabled"
+msgstr ""
+
+#: includes/class-dioprix-admin-shell.php:187
+#: src/Admin/class-dioprix-rules-page.php:238
+#: src/Admin/class-dioprix-rules-page.php:573
+msgid "Disabled"
+msgstr ""
+
+#: includes/class-dioprix-admin-shell.php:188
+msgid "Plugin version"
+msgstr ""
+
+#: includes/class-dioprix-admin-shell.php:190
+#: src/Admin/class-dioprix-help-page.php:53
+#: src/Admin/class-dioprix-rules-page.php:300
+msgid "Open settings"
+msgstr ""
+
+#: includes/class-dioprix-admin-shell.php:195
+msgid "Ready-made scenarios"
+msgstr ""
+
+#: includes/class-dioprix-admin-shell.php:195
+msgid "Popular promotions in one click"
+msgstr ""
+
+#: includes/class-dioprix-admin-shell.php:199
+msgid "Sign-up discount"
+msgstr ""
+
+#: includes/class-dioprix-admin-shell.php:200
+msgid "A discount on the first order for customers with an account. Guests see a sign-up popup and an invitation in the announcement bar."
+msgstr ""
+
+#: includes/class-dioprix-admin-shell.php:202
+msgid "Customers: registered"
+msgstr ""
+
+#: includes/class-dioprix-admin-shell.php:203
+msgid "Purchase history: first order only"
+msgstr ""
+
+#: includes/class-dioprix-admin-shell.php:204
+msgid "Sign-up popup for guests"
+msgstr ""
+
+#: includes/class-dioprix-admin-shell.php:205
+msgid "Optional: valid N days after sign-up"
+msgstr ""
+
+#: includes/class-dioprix-admin-shell.php:208
+#: includes/class-dioprix-pro.php:102
+#: includes/class-dioprix-pro.php:493
+#: src/Admin/class-dioprix-rules-page.php:391
+#: src/Admin/class-dioprix-settings-page.php:158
+#: src/Admin/class-dioprix-settings-page.php:162
+#: src/Admin/class-dioprix-settings-page.php:223
+#: src/Admin/class-dioprix-tools-page.php:63
+msgid "Learn more"
+msgstr ""
+
+#: includes/class-dioprix-pro.php:168
+#: includes/class-dioprix-pro.php:212
+#: includes/class-dioprix-pro.php:394
+#: src/Admin/class-dioprix-rules-page.php:29
+msgid "Pro"
+msgstr ""
+
+#: includes/class-dioprix-pro.php:175
+#: includes/class-dioprix-pro.php:214
+#: includes/class-dioprix-pro.php:315
+#: includes/class-dioprix-pro.php:421
+#: includes/class-dioprix-pro.php:456
+#: src/Admin/class-dioprix-help-page.php:207
+msgid "Upgrade to Pro"
+msgstr ""
+
+#: includes/class-dioprix-pro.php:212
+#: includes/class-dioprix-pro.php:309
+#: src/Admin/class-dioprix-tools-page.php:61
+msgid "Analytics"
+msgstr ""
+
+#: includes/class-dioprix-pro.php:237
+msgid "per year"
+msgstr ""
+
+#: includes/class-dioprix-pro.php:237
+msgid "1 year of updates and support"
+msgstr ""
+
+#: includes/class-dioprix-pro.php:237
+msgid "Choose yearly"
+msgstr ""
+
+#: includes/class-dioprix-pro.php:238
+msgid "one-time payment"
+msgstr ""
+
+#: includes/class-dioprix-pro.php:238
+msgid "Lifetime updates"
+msgstr ""
+
+#: includes/class-dioprix-pro.php:238
+msgid "Get lifetime"
+msgstr ""
+
+#: includes/class-dioprix-pro.php:243
+msgid "Pricing"
+msgstr ""
+
+#: includes/class-dioprix-pro.php:244
+msgid "Choose your license"
+msgstr ""
+
+#: includes/class-dioprix-pro.php:245
+msgid "Every paid plan includes all Pro features. Only the number of sites differs."
+msgstr ""
+
+#: includes/class-dioprix-pro.php:249
+msgid "Billing period"
+msgstr ""
+
+#: includes/class-dioprix-pro.php:250
+msgid "Yearly"
+msgstr ""
+
+#: includes/class-dioprix-pro.php:251
+msgid "Lifetime"
+msgstr ""
+
+#: includes/class-dioprix-pro.php:251
+msgid "Pay once"
+msgstr ""
+
+#: includes/class-dioprix-pro.php:256
+#: includes/class-dioprix-pro.php:394
+msgid "Free"
+msgstr ""
+
+#: includes/class-dioprix-pro.php:257
+msgid "Your current edition"
+msgstr ""
+
+#: includes/class-dioprix-pro.php:259
+msgid "free forever"
+msgstr ""
+
+#: includes/class-dioprix-pro.php:261
+msgid "Percentage, fixed and quantity discounts"
+msgstr ""
+
+#: includes/class-dioprix-pro.php:262
+msgid "Product, category and cart rules"
+msgstr ""
+
+#: includes/class-dioprix-pro.php:263
+msgid "Promo badges and crossed-out prices"
+msgstr ""
+
+#: includes/class-dioprix-pro.php:265
+msgid "Installed"
+msgstr ""
+
+#: includes/class-dioprix-pro.php:273
+msgid "Most popular"
+msgstr ""
+
+#. translators: %d: number of sites.
+#: includes/class-dioprix-pro.php:274
+msgid "%d site"
+msgid_plural "%d sites"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of sites.
+#: includes/class-dioprix-pro.php:275
+msgid "For a single store"
+msgstr ""
+
+#. translators: %d: number of sites.
+#: includes/class-dioprix-pro.php:275
+msgid "For agencies and several stores"
+msgstr ""
+
+#. translators: %s: amount saved, for example €36.
+#: includes/class-dioprix-pro.php:278
+msgid "Save %s"
+msgstr ""
+
+#. translators: %d: number of sites.
+#: includes/class-dioprix-pro.php:280
+msgid "%d site license"
+msgid_plural "%d site licenses"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of sites.
+#: includes/class-dioprix-pro.php:281
+msgid "All Pro features"
+msgstr ""
+
+#: includes/class-dioprix-pro.php:282
+msgid "Sign-up popup, analytics and gifts"
+msgstr ""
+
+#: includes/class-dioprix-pro.php:290
+msgid "Your rules and settings stay when you upgrade. Payment and the license key are on ciertosoft.com."
+msgstr ""
+
+#: includes/class-dioprix-pro.php:297
+#: includes/class-dioprix-pro.php:370
+#: includes/class-dioprix-pro.php:467
+#: src/Admin/class-dioprix-help-page.php:136
+#: src/Admin/class-dioprix-rules-page.php:433
+#: src/Admin/class-dioprix-rules-page.php:536
+#: src/Admin/class-dioprix-rules-page.php:545
+#: src/Admin/class-dioprix-rules-page.php:562
+#: src/Admin/class-dioprix-rules-page.php:584
+#: src/Admin/class-dioprix-settings-page.php:39
+#: src/Admin/class-dioprix-settings-page.php:279
+#: src/Admin/class-dioprix-tools-page.php:29
+#: src/Admin/class-dioprix-tools-page.php:88
+#: src/Admin/class-dioprix-tools-page.php:197
+msgid "Permission denied."
+msgstr ""
+
+#: includes/class-dioprix-pro.php:300
+msgid "Revenue with discounts, discounts given and orders for any period"
+msgstr ""
+
+#: includes/class-dioprix-pro.php:301
+msgid "Average order with and without a discount, compared with the previous period"
+msgstr ""
+
+#: includes/class-dioprix-pro.php:302
+msgid "Daily, weekly or monthly revenue chart"
+msgstr ""
+
+#: includes/class-dioprix-pro.php:303
+msgid "Every rule with its orders, discount and return per 1 of discount"
+msgstr ""
+
+#: includes/class-dioprix-pro.php:304
+msgid "Top discounted products"
+msgstr ""
+
+#: includes/class-dioprix-pro.php:305
+msgid "A dashboard widget with the last 30 days"
+msgstr ""
+
+#: includes/class-dioprix-pro.php:311
+msgid "Available in Pro"
+msgstr ""
+
+#: includes/class-dioprix-pro.php:312
+msgid "See what your discounts"
+msgstr ""
+
+#: includes/class-dioprix-pro.php:312
+msgid "really earn"
+msgstr ""
+
+#: includes/class-dioprix-pro.php:313
+msgid "Analytics in Dioprix Pro shows how much revenue your discount rules bring and which of them pay off."
+msgstr ""
+
+#: includes/class-dioprix-pro.php:325
+msgid "Discount types"
+msgstr ""
+
+#: includes/class-dioprix-pro.php:326
+#: src/Admin/class-dioprix-rules-page.php:281
+#: src/Admin/class-dioprix-rules-page.php:282
+msgid "Percentage discount"
+msgstr ""
+
+#: includes/class-dioprix-pro.php:327
+#: src/Admin/class-dioprix-rules-page.php:281
+#: src/Admin/class-dioprix-rules-page.php:282
+msgid "Fixed amount"
+msgstr ""
+
+#: includes/class-dioprix-pro.php:328
+#: src/Admin/class-dioprix-rules-page.php:282
+msgid "Fixed item price"
+msgstr ""
+
+#: includes/class-dioprix-pro.php:329
+#: src/Admin/class-dioprix-rules-page.php:143
+#: src/Admin/class-dioprix-rules-page.php:282
+msgid "Quantity discount"
+msgstr ""
+
+#: includes/class-dioprix-pro.php:330
+msgid "Discount on the whole cart"
+msgstr ""
+
+#: includes/class-dioprix-pro.php:331
+msgid "Buy X, get Y: free or at a discount"
+msgstr ""
+
+#: includes/class-dioprix-pro.php:332
+#: src/Admin/class-dioprix-rules-page.php:285
+msgid "Every N-th item with discount"
+msgstr ""
+
+#: includes/class-dioprix-pro.php:333
+msgid "Bonus products, gift to choose"
+msgstr ""
+
+#: includes/class-dioprix-pro.php:334
+#: src/Admin/class-dioprix-rules-page.php:144
+#: src/Admin/class-dioprix-rules-page.php:284
+msgid "Cart amount tiers"
+msgstr ""
+
+#: includes/class-dioprix-pro.php:335
+msgid "Minimum order amount"
+msgstr ""
+
+#: includes/class-dioprix-pro.php:337
+msgid "Where and when a rule applies"
+msgstr ""
+
+#: includes/class-dioprix-pro.php:338
+msgid "Products and variations"
+msgstr ""
+
+#: includes/class-dioprix-pro.php:339
+#: src/Admin/class-dioprix-rules-page.php:110
+#: src/Admin/class-dioprix-rules-page.php:330
+msgid "Categories"
+msgstr ""
+
+#: includes/class-dioprix-pro.php:340
+msgid "Excluded products and categories"
+msgstr ""
+
+#: includes/class-dioprix-pro.php:341
+msgid "Quantity and subtotal ranges"
+msgstr ""
+
+#: includes/class-dioprix-pro.php:342
+msgid "Start and end dates"
+msgstr ""
+
+#: includes/class-dioprix-pro.php:343
+#: src/Admin/class-dioprix-rules-page.php:110
+msgid "Product tags"
+msgstr ""
+
+#: includes/class-dioprix-pro.php:344
+#: src/Admin/class-dioprix-rules-page.php:110
+msgid "Product attributes"
+msgstr ""
+
+#: includes/class-dioprix-pro.php:345
+msgid "Weekdays and time of day"
+msgstr ""
+
+#: includes/class-dioprix-pro.php:346
+msgid "Customer groups and user roles"
+msgstr ""
+
+#: includes/class-dioprix-pro.php:347
+msgid "Purchase history: new, returning and loyal customers"
+msgstr ""
+
+#: includes/class-dioprix-pro.php:348
+msgid "Sign-up discount with a sign-up popup for guests"
+msgstr ""
+
+#: includes/class-dioprix-pro.php:350
+#: src/Admin/class-dioprix-settings-page.php:244
+msgid "Storefront"
+msgstr ""
+
+#: includes/class-dioprix-pro.php:351
+msgid "Crossed-out prices in the catalog, on the product page and in the cart"
+msgstr ""
+
+#: includes/class-dioprix-pro.php:352
+msgid "Standard promo badge"
+msgstr ""
+
+#: includes/class-dioprix-pro.php:353
+msgid "Offer card on the product page"
+msgstr ""
+
+#: includes/class-dioprix-pro.php:354
+msgid "Badge shapes and colors"
+msgstr ""
+
+#: includes/class-dioprix-pro.php:355
+msgid "Coupon and discount-step blocks"
+msgstr ""
+
+#: includes/class-dioprix-pro.php:356
+#: src/Admin/class-dioprix-settings-page.php:219
+msgid "Countdown timer"
+msgstr ""
+
+#: includes/class-dioprix-pro.php:357
+#: src/Admin/class-dioprix-settings-page.php:228
+msgid "Progress to the gift in the cart"
+msgstr ""
+
+#: includes/class-dioprix-pro.php:358
+#: src/Admin/class-dioprix-rules-page.php:368
+#: src/Admin/class-dioprix-settings-page.php:81
+#: src/Admin/class-dioprix-settings-page.php:233
+msgid "Announcement bar"
+msgstr ""
+
+#: includes/class-dioprix-pro.php:360
+msgid "Management"
+msgstr ""
+
+#: includes/class-dioprix-pro.php:361
+msgid "Rule order and stacking mode"
+msgstr ""
+
+#: includes/class-dioprix-pro.php:362
+msgid "WooCommerce coupon compatibility"
+msgstr ""
+
+#: includes/class-dioprix-pro.php:363
+msgid "Export and import"
+msgstr ""
+
+#: includes/class-dioprix-pro.php:364
+#: includes/class-dioprix-pro.php:435
+#: src/Admin/class-dioprix-help-page.php:144
+msgid "Analytics: revenue, discounts, orders and top products"
+msgstr ""
+
+#: includes/class-dioprix-pro.php:373
+msgid "Gifts that raise the order value"
+msgstr ""
+
+#: includes/class-dioprix-pro.php:373
+msgid "A free product from a cart amount, with a progress bar that shows customers how much is left."
+msgstr ""
+
+#: includes/class-dioprix-pro.php:374
+msgid "\"Buy 2, get 1 free\" in two clicks"
+msgstr ""
+
+#: includes/class-dioprix-pro.php:374
+msgid "Quantity offers and a discount on every second item, with clear coupon blocks on the product page."
+msgstr ""
+
+#: includes/class-dioprix-pro.php:375
+msgid "Prices for wholesale and VIP customers"
+msgstr ""
+
+#: includes/class-dioprix-pro.php:375
+msgid "Limit any rule to user roles, to new customers or to customers who already bought from you."
+msgstr ""
+
+#: includes/class-dioprix-pro.php:376
+msgid "Happy hours and weekend sales"
+msgstr ""
+
+#: includes/class-dioprix-pro.php:376
+msgid "Run rules on selected weekdays and hours, with a countdown on the product page."
+msgstr ""
+
+#: includes/class-dioprix-pro.php:377
+msgid "Promotions everyone notices"
+msgstr ""
+
+#: includes/class-dioprix-pro.php:377
+msgid "An announcement bar built from active rules, more badge shapes and colors."
+msgstr ""
+
+#: includes/class-dioprix-pro.php:378
+msgid "Know which discounts work"
+msgstr ""
+
+#: includes/class-dioprix-pro.php:378
+#: src/Admin/class-dioprix-tools-page.php:62
+msgid "Revenue with discounts, orders and the return on every rule, with a chart and top products."
+msgstr ""
+
+#: includes/class-dioprix-pro.php:382
+msgid "Free vs Pro"
+msgstr ""
+
+#: includes/class-dioprix-pro.php:384
+#: includes/class-dioprix-pro.php:449
+#: includes/class-dioprix-pro.php:451
+#: src/Admin/class-dioprix-help-page.php:204
+msgid "Dioprix Pro"
+msgstr ""
+
+#: includes/class-dioprix-pro.php:385
+msgid "More offers."
+msgstr ""
+
+#: includes/class-dioprix-pro.php:385
+msgid "More sales."
+msgstr ""
+
+#: includes/class-dioprix-pro.php:386
+msgid "Everything you set up in the Free edition keeps working. Pro adds gifts, \"Buy N, get M free\", schedules, customer groups and more ways to show your offers."
+msgstr ""
+
+#: includes/class-dioprix-pro.php:392
+msgid "Free vs Pro — full comparison"
+msgstr ""
+
+#: includes/class-dioprix-pro.php:392
+msgid "See exactly what you unlock with Pro."
+msgstr ""
+
+#: includes/class-dioprix-pro.php:394
+msgid "Feature"
+msgstr ""
+
+#: includes/class-dioprix-pro.php:411
+msgid "Why store owners upgrade"
+msgstr ""
+
+#: includes/class-dioprix-pro.php:420
+msgid "Ready for more?"
+msgstr ""
+
+#: includes/class-dioprix-pro.php:420
+msgid "Start selling more with Dioprix Pro"
+msgstr ""
+
+#: includes/class-dioprix-pro.php:420
+#: includes/class-dioprix-pro.php:457
+msgid "Your rules and settings stay when you upgrade."
+msgstr ""
+
+#: includes/class-dioprix-pro.php:430
+#: src/Admin/class-dioprix-help-page.php:139
+msgid "\"Buy N, get M\" and every N-th item at a discount"
+msgstr ""
+
+#: includes/class-dioprix-pro.php:431
+#: src/Admin/class-dioprix-help-page.php:140
+msgid "Bonus products and gifts to choose, with a progress bar"
+msgstr ""
+
+#: includes/class-dioprix-pro.php:432
+#: src/Admin/class-dioprix-help-page.php:141
+msgid "Cart amount tiers and a minimum order amount"
+msgstr ""
+
+#: includes/class-dioprix-pro.php:433
+#: src/Admin/class-dioprix-help-page.php:142
+msgid "Discounts by tags, attributes, weekdays, time and customer groups"
+msgstr ""
+
+#: includes/class-dioprix-pro.php:434
+#: src/Admin/class-dioprix-help-page.php:143
+msgid "Announcement bar, countdown and more badge styles"
+msgstr ""
+
+#: includes/class-dioprix-pro.php:452
+msgid "More ways to sell with discounts"
+msgstr ""
+
+#: includes/class-dioprix-pro.php:460
+msgid "Close"
+msgstr ""
+
+#: includes/class-dioprix-pro.php:479
+msgid "Shipping rates by zone and weight, with a free-shipping threshold."
+msgstr ""
+
+#: includes/class-dioprix-pro.php:480
+msgid "A separate site for every language of your shop."
+msgstr ""
+
+#: includes/class-dioprix-pro.php:490
+msgid "More plugins for your store"
+msgstr ""
+
+#: src/Admin/class-dioprix-help-page.php:28
+#: src/Admin/class-dioprix-help-page.php:160
+msgid "Help & Docs"
+msgstr ""
+
+#: src/Admin/class-dioprix-help-page.php:46
+msgid "Getting started"
+msgstr ""
+
+#: src/Admin/class-dioprix-help-page.php:48
+msgid "Open Settings → General and switch on the calculation engine. Until then rules are saved but not applied."
+msgstr ""
+
+#: src/Admin/class-dioprix-help-page.php:49
+msgid "Open Rules, choose a section (Product Rules, Category Rules or Cart Rules) and click \"Add rule\"."
+msgstr ""
+
+#: src/Admin/class-dioprix-help-page.php:50
+msgid "Enter a name, choose the rule type, the discount and the products or categories, then save."
+msgstr ""
+
+#: src/Admin/class-dioprix-help-page.php:51
+msgid "Open a product in your store: the old price is crossed out and the new price is shown in the catalog, on the product page and in the cart."
+msgstr ""
+
+#: src/Admin/class-dioprix-help-page.php:57
+msgid "Discounts on products and categories"
+msgstr ""
+
+#: src/Admin/class-dioprix-help-page.php:59
+msgid "Percentage discount: the price is lowered by the percent, for example 10% off."
+msgstr ""
+
+#: src/Admin/class-dioprix-help-page.php:60
+msgid "Fixed amount: the same amount is taken off every item, for example €5 off each."
+msgstr ""
+
+#: src/Admin/class-dioprix-help-page.php:61
+msgid "Fixed item price: every matching item costs the amount you enter, for example €19.90."
+msgstr ""
+
+#: src/Admin/class-dioprix-help-page.php:62
+msgid "In Product Rules you pick products or single variations; in Category Rules the rule covers every product of the chosen categories."
+msgstr ""
+
+#: src/Admin/class-dioprix-help-page.php:63
+msgid "Use \"Exclude products\" and \"Exclude categories\" to leave single items out of a rule."
+msgstr ""
+
+#: src/Admin/class-dioprix-help-page.php:65
+msgid "Create a product rule"
+msgstr ""
+
+#: src/Admin/class-dioprix-help-page.php:69
+msgid "Quantity discounts"
+msgstr ""
+
+#: src/Admin/class-dioprix-help-page.php:71
+msgid "Choose the rule type \"Quantity discount\" and add steps, for example 3 pcs −10%, 5 pcs −15%."
+msgstr ""
+
+#: src/Admin/class-dioprix-help-page.php:72
+msgid "Only the highest step the customer reaches is applied; the percentages are not added up."
+msgstr ""
+
+#: src/Admin/class-dioprix-help-page.php:73
+msgid "The quantity is counted per rule: all matching items in the cart together."
+msgstr ""
+
+#: src/Admin/class-dioprix-help-page.php:74
+msgid "With \"Show offers on the product page\" switched on, the steps appear in an offer card under the price."
+msgstr ""
+
+#: src/Admin/class-dioprix-help-page.php:80
+msgid "Cart discounts"
+msgstr ""
+
+#: src/Admin/class-dioprix-help-page.php:82
+msgid "In Cart Rules choose a percentage or a fixed amount off the whole cart."
+msgstr ""
+
+#: src/Admin/class-dioprix-help-page.php:83
+msgid "Set \"Subtotal range → Minimum\" to give the discount only from a cart amount, for example 10% off from €150."
+msgstr ""
+
+#: src/Admin/class-dioprix-help-page.php:84
+msgid "\"Maximum discount\" limits a percentage cart discount, for example to at most €30."
+msgstr ""
+
+#: src/Admin/class-dioprix-help-page.php:85
+msgid "The cart label is the name of the discount line in the cart; the rule name is used when it is empty."
+msgstr ""
+
+#: src/Admin/class-dioprix-help-page.php:87
+msgid "Create a cart rule"
+msgstr ""
+
+#: src/Admin/class-dioprix-help-page.php:91
+msgid "Conditions and dates"
+msgstr ""
+
+#: src/Admin/class-dioprix-help-page.php:93
+msgid "Quantity range and subtotal range: the rule works only while the matching items are within these limits. 0 means no limit."
+msgstr ""
+
+#: src/Admin/class-dioprix-help-page.php:94
+msgid "Active dates: the rule starts and stops by itself on these days (store timezone)."
+msgstr ""
+
+#: src/Admin/class-dioprix-help-page.php:95
+msgid "A switched-off rule is kept with all its settings; switch it on again in the rules list."
+msgstr ""
+
+#: src/Admin/class-dioprix-help-page.php:101
+msgid "Promo badges and offer cards"
+msgstr ""
+
+#: src/Admin/class-dioprix-help-page.php:103
+msgid "In a rule open \"Promo badge in catalog\" and switch on \"Show this rule in product catalogs\". Leave the text empty for an automatic one, such as −10%."
+msgstr ""
+
+#: src/Admin/class-dioprix-help-page.php:104
+msgid "The badge position is chosen in Settings → Promo badges."
+msgstr ""
+
+#: src/Admin/class-dioprix-help-page.php:105
+msgid "The look of the offer card (texts, color, icon, end date) is set in Settings → Product offers."
+msgstr ""
+
+#: src/Admin/class-dioprix-help-page.php:106
+msgid "To show a card for every product and category rule, switch on the product offer table in Settings → Storefront and compatibility."
+msgstr ""
+
+#: src/Admin/class-dioprix-help-page.php:108
+msgid "Open product offers"
+msgstr ""
+
+#: src/Admin/class-dioprix-help-page.php:112
+msgid "Several rules at once and coupons"
+msgstr ""
+
+#: src/Admin/class-dioprix-help-page.php:114
+msgid "Settings → General → Calculation mode: apply all matching rules in order, only the best discount or only the first matching rule."
+msgstr ""
+
+#: src/Admin/class-dioprix-help-page.php:115
+msgid "The order is set by dragging: sections in Settings → Rule order, rules inside a section in the rules list."
+msgstr ""
+
+#: src/Admin/class-dioprix-help-page.php:116
+msgid "\"Stop after this rule is applied\" in a rule skips the rules after it."
+msgstr ""
+
+#: src/Admin/class-dioprix-help-page.php:117
+msgid "Settings → Storefront and compatibility decides whether WooCommerce coupons are combined with the rules or switch them off."
+msgstr ""
+
+#: src/Admin/class-dioprix-help-page.php:123
+msgid "Export, import and moving to Pro"
+msgstr ""
+
+#: src/Admin/class-dioprix-help-page.php:125
+msgid "Tools → Export rules downloads all rules as a JSON file."
+msgstr ""
+
+#: src/Admin/class-dioprix-help-page.php:126
+msgid "Tools → Import rules adds the rules of a file; imported rules are disabled so you can check them first."
+msgstr ""
+
+#: src/Admin/class-dioprix-help-page.php:127
+msgid "When you move to Pro, your rules and settings stay as they are."
+msgstr ""
+
+#: src/Admin/class-dioprix-help-page.php:128
+msgid "A rule marked \"Pro\" in the list uses features of the Pro edition and is not applied in the Free edition."
+msgstr ""
+
+#: src/Admin/class-dioprix-help-page.php:130
+msgid "Open tools"
+msgstr ""
+
+#: src/Admin/class-dioprix-help-page.php:147
+msgid "Documentation"
+msgstr ""
+
+#: src/Admin/class-dioprix-help-page.php:148
+msgid "Blog"
+msgstr ""
+
+#: src/Admin/class-dioprix-help-page.php:149
+msgid "Changelog"
+msgstr ""
+
+#: src/Admin/class-dioprix-help-page.php:150
+msgid "Request a feature"
+msgstr ""
+
+#: src/Admin/class-dioprix-help-page.php:151
+msgid "Report a bug"
+msgstr ""
+
+#: src/Admin/class-dioprix-help-page.php:155
+msgid "Rate the plugin on WordPress.org"
+msgstr ""
+
+#: src/Admin/class-dioprix-help-page.php:163
+msgid "Help center"
+msgstr ""
+
+#: src/Admin/class-dioprix-help-page.php:164
+msgid "How can we"
+msgstr ""
+
+#: src/Admin/class-dioprix-help-page.php:164
+msgid "help you?"
+msgstr ""
+
+#: src/Admin/class-dioprix-help-page.php:165
+msgid "Short guides for every part of the plugin, and where to ask when something is not clear."
+msgstr ""
+
+#: src/Admin/class-dioprix-help-page.php:168
+msgid "Full documentation"
+msgstr ""
+
+#: src/Admin/class-dioprix-help-page.php:169
+msgid "Contact support"
+msgstr ""
+
+#: src/Admin/class-dioprix-help-page.php:187
+msgid "Need help?"
+msgstr ""
+
+#: src/Admin/class-dioprix-help-page.php:188
+msgid "Contact our support team"
+msgstr ""
+
+#: src/Admin/class-dioprix-help-page.php:189
+msgid "Tell us your WordPress, WooCommerce and plugin version and what you expected to happen; a screenshot helps a lot."
+msgstr ""
+
+#: src/Admin/class-dioprix-help-page.php:192
+msgid "Write to us"
+msgstr ""
+
+#: src/Admin/class-dioprix-help-page.php:192
+msgid "Contact form on ciertosoft.com"
+msgstr ""
+
+#: src/Admin/class-dioprix-help-page.php:194
+msgid "WordPress.org forum"
+msgstr ""
+
+#: src/Admin/class-dioprix-help-page.php:194
+msgid "Community support and bug reports"
+msgstr ""
+
+#: src/Admin/class-dioprix-help-page.php:204
+msgid "Unlock"
+msgstr ""
+
+#: src/Admin/class-dioprix-help-page.php:205
+msgid "More discount types, schedules, customer groups and ways to show your offers."
+msgstr ""
+
+#: src/Admin/class-dioprix-help-page.php:211
+msgid "Quick links"
+msgstr ""
+
+#: src/Admin/class-dioprix-review-notice.php:239
+msgid "Hide this message"
+msgstr ""
+
+#: src/Admin/class-dioprix-review-notice.php:242
+msgid "Your review"
+msgstr ""
+
+#: src/Admin/class-dioprix-review-notice.php:247
+msgid "Help Dioprix get even better!"
+msgstr ""
+
+#: src/Admin/class-dioprix-review-notice.php:248
+msgid "We build Dioprix to make setting up discounts in WooCommerce simpler and more convenient. If the free edition has been useful to you, please share your experience on WordPress.org. It helps other users find the right solution, and helps us keep developing the plugin."
+msgstr ""
+
+#: src/Admin/class-dioprix-review-notice.php:252
+msgid "Leave a review"
+msgstr ""
+
+#: src/Admin/class-dioprix-review-notice.php:254
+msgid "I already left a review"
+msgstr ""
+
+#: src/Admin/class-dioprix-review-notice.php:255
+msgid "Remind me later"
+msgstr ""
+
+#: src/Admin/class-dioprix-rules-page.php:26
+msgid "Not used for this rule type: the discount is visible by the crossed-out price."
+msgstr ""
+
+#: src/Admin/class-dioprix-rules-page.php:27
+#: src/Admin/class-dioprix-rules-page.php:617
+msgid "Rule order saved."
+msgstr ""
+
+#: src/Admin/class-dioprix-rules-page.php:28
+#: src/Admin/class-dioprix-rules-page.php:591
+#: src/Admin/class-dioprix-rules-page.php:599
+#: src/Admin/class-dioprix-rules-page.php:613
+msgid "Could not save rule order."
+msgstr ""
+
+#: src/Admin/class-dioprix-rules-page.php:31
+msgid "Available in Dioprix Pro"
+msgstr ""
+
+#: src/Admin/class-dioprix-rules-page.php:36
+msgid "Choose a date"
+msgstr ""
+
+#: src/Admin/class-dioprix-rules-page.php:37
+msgid "Any time"
+msgstr ""
+
+#: src/Admin/class-dioprix-rules-page.php:38
+msgid "Today"
+msgstr ""
+
+#: src/Admin/class-dioprix-rules-page.php:39
+msgid "Clear"
+msgstr ""
+
+#: src/Admin/class-dioprix-rules-page.php:40
+msgid "Done"
+msgstr ""
+
+#: src/Admin/class-dioprix-rules-page.php:41
+msgid "Previous month"
+msgstr ""
+
+#: src/Admin/class-dioprix-rules-page.php:42
+msgid "Next month"
+msgstr ""
+
+#: src/Admin/class-dioprix-rules-page.php:49
+#: src/Admin/class-dioprix-rules-page.php:50
+msgid "Rules"
+msgstr ""
+
+#: src/Admin/class-dioprix-rules-page.php:74
+#: src/Admin/class-dioprix-settings-page.php:52
+msgid "Bonus Rules"
+msgstr ""
+
+#: src/Admin/class-dioprix-rules-page.php:75
+#: src/Admin/class-dioprix-settings-page.php:54
+msgid "Discounts by attributes"
+msgstr ""
+
+#: src/Admin/class-dioprix-rules-page.php:76
+#: src/Admin/class-dioprix-settings-page.php:53
+msgid "Discounts by tags"
+msgstr ""
+
+#: src/Admin/class-dioprix-rules-page.php:93
+msgid "Rule sections"
+msgstr ""
+
+#: src/Admin/class-dioprix-rules-page.php:110
+msgid "Cart"
+msgstr ""
+
+#: src/Admin/class-dioprix-rules-page.php:110
+#: src/Admin/class-dioprix-rules-page.php:328
+msgid "Products"
+msgstr ""
+
+#. translators: %1$d: quantity to buy, %2$d: bonus quantity, %3$s: discount percent.
+#: src/Admin/class-dioprix-rules-page.php:130
+msgid "Buy %1$d, get %2$d at −%3$s%%"
+msgstr ""
+
+#. translators: %1$d: quantity to buy, %2$d: free quantity.
+#. translators: %1$d: items to buy, %2$d: free items.
+#: src/Admin/class-dioprix-rules-page.php:133
+#: src/Admin/class-dioprix-settings-page.php:182
+msgid "Buy %1$d, get %2$d free"
+msgstr ""
+
+#. translators: %1$d: every N-th item, %2$s: discount percent.
+#: src/Admin/class-dioprix-rules-page.php:135
+msgid "Every %1$d-th item: %2$s%% off"
+msgstr ""
+
+#. translators: %s are substituted with the corresponding discount or rule values.
+#: src/Admin/class-dioprix-rules-page.php:137
+msgid "Every second item: %s%% off"
+msgstr ""
+
+#. translators: %s: discount percent.
+#: src/Admin/class-dioprix-rules-page.php:139
+msgid "Bonus product −%s%%"
+msgstr ""
+
+#: src/Admin/class-dioprix-rules-page.php:140
+msgid "Bonus product"
+msgstr ""
+
+#. translators: %s are substituted with the corresponding discount or rule values.
+#: src/Admin/class-dioprix-rules-page.php:142
+msgid "Minimum order: %s"
+msgstr ""
+
+#. translators: %s are substituted with the corresponding discount or rule values.
+#. translators: %s: discount in percent.
+#: src/Admin/class-dioprix-rules-page.php:147
+#: src/Frontend/class-dioprix-pricing-table.php:54
+#: src/Frontend/class-dioprix-pricing-table.php:120
+msgid "%s%% off"
+msgstr ""
+
+#. translators: %s are substituted with the corresponding discount or rule values.
+#: src/Admin/class-dioprix-rules-page.php:149
+msgid "Fixed price: %s"
+msgstr ""
+
+#. translators: %s are substituted with the corresponding discount or rule values.
+#. translators: %s: discount amount.
+#: src/Admin/class-dioprix-rules-page.php:151
+#: src/Frontend/class-dioprix-pricing-table.php:122
+msgid "%s off"
+msgstr ""
+
+#: src/Admin/class-dioprix-rules-page.php:178
+msgid "Give a free product for selected items or when the cart reaches an amount. A progress bar in the cart shows how much is left to the gift."
+msgstr ""
+
+#: src/Admin/class-dioprix-rules-page.php:179
+msgid "Run discounts and \"Buy N, get M free\" offers for every product with the selected tags."
+msgstr ""
+
+#: src/Admin/class-dioprix-rules-page.php:180
+msgid "Discount products and variations by attribute values, for example every red item or every size XL."
+msgstr ""
+
+#: src/Admin/class-dioprix-rules-page.php:186
+#: src/Admin/class-dioprix-rules-page.php:212
+msgid "Create and manage WooCommerce pricing rules from one place."
+msgstr ""
+
+#: src/Admin/class-dioprix-rules-page.php:204
+msgid "Rule saved."
+msgstr ""
+
+#: src/Admin/class-dioprix-rules-page.php:205
+msgid "Rule deleted."
+msgstr ""
+
+#: src/Admin/class-dioprix-rules-page.php:206
+msgid "Rule duplicated as disabled."
+msgstr ""
+
+#: src/Admin/class-dioprix-rules-page.php:207
+#: src/Admin/class-dioprix-rules-page.php:575
+msgid "Rule status changed."
+msgstr ""
+
+#: src/Admin/class-dioprix-rules-page.php:213
+msgid "rules in this section"
+msgstr ""
+
+#: src/Admin/class-dioprix-rules-page.php:214
+msgid "Add rule"
+msgstr ""
+
+#: src/Admin/class-dioprix-rules-page.php:219
+msgid "Rule directory"
+msgstr ""
+
+#: src/Admin/class-dioprix-rules-page.php:221
+msgid "Order"
+msgstr ""
+
+#: src/Admin/class-dioprix-rules-page.php:221
+#: src/Admin/class-dioprix-rules-page.php:317
+msgid "Name"
+msgstr ""
+
+#: src/Admin/class-dioprix-rules-page.php:221
+msgid "Scope"
+msgstr ""
+
+#: src/Admin/class-dioprix-rules-page.php:221
+msgid "Discount"
+msgstr ""
+
+#: src/Admin/class-dioprix-rules-page.php:221
+#: src/Admin/class-dioprix-rules-page.php:422
+msgid "Status"
+msgstr ""
+
+#: src/Admin/class-dioprix-rules-page.php:221
+msgid "Actions"
+msgstr ""
+
+#: src/Admin/class-dioprix-rules-page.php:223
+msgid "No rules yet."
+msgstr ""
+
+#. translators: %d are substituted with the corresponding discount or rule values.
+#: src/Admin/class-dioprix-rules-page.php:228
+msgid "%d configuration warning"
+msgid_plural "%d configuration warnings"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/Admin/class-dioprix-rules-page.php:234
+#: src/Admin/class-dioprix-settings-page.php:112
+msgid "Drag to reorder"
+msgstr ""
+
+#: src/Admin/class-dioprix-rules-page.php:240
+msgid "Edit"
+msgstr ""
+
+#: src/Admin/class-dioprix-rules-page.php:241
+msgid "Duplicate"
+msgstr ""
+
+#: src/Admin/class-dioprix-rules-page.php:242
+#: src/Admin/class-dioprix-rules-page.php:574
+msgid "Disable"
+msgstr ""
+
+#: src/Admin/class-dioprix-rules-page.php:242
+#: src/Admin/class-dioprix-rules-page.php:574
+msgid "Enable"
+msgstr ""
+
+#: src/Admin/class-dioprix-rules-page.php:244
+msgid "Delete"
+msgstr ""
+
+#: src/Admin/class-dioprix-rules-page.php:244
+msgid "Delete this rule?"
+msgstr ""
+
+#: src/Admin/class-dioprix-rules-page.php:261
+#: src/Admin/class-dioprix-rules-page.php:437
+#: src/Admin/class-dioprix-rules-page.php:549
+#: src/Admin/class-dioprix-rules-page.php:566
+msgid "Rule not found."
+msgstr ""
+
+#: src/Admin/class-dioprix-rules-page.php:284
+msgid "Minimum order"
+msgstr ""
+
+#: src/Admin/class-dioprix-rules-page.php:285
+msgid "Buy X, get Y"
+msgstr ""
+
+#: src/Admin/class-dioprix-rules-page.php:292
+#: src/Admin/class-dioprix-rules-page.php:293
+msgid "Edit discount rule"
+msgstr ""
+
+#: src/Admin/class-dioprix-rules-page.php:292
+#: src/Admin/class-dioprix-rules-page.php:293
+msgid "Add discount rule"
+msgstr ""
+
+#: src/Admin/class-dioprix-rules-page.php:293
+msgid "Configure the discount, eligibility conditions, and schedule."
+msgstr ""
+
+#: src/Admin/class-dioprix-rules-page.php:297
+msgid "Rule diagnostics"
+msgstr ""
+
+#: src/Admin/class-dioprix-rules-page.php:300
+msgid "The calculation engine is disabled."
+msgstr ""
+
+#: src/Admin/class-dioprix-rules-page.php:302
+msgid "The calculation engine is enabled. Active rules are applied to matching carts."
+msgstr ""
+
+#: src/Admin/class-dioprix-rules-page.php:304
+#: src/Admin/class-dioprix-rules-page.php:471
+msgid "Rule name is required."
+msgstr ""
+
+#: src/Admin/class-dioprix-rules-page.php:304
+msgid "Discount amount is required."
+msgstr ""
+
+#. translators: %s: rule type, for example "Buy X, get Y free".
+#: src/Admin/class-dioprix-rules-page.php:310
+msgid "The rule type \"%s\" is part of the Pro edition. The rule stays saved as it is; if you save it here, it becomes a rule of the type chosen below."
+msgstr ""
+
+#: src/Admin/class-dioprix-rules-page.php:313
+msgid "This rule is limited by weekdays, time, customer groups or purchase history, which are part of the Pro edition. The Free edition does not apply it, so that it never reaches customers it was not meant for."
+msgstr ""
+
+#: src/Admin/class-dioprix-rules-page.php:313
+msgid "Remove these limits when saving and apply the rule to all customers"
+msgstr ""
+
+#: src/Admin/class-dioprix-rules-page.php:319
+msgid "Rule type"
+msgstr ""
+
+#: src/Admin/class-dioprix-rules-page.php:320
+msgid "Amount"
+msgstr ""
+
+#: src/Admin/class-dioprix-rules-page.php:322
+msgid "Quantity tiers"
+msgstr ""
+
+#: src/Admin/class-dioprix-rules-page.php:322
+msgid "Quantity from"
+msgstr ""
+
+#: src/Admin/class-dioprix-rules-page.php:322
+msgid "Discount percentage"
+msgstr ""
+
+#: src/Admin/class-dioprix-rules-page.php:322
+msgid "Delete tier"
+msgstr ""
+
+#: src/Admin/class-dioprix-rules-page.php:322
+msgid "Add tier"
+msgstr ""
+
+#: src/Admin/class-dioprix-rules-page.php:322
+msgid "Only the highest reached tier is applied; percentages are not combined."
+msgstr ""
+
+#: src/Admin/class-dioprix-rules-page.php:325
+msgid "Maximum discount"
+msgstr ""
+
+#: src/Admin/class-dioprix-rules-page.php:325
+#: src/Admin/class-dioprix-rules-page.php:335
+#: src/Admin/class-dioprix-rules-page.php:337
+msgid "Use 0 for no limit."
+msgstr ""
+
+#: src/Admin/class-dioprix-rules-page.php:328
+msgid "Search for products…"
+msgstr ""
+
+#: src/Admin/class-dioprix-rules-page.php:330
+msgid "Select categories…"
+msgstr ""
+
+#: src/Admin/class-dioprix-rules-page.php:332
+msgid "Exclude products"
+msgstr ""
+
+#: src/Admin/class-dioprix-rules-page.php:332
+msgid "Search for products to exclude…"
+msgstr ""
+
+#: src/Admin/class-dioprix-rules-page.php:333
+msgid "Exclude categories"
+msgstr ""
+
+#: src/Admin/class-dioprix-rules-page.php:333
+msgid "Select categories to exclude…"
+msgstr ""
+
+#: src/Admin/class-dioprix-rules-page.php:335
+msgid "Quantity range"
+msgstr ""
+
+#: src/Admin/class-dioprix-rules-page.php:335
+#: src/Admin/class-dioprix-rules-page.php:337
+msgid "Minimum"
+msgstr ""
+
+#: src/Admin/class-dioprix-rules-page.php:335
+#: src/Admin/class-dioprix-rules-page.php:337
+msgid "Maximum"
+msgstr ""
+
+#: src/Admin/class-dioprix-rules-page.php:337
+msgid "Subtotal range"
+msgstr ""
+
+#: src/Admin/class-dioprix-rules-page.php:342
+msgid "Product page"
+msgstr ""
+
+#: src/Admin/class-dioprix-rules-page.php:342
+msgid "Show offers on the product page"
+msgstr ""
+
+#: src/Admin/class-dioprix-rules-page.php:343
+msgid "Quantity text"
+msgstr ""
+
+#: src/Admin/class-dioprix-rules-page.php:343
+msgid "Buy {quantity} units"
+msgstr ""
+
+#: src/Admin/class-dioprix-rules-page.php:343
+msgid "For example: Buy {quantity} packages."
+msgstr ""
+
+#: src/Admin/class-dioprix-rules-page.php:344
+msgid "Discount text"
+msgstr ""
+
+#: src/Admin/class-dioprix-rules-page.php:344
+msgid "{discount}% off"
+msgstr ""
+
+#: src/Admin/class-dioprix-rules-page.php:344
+msgid "For example: Save {discount}%."
+msgstr ""
+
+#: src/Admin/class-dioprix-rules-page.php:353
+#: src/Admin/class-dioprix-rules-page.php:403
+msgid "Promo badge"
+msgstr ""
+
+#: src/Admin/class-dioprix-rules-page.php:354
+msgid "A label on the product image in the catalog and on the product page."
+msgstr ""
+
+#: src/Admin/class-dioprix-rules-page.php:360
+msgid "Offer block"
+msgstr ""
+
+#: src/Admin/class-dioprix-rules-page.php:361
+msgid "A card with the discount steps under the product description."
+msgstr ""
+
+#: src/Admin/class-dioprix-rules-page.php:369
+msgid "A line at the top of the site while the promotion is active."
+msgstr ""
+
+#: src/Admin/class-dioprix-rules-page.php:374
+msgid "Countdown"
+msgstr ""
+
+#: src/Admin/class-dioprix-rules-page.php:375
+msgid "Time left until the end date, on the product page."
+msgstr ""
+
+#: src/Admin/class-dioprix-rules-page.php:383
+msgid "Display on the site"
+msgstr ""
+
+#: src/Admin/class-dioprix-rules-page.php:383
+msgid "Where customers see this rule. Colors and texts of the blocks are set in Settings → Product offers."
+msgstr ""
+
+#: src/Admin/class-dioprix-rules-page.php:394
+msgid "Set up"
+msgstr ""
+
+#: src/Admin/class-dioprix-rules-page.php:402
+msgid "Promo badge in catalog"
+msgstr ""
+
+#: src/Admin/class-dioprix-rules-page.php:402
+msgid "Show a compact promotion marker on product images in shop and category grids."
+msgstr ""
+
+#: src/Admin/class-dioprix-rules-page.php:403
+msgid "Show this rule in product catalogs"
+msgstr ""
+
+#: src/Admin/class-dioprix-rules-page.php:404
+msgid "Badge text"
+msgstr ""
+
+#: src/Admin/class-dioprix-rules-page.php:404
+msgid "Automatic text"
+msgstr ""
+
+#: src/Admin/class-dioprix-rules-page.php:404
+msgid "Optional. Variables: {discount}, {max_discount}. Leave empty for automatic text."
+msgstr ""
+
+#: src/Admin/class-dioprix-rules-page.php:407
+msgid "Schedule and audience"
+msgstr ""
+
+#: src/Admin/class-dioprix-rules-page.php:407
+msgid "Optionally limit this rule by dates."
+msgstr ""
+
+#: src/Admin/class-dioprix-rules-page.php:408
+msgid "Active dates"
+msgstr ""
+
+#: src/Admin/class-dioprix-rules-page.php:408
+msgid "From"
+msgstr ""
+
+#: src/Admin/class-dioprix-rules-page.php:408
+msgid "Until"
+msgstr ""
+
+#: src/Admin/class-dioprix-rules-page.php:413
+msgid "Active weekdays"
+msgstr ""
+
+#: src/Admin/class-dioprix-rules-page.php:413
+msgid "Run the rule only on selected days, for example every weekend."
+msgstr ""
+
+#: src/Admin/class-dioprix-rules-page.php:414
+msgid "Active time"
+msgstr ""
+
+#: src/Admin/class-dioprix-rules-page.php:414
+msgid "Run the rule only at selected hours, for example a happy hour from 18:00 to 20:00."
+msgstr ""
+
+#: src/Admin/class-dioprix-rules-page.php:415
+msgid "Customers"
+msgstr ""
+
+#: src/Admin/class-dioprix-rules-page.php:415
+msgid "Limit the rule to guests, registered customers or user roles, for example wholesale customers."
+msgstr ""
+
+#: src/Admin/class-dioprix-rules-page.php:416
+msgid "Purchase history"
+msgstr ""
+
+#: src/Admin/class-dioprix-rules-page.php:416
+msgid "Only for the first order, for returning customers or after a number of orders or amount spent."
+msgstr ""
+
+#: src/Admin/class-dioprix-rules-page.php:419
+msgid "Cart label"
+msgstr ""
+
+#: src/Admin/class-dioprix-rules-page.php:419
+msgid "Optional. The rule name is used when empty."
+msgstr ""
+
+#: src/Admin/class-dioprix-rules-page.php:421
+msgid "Rule combination"
+msgstr ""
+
+#: src/Admin/class-dioprix-rules-page.php:421
+msgid "Stop after this rule is applied"
+msgstr ""
+
+#: src/Admin/class-dioprix-rules-page.php:425
+msgid "Save rule"
+msgstr ""
+
+#: src/Admin/class-dioprix-rules-page.php:425
+msgid "Cancel"
+msgstr ""
+
+#: src/Admin/class-dioprix-rules-page.php:472
+#: src/Rules/class-dioprix-rule-validator.php:18
+msgid "Add at least one quantity tier."
+msgstr ""
+
+#. translators: %s are substituted with the corresponding discount or rule values.
+#: src/Admin/class-dioprix-rules-page.php:551
+msgid "%s (copy)"
+msgstr ""
+
+#: src/Admin/class-dioprix-settings-page.php:30
+#: src/Admin/class-dioprix-settings-page.php:31
+#: src/Admin/class-dioprix-settings-page.php:68
+#: src/Admin/class-dioprix-settings-page.php:69
+msgid "Settings"
+msgstr ""
+
+#: src/Admin/class-dioprix-settings-page.php:69
+msgid "Control how discount rules interact with WooCommerce and appear in your store."
+msgstr ""
+
+#: src/Admin/class-dioprix-settings-page.php:70
+msgid "Settings saved."
+msgstr ""
+
+#: src/Admin/class-dioprix-settings-page.php:75
+msgid "Settings sections"
+msgstr ""
+
+#: src/Admin/class-dioprix-settings-page.php:76
+#: src/Admin/class-dioprix-settings-page.php:88
+msgid "General"
+msgstr ""
+
+#: src/Admin/class-dioprix-settings-page.php:77
+msgid "Rule order"
+msgstr ""
+
+#: src/Admin/class-dioprix-settings-page.php:78
+msgid "Promo badges"
+msgstr ""
+
+#: src/Admin/class-dioprix-settings-page.php:79
+msgid "Product offers"
+msgstr ""
+
+#: src/Admin/class-dioprix-settings-page.php:80
+msgid "Gifts"
+msgstr ""
+
+#: src/Admin/class-dioprix-settings-page.php:82
+msgid "Sign-up window"
+msgstr ""
+
+#: src/Admin/class-dioprix-settings-page.php:83
+msgid "Storefront and compatibility"
+msgstr ""
+
+#: src/Admin/class-dioprix-settings-page.php:88
+msgid "Rule behavior"
+msgstr ""
+
+#: src/Admin/class-dioprix-settings-page.php:90
+msgid "Calculation mode"
+msgstr ""
+
+#: src/Admin/class-dioprix-settings-page.php:90
+msgid "Apply all matching rules in order"
+msgstr ""
+
+#: src/Admin/class-dioprix-settings-page.php:90
+msgid "Apply the best discount"
+msgstr ""
+
+#: src/Admin/class-dioprix-settings-page.php:90
+msgid "Apply the first matching rule"
+msgstr ""
+
+#: src/Admin/class-dioprix-settings-page.php:91
+msgid "Rules per page"
+msgstr ""
+
+#: src/Admin/class-dioprix-settings-page.php:96
+msgid "Apply enabled rules to product prices and qualifying carts."
+msgstr ""
+
+#: src/Admin/class-dioprix-settings-page.php:101
+msgid "Automatic bonus products"
+msgstr ""
+
+#: src/Admin/class-dioprix-settings-page.php:101
+msgid "Add eligible free products to the cart automatically."
+msgstr ""
+
+#: src/Admin/class-dioprix-settings-page.php:107
+msgid "Processing"
+msgstr ""
+
+#: src/Admin/class-dioprix-settings-page.php:107
+msgid "Rule execution order"
+msgstr ""
+
+#: src/Admin/class-dioprix-settings-page.php:107
+msgid "Enable the rule sections you use and arrange the order in which they are evaluated."
+msgstr ""
+
+#: src/Admin/class-dioprix-settings-page.php:131
+msgid "Promo badges in catalog"
+msgstr ""
+
+#: src/Admin/class-dioprix-settings-page.php:131
+msgid "Choose a badge position on product images. Badge text is configured inside each rule."
+msgstr ""
+
+#: src/Admin/class-dioprix-settings-page.php:133
+msgid "Badge position"
+msgstr ""
+
+#: src/Admin/class-dioprix-settings-page.php:137
+msgid "At the image edge"
+msgstr ""
+
+#: src/Admin/class-dioprix-settings-page.php:138
+msgid "Top left"
+msgstr ""
+
+#: src/Admin/class-dioprix-settings-page.php:139
+msgid "Top right"
+msgstr ""
+
+#: src/Admin/class-dioprix-settings-page.php:146
+msgid "Badge shape"
+msgstr ""
+
+#: src/Admin/class-dioprix-settings-page.php:150
+msgid "Standard"
+msgstr ""
+
+#: src/Admin/class-dioprix-settings-page.php:151
+msgid "Oval"
+msgstr ""
+
+#: src/Admin/class-dioprix-settings-page.php:152
+msgid "Ribbon"
+msgstr ""
+
+#: src/Admin/class-dioprix-settings-page.php:153
+msgid "Price tag"
+msgstr ""
+
+#: src/Admin/class-dioprix-settings-page.php:154
+msgid "Circle"
+msgstr ""
+
+#: src/Admin/class-dioprix-settings-page.php:161
+msgid "Badge color"
+msgstr ""
+
+#: src/Admin/class-dioprix-settings-page.php:162
+msgid "Your own background and text colors for the badges."
+msgstr ""
+
+#: src/Admin/class-dioprix-settings-page.php:171
+#: src/Frontend/class-dioprix-offer-blocks.php:119
+#: src/Frontend/class-dioprix-offer-blocks.php:134
+msgid "until Sunday"
+msgstr ""
+
+#. translators: Date format for announcement dates, see https://www.php.net/manual/datetime.format.php
+#: src/Admin/class-dioprix-settings-page.php:171
+#: src/Frontend/class-dioprix-offer-blocks.php:99
+#: src/Frontend/class-dioprix-offer-blocks.php:135
+msgctxt "announcement date format"
+msgid "F j"
+msgstr ""
+
+#: src/Admin/class-dioprix-settings-page.php:172
+msgid "Leave empty for the standard text in the site language."
+msgstr ""
+
+#: src/Admin/class-dioprix-settings-page.php:173
+msgid "Promotion end: {until} — \"until Sunday\" (or the date when it is further away), {date} — the end date."
+msgstr ""
+
+#: src/Admin/class-dioprix-settings-page.php:178
+msgid "Card"
+msgstr ""
+
+#: src/Admin/class-dioprix-settings-page.php:179
+msgid "The usual block: an icon, a title, the offer and the end of the promotion. Used for cart rules and any offer without its own look."
+msgstr ""
+
+#: src/Admin/class-dioprix-settings-page.php:181
+msgid "Title"
+msgstr ""
+
+#: src/Admin/class-dioprix-settings-page.php:182
+msgid "Offer text"
+msgstr ""
+
+#. translators: %1$d: items to buy, %2$d: free items.
+#: src/Admin/class-dioprix-settings-page.php:182
+msgid "Variable: {offer} — the offer of the rule, for example \"Buy 4, get 1 free\" or \"Order from 70 € · 5% off\". The offer itself is set inside each rule (the quantity and discount texts)."
+msgstr ""
+
+#. translators: %1$d: items to buy, %2$d: free items.
+#: src/Admin/class-dioprix-settings-page.php:183
+msgid "Promotion end"
+msgstr ""
+
+#: src/Admin/class-dioprix-settings-page.php:186
+msgid "Show the icon"
+msgstr ""
+
+#: src/Admin/class-dioprix-settings-page.php:187
+msgid "Show the title"
+msgstr ""
+
+#: src/Admin/class-dioprix-settings-page.php:188
+msgid "Show when the promotion ends"
+msgstr ""
+
+#: src/Admin/class-dioprix-settings-page.php:208
+msgid "Color"
+msgstr ""
+
+#: src/Admin/class-dioprix-settings-page.php:209
+msgid "Preview"
+msgstr ""
+
+#: src/Admin/class-dioprix-settings-page.php:216
+msgid "Coupon: \"Buy N, get M free\""
+msgstr ""
+
+#: src/Admin/class-dioprix-settings-page.php:216
+msgid "A big number on the left, the conditions and the saving on the right, and a button that sets the needed quantity."
+msgstr ""
+
+#: src/Admin/class-dioprix-settings-page.php:217
+msgid "Discount steps"
+msgstr ""
+
+#: src/Admin/class-dioprix-settings-page.php:217
+msgid "For quantity discounts: all steps in a row, the current step is highlighted, the hint and the bar change when the customer changes the quantity. A click on a step sets that quantity."
+msgstr ""
+
+#: src/Admin/class-dioprix-settings-page.php:218
+msgid "Coupon: \"Every second item at a discount\""
+msgstr ""
+
+#: src/Admin/class-dioprix-settings-page.php:218
+msgid "For the \"Second item discount\" rules: the discount on the left, the conditions and the saving on the right, and a button that puts 2 items in the quantity."
+msgstr ""
+
+#: src/Admin/class-dioprix-settings-page.php:219
+msgid "Counts down to the end of the promotion on the product page and disappears when it is over."
+msgstr ""
+
+#: src/Admin/class-dioprix-settings-page.php:228
+msgid "Free gifts for selected products or for the cart subtotal, with a progress bar above the cart: how much is left to the gift, and to the next, bigger gift."
+msgstr ""
+
+#: src/Admin/class-dioprix-settings-page.php:233
+msgid "A strip above the site header, built automatically from the active promotions: text, discount, end date and link, in the language of the site."
+msgstr ""
+
+#: src/Admin/class-dioprix-settings-page.php:238
+msgid "Sign-up popup"
+msgstr ""
+
+#: src/Admin/class-dioprix-settings-page.php:238
+msgid "Invite guests to create an account for a welcome discount: a popup with your offer, sign-up right in the window and an invitation in the announcement bar."
+msgstr ""
+
+#: src/Admin/class-dioprix-settings-page.php:244
+msgid "Product offer table"
+msgstr ""
+
+#: src/Admin/class-dioprix-settings-page.php:245
+msgid "Show an offer card for every active product and category rule on its product pages. Quantity discounts have their own switch in the rule."
+msgstr ""
+
+#: src/Admin/class-dioprix-settings-page.php:246
+msgid "Position on the product page"
+msgstr ""
+
+#: src/Admin/class-dioprix-settings-page.php:247
+msgid "Before the price"
+msgstr ""
+
+#: src/Admin/class-dioprix-settings-page.php:247
+msgid "After the price"
+msgstr ""
+
+#: src/Admin/class-dioprix-settings-page.php:247
+msgid "Before the Add to cart button"
+msgstr ""
+
+#: src/Admin/class-dioprix-settings-page.php:247
+msgid "After the Add to cart button"
+msgstr ""
+
+#: src/Admin/class-dioprix-settings-page.php:250
+msgid "Compatibility"
+msgstr ""
+
+#: src/Admin/class-dioprix-settings-page.php:250
+msgid "WooCommerce coupons"
+msgstr ""
+
+#: src/Admin/class-dioprix-settings-page.php:251
+msgid "Choose whether WooCommerce coupons can be combined with automatic discount rules."
+msgstr ""
+
+#: src/Admin/class-dioprix-settings-page.php:252
+msgid "Coupon behavior"
+msgstr ""
+
+#: src/Admin/class-dioprix-settings-page.php:254
+msgid "Combine coupons with discount rules"
+msgstr ""
+
+#: src/Admin/class-dioprix-settings-page.php:255
+msgid "Disable discount rules when a coupon is applied"
+msgstr ""
+
+#: src/Admin/class-dioprix-settings-page.php:260
+msgid "Save your changes"
+msgstr ""
+
+#: src/Admin/class-dioprix-settings-page.php:260
+msgid "New settings take effect immediately in the storefront."
+msgstr ""
+
+#: src/Admin/class-dioprix-settings-page.php:260
+msgid "Save settings"
+msgstr ""
+
+#: src/Admin/class-dioprix-settings-page.php:273
+msgid "Help"
+msgstr ""
+
+#: src/Admin/class-dioprix-tools-page.php:25
+#: src/Admin/class-dioprix-tools-page.php:37
+#: src/Admin/class-dioprix-tools-page.php:38
+msgid "Tools"
+msgstr ""
+
+#: src/Admin/class-dioprix-tools-page.php:38
+msgid "Back up your discount rules or move them safely between stores."
+msgstr ""
+
+#. translators: %d: number of rules imported in disabled state.
+#: src/Admin/class-dioprix-tools-page.php:39
+msgid "%d rules imported as disabled."
+msgstr ""
+
+#. translators: %d: number of rules imported in disabled state.
+#: src/Admin/class-dioprix-tools-page.php:40
+msgid "The rules file could not be imported. Check its format and try again."
+msgstr ""
+
+#: src/Admin/class-dioprix-tools-page.php:47
+msgid "Backup"
+msgstr ""
+
+#: src/Admin/class-dioprix-tools-page.php:47
+msgid "Export rules"
+msgstr ""
+
+#: src/Admin/class-dioprix-tools-page.php:48
+msgid "All rules and conditions in one JSON file. It can also be imported into Pro."
+msgstr ""
+
+#: src/Admin/class-dioprix-tools-page.php:49
+msgid "Download JSON"
+msgstr ""
+
+#: src/Admin/class-dioprix-tools-page.php:52
+msgid "Restore"
+msgstr ""
+
+#: src/Admin/class-dioprix-tools-page.php:52
+msgid "Import rules"
+msgstr ""
+
+#: src/Admin/class-dioprix-tools-page.php:53
+msgid "Rules are added disabled so you can review them."
+msgstr ""
+
+#: src/Admin/class-dioprix-tools-page.php:55
+msgid "Choose file"
+msgstr ""
+
+#: src/Admin/class-dioprix-tools-page.php:55
+msgid "No file chosen"
+msgstr ""
+
+#: src/Admin/class-dioprix-tools-page.php:56
+msgid "Import JSON"
+msgstr ""
+
+#: src/Admin/class-dioprix-tools-page.php:61
+msgid "Statistics"
+msgstr ""
+
+#: src/Admin/class-dioprix-tools-page.php:117
+msgid "Imported rule"
+msgstr ""
+
+#: src/Engine/class-dioprix-cart-price-engine.php:121
+#: src/Frontend/class-dioprix-product-price.php:46
+#: src/Frontend/class-dioprix-product-price.php:68
+#: src/Frontend/class-dioprix-product-price.php:95
+msgid "Original price"
+msgstr ""
+
+#: src/Engine/class-dioprix-cart-price-engine.php:123
+#: src/Frontend/class-dioprix-product-price.php:48
+#: src/Frontend/class-dioprix-product-price.php:70
+#: src/Frontend/class-dioprix-product-price.php:95
+msgid "Discounted price"
+msgstr ""
+
+#. translators: %s: rule name.
+#: src/Engine/class-dioprix-discount-engine.php:39
+msgid "Discount: %s"
+msgstr ""
+
+#: src/Frontend/class-dioprix-offer-blocks.php:60
+msgid "Special offer!"
+msgstr ""
+
+#: src/Frontend/class-dioprix-offer-blocks.php:110
+msgid "today only"
+msgstr ""
+
+#: src/Frontend/class-dioprix-offer-blocks.php:113
+msgid "until Monday"
+msgstr ""
+
+#: src/Frontend/class-dioprix-offer-blocks.php:114
+msgid "until Tuesday"
+msgstr ""
+
+#: src/Frontend/class-dioprix-offer-blocks.php:115
+msgid "until Wednesday"
+msgstr ""
+
+#: src/Frontend/class-dioprix-offer-blocks.php:116
+msgid "until Thursday"
+msgstr ""
+
+#: src/Frontend/class-dioprix-offer-blocks.php:117
+msgid "until Friday"
+msgstr ""
+
+#: src/Frontend/class-dioprix-offer-blocks.php:118
+msgid "until Saturday"
+msgstr ""
+
+#. translators: %s: end date of the promotion.
+#: src/Frontend/class-dioprix-offer-blocks.php:124
+msgid "until %s"
+msgstr ""
+
+#. translators: 1: number of units, 2: discount in percent.
+#: src/Frontend/class-dioprix-offer-blocks.php:168
+msgid "Buy %1$d units · %2$s%% off"
+msgstr ""
+
+#. translators: %d: number of units.
+#: src/Frontend/class-dioprix-pricing-table.php:52
+#: src/Frontend/class-dioprix-pricing-table.php:113
+msgid "Buy %d units"
+msgstr ""
+
+#: src/Frontend/class-dioprix-pricing-table.php:80
+msgid "Available offers"
+msgstr ""
+
+#. translators: %s: price per item.
+#: src/Frontend/class-dioprix-pricing-table.php:124
+msgid "%s each"
+msgstr ""
+
+#: src/Frontend/class-dioprix-product-price.php:26
+msgid "Product is unavailable."
+msgstr ""
+
+#: src/Frontend/class-dioprix-product-price.php:28
+msgid "Product price is unavailable."
+msgstr ""
+
+#: src/Frontend/class-dioprix-promo-badges.php:109
+msgid "UP TO −{max_discount}%"
+msgstr ""
+
+#: src/Frontend/class-dioprix-promo-badges.php:111
+msgid "SPECIAL OFFER"
+msgstr ""
+
+#: src/Rules/class-dioprix-rule-store.php:28
+msgid "Smart Discount Rule"
+msgstr ""
+
+#: src/Rules/class-dioprix-rule-validator.php:14
+msgid "No products are selected."
+msgstr ""
+
+#: src/Rules/class-dioprix-rule-validator.php:15
+msgid "No categories are selected."
+msgstr ""
+
+#: src/Rules/class-dioprix-rule-validator.php:16
+msgid "This rule uses features of the Pro edition and is not applied."
+msgstr ""
+
+#: src/Rules/class-dioprix-rule-validator.php:17
+msgid "Discount amount must be greater than zero."
+msgstr ""
+
+#: src/Rules/class-dioprix-rule-validator.php:19
+msgid "The same product or variation is both included and excluded."
+msgstr ""
+
+#: src/Rules/class-dioprix-rule-validator.php:20
+msgid "The same category is both included and excluded."
+msgstr ""
+
+#. translators: %d are substituted with the corresponding discount or rule values.
+#: src/Rules/class-dioprix-rule-validator.php:26
+msgid "Selected product #%d no longer exists."
+msgstr ""
+
+#. translators: %s are substituted with the corresponding discount or rule values.
+#: src/Rules/class-dioprix-rule-validator.php:32
+msgid "%s is included but its category is excluded."
+msgstr ""
+
+#: src/Rules/class-dioprix-rule-validator.php:36
+msgid "quantity"
+msgstr ""
+
+#: src/Rules/class-dioprix-rule-validator.php:37
+msgid "subtotal"
+msgstr ""
+
+#: src/Rules/class-dioprix-rule-validator.php:40
+msgid "The start date is later than the end date."
+msgstr ""
+
+#. translators: %s are substituted with the corresponding discount or rule values.
+#: src/Rules/class-dioprix-rule-validator.php:48
+msgid "The minimum %s is greater than the maximum."
+msgstr ""
